@@ -1,0 +1,77 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ---- Xcode: build output ----
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ---- Xcode: per-user settings ----
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.xcuserdatad
+*.perspectivev3
+*.pbxuser
+*.mode1v3
+*.mode2v3
+
+# Xcode workspace noise
+*.xcworkspace/xcuserdata/
+**/xcshareddata/WorkspaceSettings.xcsettings
+**/xcshareddata/IDEWorkspaceChecks.plist
+
+# ---- Swift Package Manager ----
+.build/
+.swiftpm/
+# Uncomment if you don't want to pin package versions:
+# Package.resolved
+
+# ---- CocoaPods ----
+# Most teams ignore Pods/. Remove this line if you want to commit dependencies.
+Pods/
+# Commit Podfile.lock so everyone gets the same versions.
+
+# ---- Carthage ----
+Carthage/Build/
+Carthage/Checkouts
+
+# ---- Fastlane ----
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+fastlane/README.md
+
+# ---- Playgrounds ----
+timeline.xctimeline
+playground.xcworkspace
+
+# ---- Code coverage / profiling ----
+*.gcno
+*.gcda
+*.profraw
+
+# ---- Secrets and local config (adjust to your project) ----
+*.env
+.env
+Secrets.xcconfig
+GoogleService-Info.plist
+
+# ---- Misc ----
+*.swp
+*~
+*.orig
+*.log
+.idea/
+.vscode/
