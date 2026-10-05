@@ -1,0 +1,6 @@
+{
+  "_comment": "Extra names for places GeoNames lacks a (Japanese) name for. Format: \"name as it appears in titles\": \"GeoNames name, Prefecture\".",
+  "白川郷": "Shirakawa-go, Gifu",
+  "上高地": "Kamikochi, Nagano",
+  "妻籠": "Tsumago, Nagano"
+}

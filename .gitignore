@@ -75,3 +75,10 @@ GoogleService-Info.plist
 *.log
 .idea/
 .vscode/
+# ---- pipeline (Python data pipeline, generated/downloaded) ----
+pipeline/.venv/
+pipeline/cache/
+pipeline/data/
+pipeline/out/
+__pycache__/
+.pytest_cache/

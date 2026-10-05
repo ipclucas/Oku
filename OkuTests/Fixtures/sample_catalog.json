@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-05T00:00:00Z",
+  "channels": [{ "id": "UC_SAMPLE", "title": "Sample Channel" }],
+  "places": [
+    { "id": "sample:onomichi", "name": "Onomichi", "prefecture": "Hiroshima", "lat": 34.4089, "lon": 133.2050, "kind": "city" },
+    { "id": "sample:imabari", "name": "Imabari", "prefecture": "Ehime", "lat": 34.0661, "lon": 132.9978, "kind": "city" },
+    { "id": "sample:omishima", "name": "Omishima", "prefecture": "Ehime", "lat": 34.2386, "lon": 133.0047, "kind": "island" },
+    { "id": "sample:kurashiki", "name": "Kurashiki", "prefecture": "Okayama", "lat": 34.5850, "lon": 133.7720, "kind": "city" },
+    { "id": "sample:naoshima", "name": "Naoshima", "prefecture": "Kagawa", "lat": 34.4600, "lon": 133.9950, "kind": "island" },
+    { "id": "sample:kanazawa", "name": "Kanazawa", "prefecture": "Ishikawa", "lat": 36.5613, "lon": 136.6562, "kind": "city" },
+    { "id": "sample:takayama", "name": "Takayama", "prefecture": "Gifu", "lat": 36.1461, "lon": 137.2522, "kind": "city" },
+    { "id": "sample:shirakawago", "name": "Shirakawa-go", "prefecture": "Gifu", "lat": 36.2577, "lon": 136.9064, "kind": "village" },
+    { "id": "sample:tsumago", "name": "Tsumago", "prefecture": "Nagano", "lat": 35.5780, "lon": 137.5940, "kind": "spot" },
+    { "id": "sample:magome", "name": "Magome", "prefecture": "Gifu", "lat": 35.5270, "lon": 137.5660, "kind": "spot" },
+    { "id": "sample:kinosaki", "name": "Kinosaki Onsen", "prefecture": "Hyogo", "lat": 35.6260, "lon": 134.8120, "kind": "town" },
+    { "id": "sample:yakushima", "name": "Yakushima", "prefecture": "Kagoshima", "lat": 30.3580, "lon": 130.5280, "kind": "island" },
+    { "id": "sample:hakodate", "name": "Hakodate", "prefecture": "Hokkaido", "lat": 41.7687, "lon": 140.7288, "kind": "city" },
+    { "id": "sample:kakunodate", "name": "Kakunodate", "prefecture": "Akita", "lat": 39.5960, "lon": 140.5620, "kind": "town" },
+    { "id": "sample:noto", "name": "Noto Peninsula", "prefecture": "Ishikawa", "lat": 37.2000, "lon": 136.9000, "kind": "region" },
+    { "id": "sample:wajima", "name": "Wajima", "prefecture": "Ishikawa", "lat": 37.3906, "lon": 136.8992, "kind": "city" },
+    { "id": "sample:suzu", "name": "Suzu", "prefecture": "Ishikawa", "lat": 37.4366, "lon": 137.2606, "kind": "city" },
+    { "id": "sample:nanao", "name": "Nanao", "prefecture": "Ishikawa", "lat": 37.0430, "lon": 136.9670, "kind": "city" },
+    { "id": "sample:kochi-pref", "name": "Kochi Prefecture", "prefecture": "Kochi", "lat": 33.5597, "lon": 133.5311, "kind": "prefecture" }
+  ],
+  "videos": [
+    { "id": "SAMPLE00001", "channelId": "UC_SAMPLE", "title": "Onomichi: Japan's Slope Town", "publishedAt": "2025-03-01T00:00:00Z", "durationSec": 1200, "embeddable": true, "scope": "spot", "placeIds": ["sample:onomichi"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00002", "channelId": "UC_SAMPLE", "title": "Cycling the Shimanami Kaido: Onomichi to Imabari", "publishedAt": "2025-03-08T00:00:00Z", "durationSec": 1800, "embeddable": true, "scope": "route", "placeIds": ["sample:onomichi", "sample:omishima", "sample:imabari"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00003", "channelId": "UC_SAMPLE", "title": "Kurashiki Bikan Quarter", "publishedAt": "2025-04-01T00:00:00Z", "durationSec": 900, "embeddable": false, "scope": "spot", "placeIds": ["sample:kurashiki"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00004", "channelId": "UC_SAMPLE", "title": "Naoshima Art Island", "publishedAt": "2025-04-10T00:00:00Z", "durationSec": 1100, "embeddable": true, "scope": "spot", "placeIds": ["sample:naoshima"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00005", "channelId": "UC_SAMPLE", "title": "Kanazawa, Takayama & Shirakawa-go in 3 Days", "publishedAt": "2025-05-01T00:00:00Z", "durationSec": 2400, "embeddable": true, "scope": "multi", "placeIds": ["sample:kanazawa", "sample:shirakawago", "sample:takayama"], "regionId": null, "anchor": null, "confidence": "medium" },
+    { "id": "SAMPLE00006", "channelId": "UC_SAMPLE", "title": "Walking the Nakasendo: Magome to Tsumago", "publishedAt": "2025-05-15T00:00:00Z", "durationSec": 1500, "embeddable": true, "scope": "route", "placeIds": ["sample:magome", "sample:tsumago"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00007", "channelId": "UC_SAMPLE", "title": "Kinosaki Onsen: 7 Hot Springs", "publishedAt": "2025-06-01T00:00:00Z", "durationSec": 1000, "embeddable": true, "scope": "spot", "placeIds": ["sample:kinosaki"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00008", "channelId": "UC_SAMPLE", "title": "Yakushima's Ancient Forest", "publishedAt": "2025-06-20T00:00:00Z", "durationSec": 1700, "embeddable": true, "scope": "spot", "placeIds": ["sample:yakushima"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00009", "channelId": "UC_SAMPLE", "title": "Hakodate in Winter", "publishedAt": "2025-07-01T00:00:00Z", "durationSec": 1300, "embeddable": true, "scope": "spot", "placeIds": ["sample:hakodate"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00010", "channelId": "UC_SAMPLE", "title": "Kakunodate Samurai District", "publishedAt": "2025-07-10T00:00:00Z", "durationSec": 800, "embeddable": true, "scope": "spot", "placeIds": ["sample:kakunodate"], "regionId": null, "anchor": null, "confidence": "low" },
+    { "id": "SAMPLE00011", "channelId": "UC_SAMPLE", "title": "Road Trip Around the Noto Peninsula", "publishedAt": "2025-08-01T00:00:00Z", "durationSec": 2600, "embeddable": true, "scope": "region", "placeIds": ["sample:nanao", "sample:wajima", "sample:suzu"], "regionId": "sample:noto", "anchor": null, "confidence": "medium" },
+    { "id": "SAMPLE00012", "channelId": "UC_SAMPLE", "title": "Kochi: Japan's Wildest Prefecture", "publishedAt": "2025-08-20T00:00:00Z", "durationSec": 2100, "embeddable": true, "scope": "region", "placeIds": [], "regionId": "sample:kochi-pref", "anchor": null, "confidence": "medium" },
+    { "id": "SAMPLE00013", "channelId": "UC_SAMPLE", "title": "Back to Onomichi at Night", "publishedAt": "2025-09-01T00:00:00Z", "durationSec": 700, "embeddable": true, "scope": "spot", "placeIds": ["sample:onomichi"], "regionId": null, "anchor": null, "confidence": "high" }
+  ]
+}

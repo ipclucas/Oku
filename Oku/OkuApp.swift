@@ -1,32 +1,26 @@
-//
-//  OkuApp.swift
-//  Oku
-//
-//  Created by Lucas Netal on 10/1/26.
-//
-
 import SwiftUI
-import SwiftData
 
 @main
 struct OkuApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
+    @State private var store: CatalogStore?
+    @State private var loadError: String?
 
+    init() {
         do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
+            _store = State(initialValue: CatalogStore(catalog: try CatalogStore.loadBundled()))
         } catch {
-            fatalError("Could not create ModelContainer: \(error)")
+            _loadError = State(initialValue: error.localizedDescription)
         }
-    }()
+    }
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            if let store {
+                ContentView().environment(store)
+            } else {
+                ContentUnavailableView("Catalog failed to load", systemImage: "exclamationmark.triangle",
+                                       description: Text(loadError ?? "Unknown error"))
+            }
         }
-        .modelContainer(sharedModelContainer)
     }
 }

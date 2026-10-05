@@ -1,0 +1,1508 @@
+{
+ "-asjRYxL4Ec": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Ise",
+    "nameJa": "伊勢",
+    "prefecture": "Mie",
+    "lat": 34.4876,
+    "lon": 136.7092,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Kashikojima",
+    "nameJa": "賢島",
+    "prefecture": "Mie",
+    "lat": 34.3086,
+    "lon": 136.8192,
+    "kind": "island",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Matsusaka",
+    "nameJa": "松坂",
+    "prefecture": "Mie",
+    "lat": 34.5771,
+    "lon": 136.5365,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Mie Ise-Shima: shrine, islands, and premium beef"
+ },
+ "1FxydtMSorg": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Obasute",
+    "nameJa": "姨捨",
+    "prefecture": "Nagano",
+    "lat": 36.5026,
+    "lon": 138.0933,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Omi",
+    "nameJa": "麻績村",
+    "prefecture": "Nagano",
+    "lat": 36.4673,
+    "lon": 138.031,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Azumino",
+    "nameJa": "安曇野",
+    "prefecture": "Nagano",
+    "lat": 36.3479,
+    "lon": 137.8397,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Matsumoto",
+    "nameJa": "松本",
+    "prefecture": "Nagano",
+    "lat": 36.2307,
+    "lon": 137.9644,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Shinano railway line through Nagano countryside"
+ },
+ "2uk1Cv0jNzo": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Yamadera",
+    "nameJa": "山寺",
+    "prefecture": "Yamagata",
+    "lat": 38.3096,
+    "lon": 140.4347,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Ginzan Onsen",
+    "nameJa": "銀山温泉",
+    "prefecture": "Yamagata",
+    "lat": 38.5752,
+    "lon": 140.5174,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Yamagata winter with historic hot spring village"
+ },
+ "3DrYWgzRJXg": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Omori (Iwami Ginzan)",
+    "nameJa": "大森",
+    "prefecture": "Shimane",
+    "lat": 35.1105,
+    "lon": 132.441,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "manual"
+   },
+   {
+    "name": "Yunotsu Onsen",
+    "nameJa": "温泉津温泉",
+    "prefecture": "Shimane",
+    "lat": 35.0964,
+    "lon": 132.3495,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": {
+   "name": "Iwami",
+   "nameJa": "石見",
+   "prefecture": "Shimane",
+   "lat": 35.0,
+   "lon": 132.2,
+   "kind": "region",
+   "lookup": true,
+   "geocoded": "manual"
+  },
+  "note": "Iwami Silver Mine and onsen in traditional heritage area"
+ },
+ "6fL9aDhAlzs": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Furano",
+    "nameJa": "富良野",
+    "prefecture": "Hokkaido",
+    "lat": 43.3469,
+    "lon": 142.3917,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Biei",
+    "nameJa": "美瑛",
+    "prefecture": "Hokkaido",
+    "lat": 43.591,
+    "lon": 142.4612,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Asahikawa",
+    "nameJa": "旭川",
+    "prefecture": "Hokkaido",
+    "lat": 43.7627,
+    "lon": 142.3586,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Winter Hokkaido: scenic rail journey through central island"
+ },
+ "ATWu-0gFKYY": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Shirakawa",
+    "nameJa": "白川",
+    "prefecture": "Gifu",
+    "lat": 35.6404,
+    "lon": 137.3173,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Hida Furukawa",
+    "nameJa": "飛騨古川",
+    "prefecture": "Gifu",
+    "lat": 36.2368,
+    "lon": 137.1896,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Hida Osaka",
+    "nameJa": "飛騨小坂",
+    "prefecture": "Gifu",
+    "lat": 35.9507,
+    "lon": 137.257,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Hida region: thatched villages and waterfalls"
+ },
+ "AnBmbR7U3a8": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Onomichi",
+    "nameJa": "尾道",
+    "prefecture": "Hiroshima",
+    "lat": 34.4048,
+    "lon": 133.1931,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Tomonoura",
+    "nameJa": "鞆の浦",
+    "prefecture": "Hiroshima",
+    "lat": 34.3809,
+    "lon": 133.3803,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Seto Inland Sea towns with historical charm"
+ },
+ "C2TpXkXAjKk": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Fukuoka",
+    "nameJa": "福岡",
+    "prefecture": "Fukuoka",
+    "lat": 33.5902,
+    "lon": 130.4207,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "manual"
+   },
+   {
+    "name": "Dazaifu",
+    "nameJa": "太宰府",
+    "prefecture": "Fukuoka",
+    "lat": 33.5185,
+    "lon": 130.5312,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Yanagawa",
+    "nameJa": "柳川",
+    "prefecture": "Fukuoka",
+    "lat": 33.1631,
+    "lon": 130.4058,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Fukuoka spring: food, temples, and boat tours"
+ },
+ "EFn3dG6aIXw": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Yonezawa",
+    "nameJa": "米沢",
+    "prefecture": "Yamagata",
+    "lat": 37.9095,
+    "lon": 140.1283,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shirataka",
+    "nameJa": "白鷹",
+    "prefecture": "Yamagata",
+    "lat": 38.183,
+    "lon": 140.0984,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Spring local train tour: cherry blossoms and Yamagata heartland"
+ },
+ "G5e1LqoiZjc": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Nara",
+    "nameJa": "奈良",
+    "prefecture": "Nara",
+    "lat": 34.6808,
+    "lon": 135.8189,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nara autumn gourmet and temples"
+ },
+ "GPTN07dUzv4": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Osaka",
+    "nameJa": "大阪",
+    "prefecture": "Osaka",
+    "lat": 34.6938,
+    "lon": 135.5015,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Tondabayashi",
+    "nameJa": "富田林",
+    "prefecture": "Osaka",
+    "lat": 34.5045,
+    "lon": 135.601,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Osaka sightseeing: urban attractions and historic temple town"
+ },
+ "J-Z2z5R6yTg": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Kyoto",
+    "nameJa": "京都",
+    "prefecture": "Kyoto",
+    "lat": 34.9847,
+    "lon": 135.7577,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Kyoto Arashiyama: bamboo groves and luxury hotel experience"
+ },
+ "JexgGtA00H8": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Kamikochi",
+    "nameJa": "上高地",
+    "prefecture": "Nagano",
+    "lat": 36.2539,
+    "lon": 137.6609,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Alpine scenic hiking destination Nagano"
+ },
+ "Kj25d00_7wU": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Shimonada Station",
+    "nameJa": "下灘",
+    "prefecture": "Ehime",
+    "lat": 33.6554,
+    "lon": 132.5894,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Ōzu",
+    "nameJa": "大洲",
+    "prefecture": "Ehime",
+    "lat": 33.5076,
+    "lon": 132.545,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Uchiko",
+    "nameJa": "内子",
+    "prefecture": "Ehime",
+    "lat": 33.5492,
+    "lon": 132.6462,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Ehime summer: scenic station, river towns, and festival"
+ },
+ "Kpad7SvrMvA": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Gifu",
+    "nameJa": "岐阜",
+    "prefecture": "Gifu",
+    "lat": 35.4095,
+    "lon": 136.757,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Gujo Hachiman",
+    "nameJa": "郡上八幡",
+    "prefecture": "Gifu",
+    "lat": 35.7419,
+    "lon": 136.9474,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Mino",
+    "nameJa": "美濃",
+    "prefecture": "Gifu",
+    "lat": 35.5443,
+    "lon": 136.9075,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nagara River summer rail tour with folk dancing"
+ },
+ "M7-DoXO2x80": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Hirosaki",
+    "nameJa": "弘前",
+    "prefecture": "Aomori",
+    "lat": 40.5996,
+    "lon": 140.4852,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Aomori",
+    "nameJa": "青森",
+    "prefecture": "Aomori",
+    "lat": 40.83,
+    "lon": 140.7339,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Aomori spring cherry blossom festival trip"
+ },
+ "MWIhng67IjA": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Nyutou",
+    "nameJa": "乳頭温泉",
+    "prefecture": "Akita",
+    "lat": 39.7957,
+    "lon": 140.7797,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Kakunodate",
+    "nameJa": "角館",
+    "prefecture": "Akita",
+    "lat": 39.5917,
+    "lon": 140.5712,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Yokote",
+    "nameJa": "横手",
+    "prefecture": "Akita",
+    "lat": 39.3103,
+    "lon": 140.5605,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Winter Akita: hot spring, samurai town, festival"
+ },
+ "MsskOx7ROis": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Ogi Island",
+    "nameJa": "男木島",
+    "prefecture": "Kagawa",
+    "lat": 34.4251,
+    "lon": 134.06,
+    "kind": "island",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Teshima",
+    "nameJa": "豊島",
+    "prefecture": "Kagawa",
+    "lat": 34.4796,
+    "lon": 134.0703,
+    "kind": "island",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Seto Inland Sea summer: island visits with art and nature"
+ },
+ "N1kQYn3zBqg": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Nagoya",
+    "nameJa": "名古屋",
+    "prefecture": "Aichi",
+    "lat": 35.1688,
+    "lon": 136.8823,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Inuyama",
+    "nameJa": "犬山",
+    "prefecture": "Aichi",
+    "lat": 35.3803,
+    "lon": 136.9456,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nagoya sightseeing and Inuyama castle town"
+ },
+ "N3AH0-6F5iA": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Kyoto",
+    "nameJa": "京都",
+    "prefecture": "Kyoto",
+    "lat": 34.9847,
+    "lon": 135.7577,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Kyoto autumn maple leaf temples and gardens"
+ },
+ "NTJB7reMSpw": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Kanazawa",
+    "nameJa": "金沢",
+    "prefecture": "Ishikawa",
+    "lat": 36.578,
+    "lon": 136.648,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Kanazawa luxury trip with geisha district and gardens"
+ },
+ "Q136JTVBJnc": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Matsushima",
+    "nameJa": "松島",
+    "prefecture": "Miyagi",
+    "lat": 38.3671,
+    "lon": 141.0713,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Sendai",
+    "nameJa": "仙台",
+    "prefecture": "Miyagi",
+    "lat": 38.2678,
+    "lon": 140.8691,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shiraishi",
+    "nameJa": "白石",
+    "prefecture": "Miyagi",
+    "lat": 38.003,
+    "lon": 140.6263,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Miyagi autumn: scenic islands and historic cities"
+ },
+ "S6g6KRTuSDI": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Nezu",
+    "nameJa": "根津",
+    "prefecture": "Tokyo",
+    "lat": 35.7174,
+    "lon": 139.7657,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nezu neighborhood retro shopping and temples"
+ },
+ "U1ug4tCXQ5I": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Nikko",
+    "nameJa": "日光",
+    "prefecture": "Tochigi",
+    "lat": 36.7472,
+    "lon": 139.6219,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nikko: shrines, lakes, and mountain trekking"
+ },
+ "URTTB81Wn78": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Tsuwano",
+    "nameJa": "津和野",
+    "prefecture": "Shimane",
+    "lat": 34.4731,
+    "lon": 131.774,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Arifuku Onsen",
+    "nameJa": "有福温泉",
+    "prefecture": "Shimane",
+    "lat": 34.953,
+    "lon": 132.19,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "manual"
+   }
+  ],
+  "region": null,
+  "note": "Shimane summer: historic castle town and hidden hot spring"
+ },
+ "VtXBq71Cjbg": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Ōmi-Hachiman",
+    "nameJa": "近江八幡",
+    "prefecture": "Shiga",
+    "lat": 35.1287,
+    "lon": 136.0979,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Hikone",
+    "nameJa": "彦根",
+    "prefecture": "Shiga",
+    "lat": 35.2722,
+    "lon": 136.2634,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Chikubushima",
+    "nameJa": "竹生島",
+    "prefecture": "Shiga",
+    "lat": 35.4222,
+    "lon": 136.1437,
+    "kind": "island",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Nagahama",
+    "nameJa": "長浜",
+    "prefecture": "Shiga",
+    "lat": 35.3785,
+    "lon": 136.2652,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Lake Biwa tour: historic towns and island shrine"
+ },
+ "WNy-yJb632U": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Kurayoshi",
+    "nameJa": "倉吉",
+    "prefecture": "Tottori",
+    "lat": 35.4549,
+    "lon": 133.8495,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Yurihama",
+    "nameJa": "湯梨浜町",
+    "prefecture": "Tottori",
+    "lat": 35.4898,
+    "lon": 133.8648,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Tottori Sand Dunes",
+    "nameJa": "鳥取砂丘",
+    "prefecture": "Tottori",
+    "lat": 35.5413,
+    "lon": 134.2277,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Uradome Coast",
+    "nameJa": "浦富海岸",
+    "prefecture": "Tottori",
+    "lat": 35.5871,
+    "lon": 134.2902,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Summer Tottori: white-walled Kurayoshi, sand dunes, coastal scenery"
+ },
+ "_C0vPpzUeFU": {
+  "noLocation": true,
+  "note": "100K subscriber milestone compilation highlights"
+ },
+ "_jnjwt_wpQM": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Yanaka",
+    "nameJa": "谷中",
+    "prefecture": "Tokyo",
+    "lat": 35.7248,
+    "lon": 139.7686,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Yanaka Ginza shopping street retro Tokyo neighborhood"
+ },
+ "bPOZup-EL80": {
+  "noLocation": true,
+  "note": "200K subscriber milestone compilation highlights"
+ },
+ "eJ3GehNdu9A": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Kurashiki",
+    "nameJa": "倉敷",
+    "prefecture": "Okayama",
+    "lat": 34.602,
+    "lon": 133.7658,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Takahashi",
+    "nameJa": "高梁",
+    "prefecture": "Okayama",
+    "lat": 34.7909,
+    "lon": 133.6169,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Okayama: historic Edo-era town and mountain castle"
+ },
+ "ecqPS0iL0c8": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Amanohashidate",
+    "nameJa": "天橋立",
+    "prefecture": "Kyoto",
+    "lat": 35.568,
+    "lon": 135.1906,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Ine",
+    "nameJa": "伊根",
+    "prefecture": "Kyoto",
+    "lat": 35.6759,
+    "lon": 135.2876,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Yosano",
+    "nameJa": "与謝野",
+    "prefecture": "Kyoto",
+    "lat": 35.5433,
+    "lon": 135.1263,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Sea of Japan coastal Kyoto area scenic tour"
+ },
+ "exEd5pT6sdY": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Narai",
+    "nameJa": "奈良井宿",
+    "prefecture": "Nagano",
+    "lat": 35.9646,
+    "lon": 137.8104,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Historic Nakasendo post town overnight"
+ },
+ "f_ArlZnrcIY": {
+  "noLocation": true,
+  "note": "Channel announcement about Thailand tour"
+ },
+ "gEzr2k3tCpA": {
+  "noLocation": true,
+  "note": "Thailand (Royal Thai Navy Academy station)"
+ },
+ "gazFnegU6yY": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Kyoto",
+    "nameJa": "京都",
+    "prefecture": "Kyoto",
+    "lat": 34.9847,
+    "lon": 135.7577,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Amanohashidate",
+    "nameJa": "天橋立",
+    "prefecture": "Kyoto",
+    "lat": 35.568,
+    "lon": 135.1906,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Kyotango",
+    "nameJa": "京丹後",
+    "prefecture": "Kyoto",
+    "lat": 35.7979,
+    "lon": 135.2576,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Kyoto winter: snow temples and northern coastal onsen"
+ },
+ "gdcEUGs_A4s": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Kamakura",
+    "nameJa": "鎌倉",
+    "prefecture": "Kanagawa",
+    "lat": 35.3183,
+    "lon": 139.55,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Kamakura gourmet and temples by Enoden tram"
+ },
+ "gfyWEEpWbJc": {
+  "noLocation": true,
+  "note": "Thailand river town vlog, not Japan"
+ },
+ "hD2Ty6SL7wQ": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Kouri Island",
+    "nameJa": "古宇利島",
+    "prefecture": "Okinawa",
+    "lat": 26.7043,
+    "lon": 128.0181,
+    "kind": "island",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Motobu",
+    "nameJa": "今帰仁村",
+    "prefecture": "Okinawa",
+    "lat": 26.6826,
+    "lon": 127.9729,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Nanjo",
+    "nameJa": "南城市",
+    "prefecture": "Okinawa",
+    "lat": 26.1632,
+    "lon": 127.7706,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shuri",
+    "nameJa": "首里",
+    "prefecture": "Okinawa",
+    "lat": 26.2192,
+    "lon": 127.7256,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Okinawa main island: islands and historic castle"
+ },
+ "iYkbzFGPUis": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Hagi",
+    "nameJa": "萩",
+    "prefecture": "Yamaguchi",
+    "lat": 34.3938,
+    "lon": 131.401,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Hagi: world heritage castle town with historical significance"
+ },
+ "jKVWu91PbE8": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Sado Island",
+    "nameJa": "佐渡島",
+    "prefecture": "Niigata",
+    "lat": 38.0673,
+    "lon": 138.3514,
+    "kind": "island",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shukunegi",
+    "nameJa": "宿根木",
+    "prefecture": "Niigata",
+    "lat": 37.8091,
+    "lon": 138.2439,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Sado Gold Mine",
+    "nameJa": "佐渡金山",
+    "prefecture": "Niigata",
+    "lat": 38.0409,
+    "lon": 138.2578,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Sado Island summer trip with tarai-bune boat rides"
+ },
+ "lmzde489Fsg": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Magome",
+    "nameJa": "馬籠宿",
+    "prefecture": "Gifu",
+    "lat": 35.5265,
+    "lon": 137.5675,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Tsumago",
+    "nameJa": "妻籠宿",
+    "prefecture": "Nagano",
+    "lat": 35.577,
+    "lon": 137.5954,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Historic Nakasendo trail hike between post towns"
+ },
+ "mACoB6idQKo": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Kosuge",
+    "nameJa": "小菅村",
+    "prefecture": "Yamanashi",
+    "lat": 35.7602,
+    "lon": 138.9401,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Mountain village weekend from Tokyo"
+ },
+ "mAFECx4XWrk": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Nagano",
+    "nameJa": "長野",
+    "prefecture": "Nagano",
+    "lat": 36.6431,
+    "lon": 138.1885,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Yudanaka",
+    "nameJa": "湯田中",
+    "prefecture": "Nagano",
+    "lat": 36.7415,
+    "lon": 138.4148,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Obuse",
+    "nameJa": "小布施",
+    "prefecture": "Nagano",
+    "lat": 36.6992,
+    "lon": 138.3131,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nagano winter: temple, hot spring, and snow monkeys"
+ },
+ "mE1T11B_s_I": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Tsuyama",
+    "nameJa": "津山",
+    "prefecture": "Okayama",
+    "lat": 35.0545,
+    "lon": 134.0033,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Katsuyama",
+    "nameJa": "勝山",
+    "prefecture": "Okayama",
+    "lat": 35.0858,
+    "lon": 133.6944,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shinjo",
+    "nameJa": "新庄",
+    "prefecture": "Okayama",
+    "lat": 35.1793,
+    "lon": 133.5679,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Following Izumo Kaido road to Japan's most beautiful village"
+ },
+ "mScREnckwTc": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Sagae",
+    "nameJa": "寒河江市",
+    "prefecture": "Yamagata",
+    "lat": 38.3809,
+    "lon": 140.276,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Mount Gassan",
+    "nameJa": "月山",
+    "prefecture": "Yamagata",
+    "lat": 38.5487,
+    "lon": 140.0268,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Summer Mount Gassan beginner climbing from Sagae"
+ },
+ "mu-QIku2Ls0": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Hakone",
+    "nameJa": "箱根",
+    "prefecture": "Kanagawa",
+    "lat": 35.1897,
+    "lon": 139.0378,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Hakone: lake, volcano, hot spring, and mountain resort"
+ },
+ "opxHyplduA4": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Beppu",
+    "nameJa": "別府",
+    "prefecture": "Oita",
+    "lat": 33.2796,
+    "lon": 131.5003,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Luxury train journey to famous hot spring resort"
+ },
+ "pDoEt6czjRU": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Yokohama",
+    "nameJa": "横浜",
+    "prefecture": "Kanagawa",
+    "lat": 35.4662,
+    "lon": 139.6232,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Yokohama city tour: Chinatown, historic hotel, waterfront"
+ },
+ "t9U8QfOxMMw": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Ainokura",
+    "nameJa": "相倉",
+    "prefecture": "Toyama",
+    "lat": 36.4307,
+    "lon": 136.9141,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Johana",
+    "nameJa": "城端",
+    "prefecture": "Toyama",
+    "lat": 36.5221,
+    "lon": 136.9017,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Himi",
+    "nameJa": "氷見",
+    "prefecture": "Toyama",
+    "lat": 36.8494,
+    "lon": 136.9908,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Takaoka",
+    "nameJa": "高岡",
+    "prefecture": "Toyama",
+    "lat": 36.7413,
+    "lon": 137.0148,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Winter Toyama journey through snow villages and historic cities"
+ },
+ "tPTFTmVdQJQ": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Takayama",
+    "nameJa": "高山",
+    "prefecture": "Gifu",
+    "lat": 36.1411,
+    "lon": 137.2513,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shirakawa",
+    "nameJa": "白川",
+    "prefecture": "Gifu",
+    "lat": 35.6404,
+    "lon": 137.3173,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Gifu winter: historic mountain town and traditional villages"
+ },
+ "ugFitCsSEY0": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Morioka",
+    "nameJa": "盛岡",
+    "prefecture": "Iwate",
+    "lat": 39.7022,
+    "lon": 141.1355,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Hanamaki",
+    "nameJa": "花巻",
+    "prefecture": "Iwate",
+    "lat": 39.3932,
+    "lon": 141.1107,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Hiraizumi",
+    "nameJa": "平泉",
+    "prefecture": "Iwate",
+    "lat": 38.9881,
+    "lon": 141.1176,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Iwate: regional cuisine, hot spring, and world heritage temple"
+ },
+ "un5qfRREwBE": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Himeji",
+    "nameJa": "姫路",
+    "prefecture": "Hyogo",
+    "lat": 34.8265,
+    "lon": 134.6908,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Asago",
+    "nameJa": "朝来",
+    "prefecture": "Hyogo",
+    "lat": 35.3398,
+    "lon": 134.8527,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Kinosaki",
+    "nameJa": "城崎",
+    "prefecture": "Hyogo",
+    "lat": 35.6285,
+    "lon": 134.8109,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Hyogo traverse: castles and hot spring town"
+ },
+ "yScAzoHWmw8": {
+  "scope": "spot",
+  "places": [
+   {
+    "name": "Ito",
+    "nameJa": "伊東",
+    "prefecture": "Shizuoka",
+    "lat": 34.9756,
+    "lon": 139.0923,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Ito hot spring Showa-era atmosphere"
+ },
+ "ywJlybnCnOg": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Okayama",
+    "nameJa": "岡山",
+    "prefecture": "Okayama",
+    "lat": 34.6668,
+    "lon": 133.9183,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Bisei",
+    "nameJa": "美星",
+    "prefecture": "Okayama",
+    "lat": 34.6867,
+    "lon": 133.5464,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Okayama and Bisei area folk traditions and astronomy"
+ },
+ "zTpXlhjKW5Q": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Ouchijuku",
+    "nameJa": "大内宿",
+    "prefecture": "Fukushima",
+    "lat": 37.3336,
+    "lon": 139.8607,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Ashinomaki Onsen",
+    "nameJa": "芦ノ牧温泉",
+    "prefecture": "Fukushima",
+    "lat": 37.3955,
+    "lon": 139.9322,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Aizuwakamatsu",
+    "nameJa": "会津若松",
+    "prefecture": "Fukushima",
+    "lat": 37.5086,
+    "lon": 139.9301,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Aizu Railway stopover autumn autumn trip"
+ }
+}

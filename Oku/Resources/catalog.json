@@ -1,0 +1,1713 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-05T18:50:45Z",
+  "channels": [
+    {
+      "id": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "Maibaru Travel"
+    }
+  ],
+  "places": [
+    {
+      "id": "custom:ainokura",
+      "name": "Ainokura",
+      "prefecture": "Toyama",
+      "lat": 36.4307,
+      "lon": 136.9141,
+      "kind": "village"
+    },
+    {
+      "id": "custom:amanohashidate",
+      "name": "Amanohashidate",
+      "prefecture": "Kyoto",
+      "lat": 35.568,
+      "lon": 135.1906,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:arifuku-onsen",
+      "name": "Arifuku Onsen",
+      "prefecture": "Shimane",
+      "lat": 34.953,
+      "lon": 132.19,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:ashinomaki-onsen",
+      "name": "Ashinomaki Onsen",
+      "prefecture": "Fukushima",
+      "lat": 37.3955,
+      "lon": 139.9322,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:bisei",
+      "name": "Bisei",
+      "prefecture": "Okayama",
+      "lat": 34.6867,
+      "lon": 133.5464,
+      "kind": "town"
+    },
+    {
+      "id": "custom:gujo-hachiman",
+      "name": "Gujo Hachiman",
+      "prefecture": "Gifu",
+      "lat": 35.7419,
+      "lon": 136.9474,
+      "kind": "town"
+    },
+    {
+      "id": "custom:hida-furukawa",
+      "name": "Hida Furukawa",
+      "prefecture": "Gifu",
+      "lat": 36.2368,
+      "lon": 137.1896,
+      "kind": "town"
+    },
+    {
+      "id": "custom:hida-osaka",
+      "name": "Hida Osaka",
+      "prefecture": "Gifu",
+      "lat": 35.9507,
+      "lon": 137.257,
+      "kind": "town"
+    },
+    {
+      "id": "custom:kyotango",
+      "name": "Kyotango",
+      "prefecture": "Kyoto",
+      "lat": 35.7979,
+      "lon": 135.2576,
+      "kind": "city"
+    },
+    {
+      "id": "custom:nyutou",
+      "name": "Nyutou",
+      "prefecture": "Akita",
+      "lat": 39.7957,
+      "lon": 140.7797,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:obasute",
+      "name": "Obasute",
+      "prefecture": "Nagano",
+      "lat": 36.5026,
+      "lon": 138.0933,
+      "kind": "town"
+    },
+    {
+      "id": "custom:ouchijuku",
+      "name": "Ouchijuku",
+      "prefecture": "Fukushima",
+      "lat": 37.3336,
+      "lon": 139.8607,
+      "kind": "town"
+    },
+    {
+      "id": "custom:sado-gold-mine",
+      "name": "Sado Gold Mine",
+      "prefecture": "Niigata",
+      "lat": 38.0409,
+      "lon": 138.2578,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:shimonada-station",
+      "name": "Shimonada Station",
+      "prefecture": "Ehime",
+      "lat": 33.6554,
+      "lon": 132.5894,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:tomonoura",
+      "name": "Tomonoura",
+      "prefecture": "Hiroshima",
+      "lat": 34.3809,
+      "lon": 133.3803,
+      "kind": "town"
+    },
+    {
+      "id": "custom:tottori-sand-dunes",
+      "name": "Tottori Sand Dunes",
+      "prefecture": "Tottori",
+      "lat": 35.5413,
+      "lon": 134.2277,
+      "kind": "spot"
+    },
+    {
+      "id": "custom:uradome-coast",
+      "name": "Uradome Coast",
+      "prefecture": "Tottori",
+      "lat": 35.5871,
+      "lon": 134.2902,
+      "kind": "area"
+    },
+    {
+      "id": "custom:yunotsu-onsen",
+      "name": "Yunotsu Onsen",
+      "prefecture": "Shimane",
+      "lat": 35.0964,
+      "lon": 132.3495,
+      "kind": "spot"
+    },
+    {
+      "id": "gn:10341434",
+      "name": "Kashiko Island",
+      "prefecture": "Mie",
+      "lat": 34.3083,
+      "lon": 136.81773,
+      "kind": "island"
+    },
+    {
+      "id": "gn:11468431",
+      "name": "Matsusaka",
+      "prefecture": "Mie",
+      "lat": 34.57895,
+      "lon": 136.53706,
+      "kind": "city"
+    },
+    {
+      "id": "gn:11611221",
+      "name": "Himi",
+      "prefecture": "Toyama",
+      "lat": 36.84666,
+      "lon": 136.98355,
+      "kind": "city"
+    },
+    {
+      "id": "gn:11612477",
+      "name": "Asago",
+      "prefecture": "Hyogo",
+      "lat": 35.25908,
+      "lon": 134.81392,
+      "kind": "city"
+    },
+    {
+      "id": "gn:11776759",
+      "name": "Hiraizumi",
+      "prefecture": "Iwate",
+      "lat": 38.9884,
+      "lon": 141.10728,
+      "kind": "area"
+    },
+    {
+      "id": "gn:11777417",
+      "name": "Uchiko",
+      "prefecture": "Ehime",
+      "lat": 33.54993,
+      "lon": 132.6471,
+      "kind": "town"
+    },
+    {
+      "id": "gn:11790365",
+      "name": "Nezu",
+      "prefecture": "Tokyo",
+      "lat": 35.71886,
+      "lon": 139.76467,
+      "kind": "area"
+    },
+    {
+      "id": "gn:13156737",
+      "name": "Kosuge",
+      "prefecture": "Yamanashi",
+      "lat": 35.76012,
+      "lon": 138.94016,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1848126",
+      "name": "Yudanaka",
+      "prefecture": "Nagano",
+      "lat": 36.74245,
+      "lon": 138.41651,
+      "kind": "area"
+    },
+    {
+      "id": "gn:1848354",
+      "name": "Yokohama",
+      "prefecture": "Kanagawa",
+      "lat": 35.43333,
+      "lon": 139.65,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1848543",
+      "name": "Yanaka",
+      "prefecture": "Tokyo",
+      "lat": 35.72697,
+      "lon": 139.76523,
+      "kind": "area"
+    },
+    {
+      "id": "gn:1848573",
+      "name": "Yanagawa",
+      "prefecture": "Fukuoka",
+      "lat": 33.16667,
+      "lon": 130.4,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1849519",
+      "name": "Tsuyama",
+      "prefecture": "Okayama",
+      "lat": 35.05215,
+      "lon": 133.99885,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1849523",
+      "name": "Tsuwano",
+      "prefecture": "Shimane",
+      "lat": 34.46667,
+      "lon": 131.76667,
+      "kind": "town"
+    },
+    {
+      "id": "gn:1850034",
+      "name": "Tondabayashicho",
+      "prefecture": "Osaka",
+      "lat": 34.50065,
+      "lon": 135.60211,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1850355",
+      "name": "Te Shima",
+      "prefecture": "Kagawa",
+      "lat": 34.47959,
+      "lon": 134.07416,
+      "kind": "island"
+    },
+    {
+      "id": "gn:1850892",
+      "name": "Takayama",
+      "prefecture": "Gifu",
+      "lat": 36.13333,
+      "lon": 137.25,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1851032",
+      "name": "Takaoka",
+      "prefecture": "Toyama",
+      "lat": 36.75,
+      "lon": 137.01667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1851137",
+      "name": "Takahashi",
+      "prefecture": "Okayama",
+      "lat": 34.78333,
+      "lon": 133.61667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1851641",
+      "name": "Shuri-ikehatacho",
+      "prefecture": "Okinawa",
+      "lat": 26.22083,
+      "lon": 127.7175,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1851903",
+      "name": "Shirakawa Cho",
+      "prefecture": "Gifu",
+      "lat": 35.60853,
+      "lon": 137.23547,
+      "kind": "town"
+    },
+    {
+      "id": "gn:1852092",
+      "name": "Shinjo",
+      "prefecture": "Okayama",
+      "lat": 35.16667,
+      "lon": 133.56667,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1853314",
+      "name": "Sadoga Shima",
+      "prefecture": "Niigata",
+      "lat": 38.02447,
+      "lon": 138.39464,
+      "kind": "island"
+    },
+    {
+      "id": "gn:1853909",
+      "name": "Osaka",
+      "prefecture": "Osaka",
+      "lat": 34.69379,
+      "lon": 135.50107,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1853992",
+      "name": "Onomichi",
+      "prefecture": "Hiroshima",
+      "lat": 34.41667,
+      "lon": 133.2,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1854107",
+      "name": "Omoricho",
+      "prefecture": "Shimane",
+      "lat": 35.11667,
+      "lon": 132.45,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1854157",
+      "name": "Omi",
+      "prefecture": "Nagano",
+      "lat": 36.45,
+      "lon": 138.05,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1854383",
+      "name": "Okayama",
+      "prefecture": "Okayama",
+      "lat": 34.65,
+      "lon": 133.93333,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1854638",
+      "name": "Ogi Shima",
+      "prefecture": "Kagawa",
+      "lat": 34.42651,
+      "lon": 134.06037,
+      "kind": "island"
+    },
+    {
+      "id": "gn:1854798",
+      "name": "Obuse",
+      "prefecture": "Nagano",
+      "lat": 36.69595,
+      "lon": 138.31404,
+      "kind": "town"
+    },
+    {
+      "id": "gn:1855395",
+      "name": "Nikko",
+      "prefecture": "Tochigi",
+      "lat": 36.75,
+      "lon": 139.61667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1855612",
+      "name": "Nara-shi",
+      "prefecture": "Nara",
+      "lat": 34.68505,
+      "lon": 135.80485,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1855713",
+      "name": "Nakijin",
+      "prefecture": "Okinawa",
+      "lat": 26.67583,
+      "lon": 127.97167,
+      "kind": "town"
+    },
+    {
+      "id": "gn:1856057",
+      "name": "Nagoya",
+      "prefecture": "Aichi",
+      "lat": 35.18147,
+      "lon": 136.90641,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1856215",
+      "name": "Nagano",
+      "prefecture": "Nagano",
+      "lat": 36.65,
+      "lon": 138.18333,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1856243",
+      "name": "Nagahama",
+      "prefecture": "Shiga",
+      "lat": 35.38333,
+      "lon": 136.26667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1857062",
+      "name": "Mino",
+      "prefecture": "Gifu",
+      "lat": 35.53333,
+      "lon": 136.91667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1857519",
+      "name": "Matsumoto",
+      "prefecture": "Nagano",
+      "lat": 36.23333,
+      "lon": 137.96667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1857910",
+      "name": "Kyoto",
+      "prefecture": "Kyoto",
+      "lat": 35.02107,
+      "lon": 135.75385,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1858301",
+      "name": "Kurayoshi",
+      "prefecture": "Tottori",
+      "lat": 35.43333,
+      "lon": 133.81667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1858311",
+      "name": "Kurashiki",
+      "prefecture": "Okayama",
+      "lat": 34.58333,
+      "lon": 133.76667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1858639",
+      "name": "Kouri Shima",
+      "prefecture": "Okinawa",
+      "lat": 26.70528,
+      "lon": 128.01861,
+      "kind": "island"
+    },
+    {
+      "id": "gn:1859439",
+      "name": "Kinosaki",
+      "prefecture": "Hyogo",
+      "lat": 35.61667,
+      "lon": 134.81667,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1859767",
+      "name": "Katsuyama",
+      "prefecture": "Okayama",
+      "lat": 35.08333,
+      "lon": 133.68333,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1860243",
+      "name": "Kanazawa",
+      "prefecture": "Ishikawa",
+      "lat": 36.6,
+      "lon": 136.61667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1860526",
+      "name": "Kamikochi",
+      "prefecture": "Nagano",
+      "lat": 36.25168,
+      "lon": 137.63818,
+      "kind": "region"
+    },
+    {
+      "id": "gn:1860672",
+      "name": "Kamakura",
+      "prefecture": "Kanagawa",
+      "lat": 35.31085,
+      "lon": 139.54698,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1860974",
+      "name": "Johana",
+      "prefecture": "Toyama",
+      "lat": 36.51518,
+      "lon": 136.90604,
+      "kind": "village"
+    },
+    {
+      "id": "gn:1861290",
+      "name": "Ito",
+      "prefecture": "Shizuoka",
+      "lat": 34.96667,
+      "lon": 139.08333,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1861450",
+      "name": "Ise",
+      "prefecture": "Mie",
+      "lat": 34.48333,
+      "lon": 136.7,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1861528",
+      "name": "Inuyama",
+      "prefecture": "Aichi",
+      "lat": 35.37995,
+      "lon": 136.94295,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1861597",
+      "name": "Ine Cho",
+      "prefecture": "Kyoto",
+      "lat": 35.71415,
+      "lon": 135.24768,
+      "kind": "town"
+    },
+    {
+      "id": "gn:1862627",
+      "name": "Himeji",
+      "prefecture": "Hyogo",
+      "lat": 34.81667,
+      "lon": 134.7,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1862636",
+      "name": "Hikone",
+      "prefecture": "Shiga",
+      "lat": 35.25,
+      "lon": 136.25,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1863357",
+      "name": "Hakone",
+      "prefecture": "Kanagawa",
+      "lat": 35.18945,
+      "lon": 139.02649,
+      "kind": "town"
+    },
+    {
+      "id": "gn:1863418",
+      "name": "Hagi",
+      "prefecture": "Yamaguchi",
+      "lat": 34.4,
+      "lon": 131.41667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1863451",
+      "name": "Omihachiman",
+      "prefecture": "Shiga",
+      "lat": 35.12861,
+      "lon": 136.0976,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1863623",
+      "name": "Ginza",
+      "prefecture": "Tokyo",
+      "lat": 35.67184,
+      "lon": 139.76717,
+      "kind": "area"
+    },
+    {
+      "id": "gn:1863641",
+      "name": "Gifu",
+      "prefecture": "Gifu",
+      "lat": 35.42291,
+      "lon": 136.76039,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1863967",
+      "name": "Fukuoka",
+      "prefecture": "Fukuoka",
+      "lat": 33.6,
+      "lon": 130.41667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1864593",
+      "name": "Chikubu-shima",
+      "prefecture": null,
+      "lat": 35.42165,
+      "lon": 136.14378,
+      "kind": "island"
+    },
+    {
+      "id": "gn:1864750",
+      "name": "Beppu",
+      "prefecture": "Oita",
+      "lat": 33.27945,
+      "lon": 131.49751,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1926055",
+      "name": "Ozu",
+      "prefecture": "Ehime",
+      "lat": 33.5,
+      "lon": 132.55,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2110498",
+      "name": "Yonezawa",
+      "prefecture": "Yamagata",
+      "lat": 37.91,
+      "lon": 140.11667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2110506",
+      "name": "Yokote",
+      "prefecture": "Akita",
+      "lat": 39.31691,
+      "lon": 140.55034,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2110558",
+      "name": "Yamadera",
+      "prefecture": "Yamagata",
+      "lat": 38.30694,
+      "lon": 140.43528,
+      "kind": "village"
+    },
+    {
+      "id": "gn:2111016",
+      "name": "Shiroishi",
+      "prefecture": "Miyagi",
+      "lat": 38.00333,
+      "lon": 140.61833,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2111021",
+      "name": "Shirataka Machi",
+      "prefecture": "Yamagata",
+      "lat": 38.20055,
+      "lon": 140.08261,
+      "kind": "town"
+    },
+    {
+      "id": "gn:2111149",
+      "name": "Sendai",
+      "prefecture": "Miyagi",
+      "lat": 38.26667,
+      "lon": 140.86667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2111248",
+      "name": "Sagae",
+      "prefecture": "Yamagata",
+      "lat": 38.3725,
+      "lon": 140.2725,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2111834",
+      "name": "Morioka",
+      "prefecture": "Iwate",
+      "lat": 39.7,
+      "lon": 141.15,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2111964",
+      "name": "Matsushima",
+      "prefecture": "Miyagi",
+      "lat": 38.37357,
+      "lon": 141.06105,
+      "kind": "town"
+    },
+    {
+      "id": "gn:2112454",
+      "name": "Kakunodatemachi",
+      "prefecture": "Akita",
+      "lat": 39.58926,
+      "lon": 140.56724,
+      "kind": "town"
+    },
+    {
+      "id": "gn:2112823",
+      "name": "Hanamaki",
+      "prefecture": "Iwate",
+      "lat": 39.38333,
+      "lon": 141.11667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2112868",
+      "name": "Ga Ssan",
+      "prefecture": "Yamagata",
+      "lat": 38.54556,
+      "lon": 140.02694,
+      "kind": "spot"
+    },
+    {
+      "id": "gn:2114088",
+      "name": "Ginzan-onsen",
+      "prefecture": "Yamagata",
+      "lat": 38.56722,
+      "lon": 140.52556,
+      "kind": "area"
+    },
+    {
+      "id": "gn:2130057",
+      "name": "Hirosaki",
+      "prefecture": "Aomori",
+      "lat": 40.59306,
+      "lon": 140.4725,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2130306",
+      "name": "Furano",
+      "prefecture": "Hokkaido",
+      "lat": 43.35,
+      "lon": 142.38333,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2130531",
+      "name": "Biei",
+      "prefecture": "Hokkaido",
+      "lat": 43.58444,
+      "lon": 142.45972,
+      "kind": "town"
+    },
+    {
+      "id": "gn:2130629",
+      "name": "Asahikawa",
+      "prefecture": "Hokkaido",
+      "lat": 43.77063,
+      "lon": 142.36489,
+      "kind": "city"
+    },
+    {
+      "id": "gn:2130658",
+      "name": "Aomori",
+      "prefecture": "Aomori",
+      "lat": 40.81667,
+      "lon": 140.73333,
+      "kind": "city"
+    },
+    {
+      "id": "gn:6698017",
+      "name": "Narai",
+      "prefecture": "Nagano",
+      "lat": 35.96606,
+      "lon": 137.81267,
+      "kind": "village"
+    },
+    {
+      "id": "gn:6698069",
+      "name": "Tsumago",
+      "prefecture": "Nagano",
+      "lat": 35.57699,
+      "lon": 137.59535,
+      "kind": "village"
+    },
+    {
+      "id": "gn:6698070",
+      "name": "Magome",
+      "prefecture": "Gifu",
+      "lat": 35.5265,
+      "lon": 137.56745,
+      "kind": "village"
+    },
+    {
+      "id": "gn:6822111",
+      "name": "Azumino",
+      "prefecture": "Nagano",
+      "lat": 36.28815,
+      "lon": 137.88705,
+      "kind": "city"
+    },
+    {
+      "id": "gn:6822148",
+      "name": "Aizu-Wakamatsu",
+      "prefecture": "Fukushima",
+      "lat": 37.49142,
+      "lon": 139.94546,
+      "kind": "city"
+    },
+    {
+      "id": "gn:6822223",
+      "name": "Nanjo",
+      "prefecture": "Okinawa",
+      "lat": 26.14447,
+      "lon": 127.76697,
+      "kind": "city"
+    },
+    {
+      "id": "gn:7392259",
+      "name": "Yurihama Cho",
+      "prefecture": "Tottori",
+      "lat": 35.47347,
+      "lon": 133.90776,
+      "kind": "town"
+    },
+    {
+      "id": "gn:7412208",
+      "name": "Yosano Cho",
+      "prefecture": "Kyoto",
+      "lat": 35.51002,
+      "lon": 135.10215,
+      "kind": "town"
+    },
+    {
+      "id": "gn:7422816",
+      "name": "Dazaifu",
+      "prefecture": "Fukuoka",
+      "lat": 33.51278,
+      "lon": 130.52389,
+      "kind": "city"
+    },
+    {
+      "id": "gn:8728216",
+      "name": "Shukunegi",
+      "prefecture": "Niigata",
+      "lat": 37.8075,
+      "lon": 138.24261,
+      "kind": "village"
+    }
+  ],
+  "videos": [
+    {
+      "id": "WNy-yJb632U",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "時が止まる夏、鳥取へ｜白壁の町・倉吉から、青い日本海と鳥取砂丘へ",
+      "publishedAt": "2026-08-16T11:00:20Z",
+      "durationSec": 1697,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1858301",
+        "gn:7392259",
+        "custom:tottori-sand-dunes",
+        "custom:uradome-coast"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "VtXBq71Cjbg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "懐かしき水郷 🍃近江八幡から始まる、琵琶湖の歴史と自然を巡る滋賀旅｜彦根城｜竹生島",
+      "publishedAt": "2026-05-23T06:30:24Z",
+      "durationSec": 1794,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1863451",
+        "gn:1862636",
+        "gn:1864593",
+        "gn:1856243"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "EFn3dG6aIXw",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "美しい日本のふるさとへ。春の山形をローカル線で巡る｜味覚と原風景の旅",
+      "publishedAt": "2026-04-25T09:00:18Z",
+      "durationSec": 1839,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:2110498",
+        "gn:2111021"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "hD2Ty6SL7wQ",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "最高の沖縄旅行！本島をのんびり巡る、ノスタルジックな2泊3日｜古宇利島｜今帰仁村｜南城市",
+      "publishedAt": "2026-04-04T07:01:44Z",
+      "durationSec": 1936,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1858639",
+        "gn:1855713",
+        "gn:6822223",
+        "gn:1851641"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "opxHyplduA4",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "豪華特急列車で行く別府温泉！湯の街で癒される極上の休日｜特急かんぱち｜大分県",
+      "publishedAt": "2026-03-27T09:01:03Z",
+      "durationSec": 1547,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1864750"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "MWIhng67IjA",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "冬の秋田❄️幻想的なかまくら祭りと憧れの秘湯「鶴の湯」を巡る旅",
+      "publishedAt": "2026-02-15T01:30:31Z",
+      "durationSec": 1514,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "custom:nyutou",
+        "gn:2112454",
+        "gn:2110506"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "t9U8QfOxMMw",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "美しき富山の冬、童話の世界へ❄️雪深い隠れ里と絶景を巡る旅｜雨晴海岸｜氷見｜相倉合掌造り集落｜高岡",
+      "publishedAt": "2026-01-18T01:02:00Z",
+      "durationSec": 1953,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "custom:ainokura",
+        "gn:1860974",
+        "gn:11611221",
+        "gn:1851032"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "6fL9aDhAlzs",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "冬の北海道｜富良野線で巡る、白銀の美瑛・富良野・旭川 2泊3日の旅",
+      "publishedAt": "2026-01-02T11:18:12Z",
+      "durationSec": 1954,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:2130306",
+        "gn:2130531",
+        "gn:2130629"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "pDoEt6czjRU",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "１泊で横浜を楽しみ尽くす！船で行く中華街と憧れのクラシックホテルに泊まる大人の定番旅",
+      "publishedAt": "2025-12-19T09:02:00Z",
+      "durationSec": 1318,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1848354"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "un5qfRREwBE",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "秋の兵庫を縦断する旅🍁 天空の城と城崎温泉を目指して｜竹田城跡・姫路城",
+      "publishedAt": "2025-12-06T07:01:06Z",
+      "durationSec": 1930,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1862627",
+        "gn:11612477",
+        "gn:1859439"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "Q136JTVBJnc",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "時が止まる600年の宿と紅葉の松島・仙台、2泊3日の大人旅｜鎌先温泉｜宮城旅行",
+      "publishedAt": "2025-11-29T09:01:37Z",
+      "durationSec": 1833,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:2111964",
+        "gn:2111149",
+        "gn:2111016"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "U1ug4tCXQ5I",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "日光を楽しみ尽くす黄金ルート🍁奥日光で癒される1泊2日の旅｜日光東照宮｜中禅寺湖｜戦場ヶ原｜栃木県",
+      "publishedAt": "2025-11-15T01:00:47Z",
+      "durationSec": 2044,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1855395"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "ATWu-0gFKYY",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "美しき日本の原風景へ🌾秋の飛騨地方を巡る2泊3日の旅｜白川郷｜飛騨古川｜飛騨小坂",
+      "publishedAt": "2025-09-27T07:00:08Z",
+      "durationSec": 1909,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1851903",
+        "custom:hida-furukawa",
+        "custom:hida-osaka"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "URTTB81Wn78",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "心に残る、あの夏へ。山陰の城下町、津和野で見つけた日本の夏｜島根を巡る鉄道旅｜有福温泉",
+      "publishedAt": "2025-09-06T05:01:10Z",
+      "durationSec": 1957,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1849523",
+        "custom:arifuku-onsen"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "eJ3GehNdu9A",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "江戸時代の風情残る街、倉敷へ。1泊2日で巡る岡山｜備中高梁の夏祭り",
+      "publishedAt": "2025-08-31T01:02:00Z",
+      "durationSec": 1634,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1858311",
+        "gn:1851137"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "Kj25d00_7wU",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "日本の夏休みへ🚃下灘駅から始まる、涙が出るほど懐かしい旅｜愛媛｜四国",
+      "publishedAt": "2025-08-10T01:30:13Z",
+      "durationSec": 1700,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "custom:shimonada-station",
+        "gn:1926055",
+        "gn:11777417"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "MsskOx7ROis",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "日本の夏に会いに行く旅。瀬戸内海の島で過ごす懐かしい時間｜男木島｜豊島",
+      "publishedAt": "2025-08-01T09:00:37Z",
+      "durationSec": 1392,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1854638",
+        "gn:1850355"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "mu-QIku2Ls0",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "箱根ってこんなに楽しい！1泊2日で巡る最高の箱根旅行｜芦ノ湖｜強羅｜大涌谷｜山のホテル",
+      "publishedAt": "2025-06-07T05:02:01Z",
+      "durationSec": 1533,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1863357"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "iYkbzFGPUis",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "憧れの世界遺産の町、萩で過ごす1泊2日｜日本海グルメと歴史探訪｜松下村塾｜山口旅行",
+      "publishedAt": "2025-05-10T05:05:20Z",
+      "durationSec": 1642,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1863418"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "mE1T11B_s_I",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 岡山旅行 】日本で最も美しい村へ🌸出雲街道の宿場町を辿る旅｜新庄村｜津山",
+      "publishedAt": "2025-05-02T09:02:00Z",
+      "durationSec": 1189,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1849519",
+        "gn:1859767",
+        "gn:1852092"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "C2TpXkXAjKk",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "歴史もグルメも観光も🌸春の福岡を全部楽しむ２泊３日｜博多｜太宰府天満宮｜柳川",
+      "publishedAt": "2025-04-20T05:15:00Z",
+      "durationSec": 1756,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1863967",
+        "gn:7422816",
+        "gn:1848573"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "GPTN07dUzv4",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 大阪観光 】定番グルメから穴場スポットまで全部盛りの１泊２日｜道頓堀｜大阪城｜富田林",
+      "publishedAt": "2025-04-04T09:01:20Z",
+      "durationSec": 1385,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1853909",
+        "gn:1850034"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "ugFitCsSEY0",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 岩手旅行 】盛岡グルメ、温泉、世界遺産で岩手県を大満喫｜大沢温泉山水閣｜平泉｜盛岡",
+      "publishedAt": "2025-03-28T09:01:15Z",
+      "durationSec": 1455,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:2111834",
+        "gn:2112823",
+        "gn:11776759"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "gazFnegU6yY",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "1泊2日の京都旅行❄️雪の金閣寺と幻の天ガニを求めて｜京丹後｜天橋立",
+      "publishedAt": "2025-03-07T09:02:00Z",
+      "durationSec": 1295,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1857910",
+        "custom:amanohashidate",
+        "custom:kyotango"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "tPTFTmVdQJQ",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "古き良き日本の冬へ❄️飛騨高山と白川郷を巡る、２泊３日の冬の岐阜旅",
+      "publishedAt": "2025-01-18T09:02:00Z",
+      "durationSec": 1508,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1850892",
+        "gn:1851903"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "mAFECx4XWrk",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "鉄道で巡る冬の長野❄️1泊2日の癒し温泉旅行｜地獄谷温泉｜湯田中｜小布施｜善光寺",
+      "publishedAt": "2025-01-03T09:00:07Z",
+      "durationSec": 1380,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1856215",
+        "gn:1848126",
+        "gn:1854798"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "-asjRYxL4Ec",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "1泊2日で巡る伊勢志摩、心洗われる三重の旅｜伊勢神宮｜おかげ横丁｜松坂牛",
+      "publishedAt": "2024-12-06T09:05:00Z",
+      "durationSec": 1613,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1861450",
+        "gn:10341434",
+        "gn:11468431"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "J-Z2z5R6yTg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 京都観光 】嵐山と最新ホテルで過ごす1泊2日の癒し旅｜シックスセンシズ京都",
+      "publishedAt": "2024-11-09T05:02:00Z",
+      "durationSec": 1801,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1857910"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "jKVWu91PbE8",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "ノスタルジーに包まれる、夏の佐渡島🌾1泊2日であの頃の夏休みを旅しよう｜宿根木｜佐渡金山｜新潟",
+      "publishedAt": "2024-10-11T09:01:04Z",
+      "durationSec": 1511,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1853314",
+        "gn:8728216",
+        "custom:sado-gold-mine"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "3DrYWgzRJXg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 島根旅行 】伝統と温泉を満喫する1泊2日｜石見銀山｜石見神楽｜温泉津温泉",
+      "publishedAt": "2024-09-29T03:00:02Z",
+      "durationSec": 1375,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1854107",
+        "custom:yunotsu-onsen"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "N1kQYn3zBqg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 名古屋観光 】絶対行きたいスポットとグルメ8選｜熱田神宮｜名古屋城｜犬山城下町",
+      "publishedAt": "2024-09-26T03:00:12Z",
+      "durationSec": 1205,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1856057",
+        "gn:1861528"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "mACoB6idQKo",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 山梨旅行 】東京からすぐ！山間の村で暮らすように過ごす週末｜小菅村",
+      "publishedAt": "2024-09-22T03:30:19Z",
+      "durationSec": 1123,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:13156737"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "mScREnckwTc",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "夏の山形⛰️知らなかった、美しき高山の世界！はじめての月山登山｜寒河江市",
+      "publishedAt": "2024-09-08T03:00:39Z",
+      "durationSec": 1701,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:2111248",
+        "gn:2112868"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "1FxydtMSorg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "日本の美しい夏を旅する🌾ローカル線で巡る1泊2日の長野旅行｜安曇野｜松本｜麻績村",
+      "publishedAt": "2024-08-31T01:01:00Z",
+      "durationSec": 1806,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "custom:obasute",
+        "gn:1854157",
+        "gn:6822111",
+        "gn:1857519"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "AnBmbR7U3a8",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "あの夏を、旅する🍃瀬戸内海の絶景と古い町並みを巡るノスタルジックな1泊2日｜尾道｜鞆の浦",
+      "publishedAt": "2024-08-11T01:05:00Z",
+      "durationSec": 1831,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1853992",
+        "custom:tomonoura"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "ecqPS0iL0c8",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 海の京都 】日本の原風景を巡る2日間の夏旅｜天橋立｜伊根｜与謝野",
+      "publishedAt": "2024-06-14T09:00:36Z",
+      "durationSec": 1895,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "custom:amanohashidate",
+        "gn:1861597",
+        "gn:7412208"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "S6g6KRTuSDI",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 東京観光 】下町・根津で過ごすレトロな休日🗼ふくろうカフェ｜根津神社",
+      "publishedAt": "2024-05-25T09:05:00Z",
+      "durationSec": 639,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:11790365"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "M7-DoXO2x80",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 青森旅行 】日本一美しい春を旅しよう🌸桜満開の春の青森｜弘前さくらまつり",
+      "publishedAt": "2024-05-04T09:01:00Z",
+      "durationSec": 1032,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:2130057",
+        "gn:2130658"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "ywJlybnCnOg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 岡山観光 】日本昔ばなしの世界へ🌸1泊2日で備中地方を大満喫",
+      "publishedAt": "2024-04-20T08:01:00Z",
+      "durationSec": 1229,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1854383",
+        "custom:bisei"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "yScAzoHWmw8",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【 伊豆旅行 】昭和の風情ただよう伊東温泉で1泊2日｜大室山｜伊豆シャボテン公園",
+      "publishedAt": "2024-04-14T09:01:00Z",
+      "durationSec": 1481,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1861290"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "2uk1Cv0jNzo",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "冬の山形を巡る旅❄️美しい日本の冬と温泉を味わう1泊2日｜銀山温泉｜山寺",
+      "publishedAt": "2024-03-30T09:01:00Z",
+      "durationSec": 1616,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:2110558",
+        "gn:2114088"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "_jnjwt_wpQM",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "東京観光🗼外国人に人気の下町・谷中で過ごすレトロな休日｜谷中銀座商店街",
+      "publishedAt": "2024-02-02T09:01:00Z",
+      "durationSec": 499,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1848543",
+        "gn:1863623"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "high"
+    },
+    {
+      "id": "G5e1LqoiZjc",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "紅葉の奈良🍁1日で巡る奈良グルメと観光スポット｜東大寺｜奈良公園",
+      "publishedAt": "2023-12-23T00:05:00Z",
+      "durationSec": 1206,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1855612"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "N3AH0-6F5iA",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "そうだ、ベストシーズンの京都行こう🍁2泊3日でめぐる秋の京都旅行",
+      "publishedAt": "2023-12-09T09:01:00Z",
+      "durationSec": 2196,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1857910"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "NTJB7reMSpw",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "1泊2日でちょっと贅沢な金沢旅行！北陸グルメと人気スポット｜ひがし茶屋街｜兼六園",
+      "publishedAt": "2023-11-25T09:03:00Z",
+      "durationSec": 1859,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1860243"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "zTpXlhjKW5Q",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "会津鉄道で巡る1泊2日🍁ぶらり途中下車の旅、美しい日本の秋と絶品グルメ｜大内宿｜芦ノ牧温泉｜会津若松｜福島県",
+      "publishedAt": "2023-11-18T06:01:00Z",
+      "durationSec": 2103,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "custom:ouchijuku",
+        "custom:ashinomaki-onsen",
+        "gn:6822148"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "gdcEUGs_A4s",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "江ノ電で巡る秋晴れの鎌倉🚃グルメと非日常を求めて｜鶴岡八幡宮｜鎌倉大仏",
+      "publishedAt": "2023-11-11T05:00:31Z",
+      "durationSec": 1554,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1860672"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "Kpad7SvrMvA",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "行き先は日本の夏休み🌿長良川を巡る岐阜の鉄道旅｜水のまち郡上八幡、伝統の鵜飼、美濃",
+      "publishedAt": "2023-09-09T09:01:00Z",
+      "durationSec": 1942,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1863641",
+        "custom:gujo-hachiman",
+        "gn:1857062"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "exEd5pT6sdY",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "古き良き日本へ🍃奈良井宿に泊まって江戸時代にタイムスリップ｜中山道｜長野旅行",
+      "publishedAt": "2023-08-26T09:01:00Z",
+      "durationSec": 1170,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:6698017"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "JexgGtA00H8",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "息を呑むほど美しい⛰️日帰りで満喫するベストシーズンの上高地｜長野旅行",
+      "publishedAt": "2023-08-19T09:03:13Z",
+      "durationSec": 1870,
+      "embeddable": true,
+      "scope": "spot",
+      "placeIds": [
+        "gn:1860526"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "lmzde489Fsg",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "【長野/岐阜旅】江戸時代の宿場町を歩く🍃馬籠宿と妻籠宿で出会う、日本の原風景｜中山道",
+      "publishedAt": "2023-06-30T09:01:00Z",
+      "durationSec": 1873,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:6698070",
+        "gn:6698069"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    }
+  ]
+}
