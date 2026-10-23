@@ -45,7 +45,9 @@ pipeline/.venv/bin/pytest pipeline/tests
    unresolved = not in the catalog. `manual` = an override was applied.
 
 ## Review and fix workflow
-1. `python3 pipeline/build.py`, open `pipeline/out/review.html`. Rows are sorted unresolved, low, medium, high.
+1. `python3 pipeline/build.py`, open `pipeline/out/review.html`. Flagged rows come first (⚠: places pinned by
+   name lookup instead of GeoNames, title matching disagreeing with the LLM, places >150 km apart, low
+   confidence). Tick "reviewed" as you go (stored in your browser only) and use "hide reviewed".
    Click a row to zoom the map to it; the filter box searches titles, places, scope, confidence.
 2. For a wrong row, open its "override" fold, copy the JSON snippet (pre-filled with the current guess)
    into `overrides.json`, fix it, and re-run `build.py`. Skipped non-Japan videos are listed at the bottom.

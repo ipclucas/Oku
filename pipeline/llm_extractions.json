@@ -284,6 +284,53 @@
   "region": null,
   "note": "Fukuoka spring: food, temples, and boat tours"
  },
+ "E0ux_as0N-s": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Chiwata Station",
+    "nameJa": "千綿駅",
+    "prefecture": "Nagasaki",
+    "lat": 33.013,
+    "lon": 129.9457,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Hasami",
+    "nameJa": "波佐見町",
+    "prefecture": "Nagasaki",
+    "lat": 33.1328,
+    "lon": 129.8999,
+    "kind": "town",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Shimabara",
+    "nameJa": "島原市",
+    "prefecture": "Nagasaki",
+    "lat": 32.7881,
+    "lon": 130.3705,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Unzen Onsen",
+    "nameJa": "雲仙温泉",
+    "prefecture": "Nagasaki",
+    "lat": 32.7421,
+    "lon": 130.2617,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nagasaki rail trip: seaside station, Hasami pottery town, Shimabara, Unzen onsen"
+ },
  "EFn3dG6aIXw": {
   "scope": "route",
   "places": [
@@ -354,6 +401,43 @@
   ],
   "region": null,
   "note": "Osaka sightseeing: urban attractions and historic temple town"
+ },
+ "HODdwJid6l0": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Asuka",
+    "nameJa": "明日香村",
+    "prefecture": "Nara",
+    "lat": 34.4711,
+    "lon": 135.8215,
+    "kind": "village",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Imaicho",
+    "nameJa": "今井町",
+    "prefecture": "Nara",
+    "lat": 34.3654,
+    "lon": 135.7075,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Yamanobe no Michi",
+    "nameJa": "山の辺の道",
+    "prefecture": "Nara",
+    "lat": 34.6473,
+    "lon": 135.8444,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Nara's oldest road: cycling Asuka, Edo-era Imaicho, walking the Yamanobe-no-michi"
  },
  "J-Z2z5R6yTg": {
   "scope": "spot",

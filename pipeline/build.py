@@ -70,9 +70,12 @@ def main():
             if vid not in known and not vid.startswith("_"):
                 print("warning: %s has an entry for unknown video id %s" % (name, vid))
 
+    # "_note"-style keys are comments, but YouTube ids can start with "_" too, so known ids always count.
+    def entries(d):
+        return {k: v for k, v in d.items() if k in known or not k.startswith("_")}
+
     try:
-        records = build_records(raw_channels, gaz, {k: v for k, v in overrides.items() if not k.startswith("_")},
-                                {k: v for k, v in llm.items() if not k.startswith("_")})
+        records = build_records(raw_channels, gaz, entries(overrides), entries(llm))
         catalog = make_catalog(records, raw_channels, gaz)
         validate_catalog(catalog)
     except CatalogError as e:

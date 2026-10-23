@@ -67,6 +67,7 @@ def _blank(raw_video, channel_id):
         "embeddable": raw_video["embeddable"],
         "scope": None, "placeIds": [], "regionId": None, "anchor": None, "confidence": None,
         "status": "unresolved", "source": "geonames", "matches": [], "note": "",
+        "geonamesPlaceIds": [],     # GeoNames-only guess, kept for the review page's disagreement flag
     }
 
 
@@ -78,6 +79,7 @@ def build_records(raw_channels, gaz, overrides, llm):
             rec = _blank(v, raw["channel"]["id"])
             ext = extract_video(v, gaz)
             rec.update(status=ext.status, scope=ext.scope, placeIds=list(ext.places), regionId=ext.region_id,
+                       geonamesPlaceIds=list(ext.places) + ([ext.region_id] if ext.region_id else []),
                        confidence=ext.confidence, matches=ext.matches, note=ext.note)
             rec["description"] = v.get("description", "")
             llm_entry, override = llm.get(v["id"]), overrides.get(v["id"])

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-05T18:50:45Z",
+  "generatedAt": "2026-10-23T23:08:43Z",
   "channels": [
     {
       "id": "UCRzaLTMGrECyGkjjuT9OFwQ",
@@ -49,6 +49,14 @@
       "kind": "town"
     },
     {
+      "id": "custom:chiwata-station",
+      "name": "Chiwata Station",
+      "prefecture": "Nagasaki",
+      "lat": 33.013,
+      "lon": 129.9457,
+      "kind": "spot"
+    },
+    {
       "id": "custom:gujo-hachiman",
       "name": "Gujo Hachiman",
       "prefecture": "Gifu",
@@ -71,6 +79,14 @@
       "lat": 35.9507,
       "lon": 137.257,
       "kind": "town"
+    },
+    {
+      "id": "custom:imaicho",
+      "name": "Imaicho",
+      "prefecture": "Nara",
+      "lat": 34.3654,
+      "lon": 135.7075,
+      "kind": "area"
     },
     {
       "id": "custom:kyotango",
@@ -137,12 +153,28 @@
       "kind": "spot"
     },
     {
+      "id": "custom:unzen-onsen",
+      "name": "Unzen Onsen",
+      "prefecture": "Nagasaki",
+      "lat": 32.7421,
+      "lon": 130.2617,
+      "kind": "spot"
+    },
+    {
       "id": "custom:uradome-coast",
       "name": "Uradome Coast",
       "prefecture": "Tottori",
       "lat": 35.5871,
       "lon": 134.2902,
       "kind": "area"
+    },
+    {
+      "id": "custom:yamanobe-no-michi",
+      "name": "Yamanobe no Michi",
+      "prefecture": "Nara",
+      "lat": 34.6473,
+      "lon": 135.8444,
+      "kind": "spot"
     },
     {
       "id": "custom:yunotsu-onsen",
@@ -327,6 +359,14 @@
       "lat": 35.16667,
       "lon": 133.56667,
       "kind": "village"
+    },
+    {
+      "id": "gn:1852479",
+      "name": "Shimabara",
+      "prefecture": "Nagasaki",
+      "lat": 32.78333,
+      "lon": 130.36667,
+      "kind": "city"
     },
     {
       "id": "gn:1853314",
@@ -609,14 +649,6 @@
       "kind": "city"
     },
     {
-      "id": "gn:1863623",
-      "name": "Ginza",
-      "prefecture": "Tokyo",
-      "lat": 35.67184,
-      "lon": 139.76717,
-      "kind": "area"
-    },
-    {
       "id": "gn:1863641",
       "name": "Gifu",
       "prefecture": "Gifu",
@@ -647,6 +679,14 @@
       "lat": 33.27945,
       "lon": 131.49751,
       "kind": "city"
+    },
+    {
+      "id": "gn:1864967",
+      "name": "Asuka",
+      "prefecture": "Nara",
+      "lat": 34.48085,
+      "lon": 135.82039,
+      "kind": "town"
     },
     {
       "id": "gn:1926055",
@@ -865,6 +905,14 @@
       "kind": "town"
     },
     {
+      "id": "gn:7418813",
+      "name": "Hasami Cho",
+      "prefecture": "Nagasaki",
+      "lat": 33.1324,
+      "lon": 129.8991,
+      "kind": "town"
+    },
+    {
       "id": "gn:7422816",
       "name": "Dazaifu",
       "prefecture": "Fukuoka",
@@ -882,6 +930,41 @@
     }
   ],
   "videos": [
+    {
+      "id": "HODdwJid6l0",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "日本最古の道を旅する。世界遺産・飛鳥と江戸の町へ｜奈良｜山の辺の道",
+      "publishedAt": "2026-10-23T09:00:14Z",
+      "durationSec": 1725,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1864967",
+        "custom:imaicho",
+        "custom:yamanobe-no-michi"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "E0ux_as0N-s",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "長崎旅行｜列車でたどる日本の原風景、海辺の駅から棚田と温泉の町をめぐる2泊3日",
+      "publishedAt": "2026-10-09T09:00:12Z",
+      "durationSec": 1729,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "custom:chiwata-station",
+        "gn:7418813",
+        "gn:1852479",
+        "custom:unzen-onsen"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium"
+    },
     {
       "id": "WNy-yJb632U",
       "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
@@ -1560,14 +1643,13 @@
       "publishedAt": "2024-02-02T09:01:00Z",
       "durationSec": 499,
       "embeddable": true,
-      "scope": "multi",
+      "scope": "spot",
       "placeIds": [
-        "gn:1848543",
-        "gn:1863623"
+        "gn:1848543"
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "id": "G5e1LqoiZjc",
