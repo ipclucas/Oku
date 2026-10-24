@@ -43,3 +43,21 @@ Rules:
 
 Check that the output parses as JSON and has one key per input id. Reply with the count of entries
 and the noLocation ids.
+
+---
+
+# Haiku title-translation prompt
+
+Used for `out/translate_queue.json` → merge into `translations.json` (`{video id: English title}`).
+
+Translate YouTube travel-video titles (mostly Japanese) into natural English. Input: `<IN>`, a JSON
+array of `{id, title}`. Write `<OUT>`: one JSON object `{"<id>": "<English title>"}` with one entry
+per input id.
+
+Style:
+- Natural and concise, at most about 90 characters. Keep the structure, separating segments with " | ".
+- Romanize place names with standard spellings, and keep natural Japanese terms (onsen, ryokan, -juku).
+- Drop emoji and decorative symbols, but keep episode markers like "EP.3".
+- If a title is already English, return it cleaned up.
+
+Verify the output parses and has one key per input id. Reply with the count only.

@@ -151,7 +151,12 @@ struct JapanMapView: UIViewRepresentable {
         func mapView(_ map: MKMapView, didSelect annotation: MKAnnotation) {
             map.deselectAnnotation(annotation, animated: false)
             if let cluster = annotation as? MKClusterAnnotation {
-                map.showAnnotations(cluster.memberAnnotations, animated: true)
+                // showAnnotations hugs the screen edges; leave room for the pins and the sheet.
+                let rect = cluster.memberAnnotations.reduce(MKMapRect.null) {
+                    $0.union(MKMapRect(origin: MKMapPoint($1.coordinate), size: .init(width: 1, height: 1)))
+                }
+                map.setVisibleMapRect(rect, edgePadding: .init(top: 120, left: 60, bottom: 160, right: 60),
+                                      animated: true)
             } else if let place = annotation as? PlaceAnnotation {
                 onSelectPlace(place.pin.placeId)
             }

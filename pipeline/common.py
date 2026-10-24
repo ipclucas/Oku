@@ -14,6 +14,7 @@ OUT_DIR = PIPELINE_DIR / "out"
 CHANNELS_FILE = PIPELINE_DIR / "channels.json"
 OVERRIDES_FILE = PIPELINE_DIR / "overrides.json"
 LLM_FILE = PIPELINE_DIR / "llm_extractions.json"
+TRANSLATIONS_FILE = PIPELINE_DIR / "translations.json"   # {video id: English title}, from a Haiku pass
 ALIASES_FILE = PIPELINE_DIR / "aliases.json"
 ENV_FILE = REPO_ROOT / ".env"
 INSTALL_TARGET = REPO_ROOT / "Oku" / "Resources" / "catalog.json"

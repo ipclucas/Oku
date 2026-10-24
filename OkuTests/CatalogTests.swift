@@ -35,6 +35,16 @@ struct CatalogTests {
         #expect(catalog.channels.count == 1)
     }
 
+    @Test func translatedTitleIsHeadlineAndOriginalIsSecondary() throws {
+        let videos = Dictionary(uniqueKeysWithValues: try Self.loadSample().videos.map { ($0.id, $0) })
+        let translated = try #require(videos["SAMPLE00001"])
+        #expect(translated.displayTitle == "Onomichi: Japan's Slope Town")
+        #expect(translated.originalTitleIfTranslated == "尾道：坂の町")
+        let plain = try #require(videos["SAMPLE00004"])   // no titleEn in the JSON
+        #expect(plain.displayTitle == "Naoshima Art Island")
+        #expect(plain.originalTitleIfTranslated == nil)
+    }
+
     @Test func rejectsUnsupportedSchemaVersion() throws {
         let json = #"{"schemaVersion": 99, "generatedAt": "x", "channels": [], "places": [], "videos": []}"#
         #expect(throws: CatalogError.self) {

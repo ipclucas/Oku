@@ -50,7 +50,7 @@ def render(records, gaz, path):
     rows, places, foreign = [], {}, []
     for r in records:
         if r["status"] == "foreign":
-            foreign.append({"id": r["id"], "title": r["title"]})
+            foreign.append({"id": r["id"], "title": r["title"], "titleEn": r.get("titleEn")})
             continue
         ids = list(r["placeIds"]) + ([r["regionId"]] if r["regionId"] else [])
         for pid in ids:
@@ -59,7 +59,7 @@ def render(records, gaz, path):
         why = ["%s: %s → %s%s" % (m["src"], m["text"], gaz.places[m["place"]].name,
                                    "" if m["quality"] == "clear" else " (%s)" % m["quality"]) for m in r["matches"]]
         rows.append({
-            "id": r["id"], "title": r["title"], "scope": r["scope"], "state": state,
+            "id": r["id"], "title": r["title"], "titleEn": r.get("titleEn"), "scope": r["scope"], "state": state,
             "source": r["source"], "placeIds": r["placeIds"], "regionId": r["regionId"],
             "why": list(dict.fromkeys(why)), "note": r.get("note", ""),
             "snippet": _snippet(r, gaz) if r["status"] in ("ok", "unresolved", "no-location") else "",
@@ -96,6 +96,7 @@ TEMPLATE = r"""<!doctype html>
  details pre{background:var(--card);border:1px solid var(--line);padding:6px;margin:4px 0;white-space:pre-wrap;word-break:break-all;font-size:12px}
  button{font-size:12px;margin-right:4px}
  .pref{color:#777}a{color:#3b6fd6}
+ .en{display:block;font-weight:600;margin:2px 0}
  .regionpin{width:16px;height:16px;border:3px double #fff;box-shadow:0 0 0 2px var(--c);background:var(--c);border-radius:3px}
  #foreign{padding:8px 12px;font-size:12px;color:#777}
  .flag{color:#d64545;font-size:12px;margin-top:4px}.okbox{font-size:12px;display:block;margin-top:6px}
@@ -140,7 +141,7 @@ for (const [id,b] of Object.entries(byPlace)) {
     ? L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="regionpin" style="--c:${c}"></div>`,iconSize:[16,16]})})
     : L.circleMarker([p.lat,p.lon],{radius:6,color:'#fff',weight:1,fillColor:c,fillOpacity:.9});
   m.bindPopup(`<b>${esc(p.name)}</b> <span class="pref">${esc(p.pref||'')} · ${p.kind}</span><br>`+
-    b.videos.map(v=>`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank">${esc(v.title)}</a> (${v.scope})`).join('<br>'));
+    b.videos.map(v=>`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank">${esc(v.titleEn||v.title)}</a> (${v.scope})`).join('<br>'));
   m.addTo(pins);
 }
 function focusRow(r) {
@@ -166,7 +167,7 @@ D.rows.forEach((r,i)=>{
     ? `<b>region:</b> ${placeLabel(r.regionId)}` + (r.placeIds.length?`<br>members: ${r.placeIds.map(placeLabel).join(', ')}`:'')
     : r.placeIds.map((id,k)=>(r.scope==='route'?`${k+1}. `:'')+placeLabel(id)).join('<br>');
   tr.innerHTML = `<td class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${r.id}/mqdefault.jpg"></td>
-   <td><a href="https://www.youtube.com/watch?v=${r.id}" target="_blank" onclick="event.stopPropagation()">${esc(r.title)}</a><br><span class="pref">${r.id} · ${esc(r.source)}</span></td>
+   <td><a href="https://www.youtube.com/watch?v=${r.id}" target="_blank" onclick="event.stopPropagation()">${esc(r.title)}</a>${r.titleEn?`<span class="en">${esc(r.titleEn)}</span>`:'<br>'}<span class="pref">${r.id} · ${esc(r.source)}</span></td>
    <td>${esc(r.scope||'—')}</td><td>${places||'—'}</td>
    <td><span class="badge" style="background:${COLORS[r.state]||'#888'}">${esc(r.state)}</span>
      ${r.flags.map(f=>`<div class="flag">⚠ ${esc(f)}</div>`).join('')}
@@ -179,7 +180,7 @@ D.rows.forEach((r,i)=>{
   tr.querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();navigator.clipboard.writeText(b.dataset.c==='s'?r.snippet:r.exclude);b.textContent='copied';}));
   const ok = tr.querySelector('.ok'); ok.checked = reviewed.has(r.id); tr.classList.toggle('reviewed', ok.checked);
   ok.addEventListener('change',()=>{ ok.checked?reviewed.add(r.id):reviewed.delete(r.id); saveReviewed(); tr.classList.toggle('reviewed',ok.checked); filt(); });
-  r._tr = tr; r._text = (r.title+' '+r.id+' '+r.scope+' '+r.state+' '+r.source+' '+[...r.placeIds,r.regionId].filter(Boolean).map(id=>{const p=pl(id);return p?p.name+' '+(p.pref||''):id}).join(' ')).toLowerCase();
+  r._tr = tr; r._text = (r.title+' '+(r.titleEn||'')+' '+r.id+' '+r.scope+' '+r.state+' '+r.source+' '+[...r.placeIds,r.regionId].filter(Boolean).map(id=>{const p=pl(id);return p?p.name+' '+(p.pref||''):id}).join(' ')).toLowerCase();
   tbody.appendChild(tr);
 });
 const q = document.getElementById('q'), cnt = document.getElementById('count');
@@ -190,6 +191,6 @@ function filt(){ const t=q.value.toLowerCase().trim(); let n=0;
 q.addEventListener('input',filt); hideok.addEventListener('change',filt); filt();
 const fd = document.getElementById('foreign');
 fd.querySelector('summary').textContent = `Skipped as non-Japan (${D.foreign.length}) — override them if one is wrong`;
-document.getElementById('fl').innerHTML = D.foreign.map(f=>`<div><a href="https://www.youtube.com/watch?v=${f.id}" target="_blank">${esc(f.title)}</a> <span class="pref">${f.id}</span></div>`).join('');
+document.getElementById('fl').innerHTML = D.foreign.map(f=>`<div><a href="https://www.youtube.com/watch?v=${f.id}" target="_blank">${esc(f.title)}</a>${f.titleEn?' — '+esc(f.titleEn):''} <span class="pref">${f.id}</span></div>`).join('');
 </script></body></html>
 """

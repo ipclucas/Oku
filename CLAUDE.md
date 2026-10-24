@@ -46,6 +46,7 @@ The pipeline and app are linked only by this file. Swift mirror: `Oku/Catalog/Ca
   }],
   "videos": [{
     "id": "<youtube id>", "channelId": "UC…", "title": "…", "publishedAt": "ISO-8601",
+    "titleEn": "…",              // English translation (pipeline/translations.json), may be null
     "durationSec": 1260,         // may be null
     "embeddable": true,          // from videos.list status.embeddable
     "scope": "spot",             // spot|multi|route|region (see DECISIONS.md)
@@ -69,7 +70,8 @@ catalog never loses ratings. Ratings for places missing from the catalog are kep
 python3 pipeline/build.py              # cached fetch → extract → out/catalog.json, out/review.html, out/llm_queue.json
 python3 pipeline/build.py --refresh    # re-fetch from YouTube (only step that uses quota)
 # new videos in out/llm_queue.json → run a Haiku subagent pass with pipeline/LLM_PROMPT.md,
-# merge into pipeline/llm_extractions.json, then:
+# merge into pipeline/llm_extractions.json; titles in out/translate_queue.json → Haiku translation pass
+# (same file) → merge into pipeline/translations.json; then:
 python3 pipeline/geocode.py            # fix LLM coordinates via OSM Nominatim (cached, 1 req/s)
 python3 pipeline/build.py --install    # copy catalog into Oku/Resources/
 pipeline/.venv/bin/pytest pipeline/tests

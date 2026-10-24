@@ -111,7 +111,7 @@ def make_catalog(records, raw_channels, gaz):
             "id": r["id"], "channelId": r["channelId"], "title": r["title"], "publishedAt": r["publishedAt"],
             "durationSec": r["durationSec"], "embeddable": r["embeddable"], "scope": r["scope"],
             "placeIds": r["placeIds"], "regionId": r["regionId"], "anchor": r["anchor"],
-            "confidence": r["confidence"],
+            "confidence": r["confidence"], "titleEn": r.get("titleEn"),
         })
     videos.sort(key=lambda v: (v["publishedAt"], v["id"]), reverse=True)
     used = set()

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-23T23:08:43Z",
+  "generatedAt": "2026-10-24T00:03:48Z",
   "channels": [
     {
       "id": "UCRzaLTMGrECyGkjjuT9OFwQ",
@@ -945,7 +945,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Walking Japan's Oldest Road: UNESCO Asuka and Edo-Era Towns | Nara | Yamanobe no Michi"
     },
     {
       "id": "E0ux_as0N-s",
@@ -963,7 +964,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Nagasaki Trip | 2 Nights 3 Days by Train Through Rural Japan, From Seaside Stations to Rice Terraces"
     },
     {
       "id": "WNy-yJb632U",
@@ -981,7 +983,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "A Summer Frozen in Time in Tottori | From White-Walled Kurayoshi to the Sea of Japan and Sand Dunes"
     },
     {
       "id": "VtXBq71Cjbg",
@@ -999,7 +1002,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Nostalgic Water Town: Shiga Trip From Omihachiman Through Lake Biwa's History | Hikone Castle | Chikubujima"
     },
     {
       "id": "EFn3dG6aIXw",
@@ -1015,7 +1019,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Beautiful Japanese Countryside: Spring in Yamagata by Local Train | Flavors and Landscapes"
     },
     {
       "id": "hD2Ty6SL7wQ",
@@ -1033,7 +1038,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Best of Okinawa: A Nostalgic 2 Nights 3 Days Slow Tour of the Main Island | Kouri | Nakijin | Nanjo"
     },
     {
       "id": "opxHyplduA4",
@@ -1048,7 +1054,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Beppu Onsen by Luxury Express Train | A Relaxing Holiday in a Hot Spring Town | Kanpachi | Oita"
     },
     {
       "id": "MWIhng67IjA",
@@ -1065,7 +1072,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Winter in Akita: Dreamlike Kamakura Snow Festival and the Legendary Secret Onsen Tsuru no Yu"
     },
     {
       "id": "t9U8QfOxMMw",
@@ -1083,7 +1091,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Toyama in Winter, a Fairytale World: Snowbound Hidden Villages and Scenic Views | Himi | Takaoka"
     },
     {
       "id": "6fL9aDhAlzs",
@@ -1100,7 +1109,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Winter in Hokkaido | 2 Nights 3 Days on the Furano Line Through Snowy Biei, Furano and Asahikawa"
     },
     {
       "id": "pDoEt6czjRU",
@@ -1115,7 +1125,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Make the Most of Yokohama in One Night | Ferry to Chinatown and a Stay at a Classic Hotel"
     },
     {
       "id": "un5qfRREwBE",
@@ -1132,7 +1143,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Autumn Across Hyogo: Heading for the Castle in the Clouds and Kinosaki Onsen | Takeda Castle | Himeji"
     },
     {
       "id": "Q136JTVBJnc",
@@ -1149,7 +1161,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "A Timeless 600-Year-Old Inn, Autumn Matsushima and Sendai, 2 Nights 3 Days | Kamasaki Onsen | Miyagi"
     },
     {
       "id": "U1ug4tCXQ5I",
@@ -1164,7 +1177,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Golden Route Through Nikko | 1 Night 2 Days in Okunikko | Toshogu | Lake Chuzenji | Senjogahara | Tochigi"
     },
     {
       "id": "ATWu-0gFKYY",
@@ -1181,7 +1195,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Into Japan's Rural Heartland: 2 Nights 3 Days in Autumn Hida | Shirakawa-go | Hida Furukawa | Hida Kosaka"
     },
     {
       "id": "URTTB81Wn78",
@@ -1197,7 +1212,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Back to That Unforgettable Summer: Japan's Summer in Tsuwano, a San'in Castle Town | Shimane Rail Trip"
     },
     {
       "id": "eJ3GehNdu9A",
@@ -1213,7 +1229,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Kurashiki, a Town With Edo-Era Charm: 1 Night 2 Days in Okayama | Bitchu Takahashi Summer Festival"
     },
     {
       "id": "Kj25d00_7wU",
@@ -1230,7 +1247,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Japanese Summer Holiday: Starting at Shimonada Station, a Trip So Nostalgic It Brings Tears | Ehime | Shikoku"
     },
     {
       "id": "MsskOx7ROis",
@@ -1246,7 +1264,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Meeting Japan's Summer: Nostalgic Time on Seto Inland Sea Islands | Ogijima | Teshima"
     },
     {
       "id": "mu-QIku2Ls0",
@@ -1261,7 +1280,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Hakone Is So Fun! The Perfect 1 Night 2 Day Hakone Trip | Lake Ashi | Gora | Owakudani | Yama no Hotel"
     },
     {
       "id": "iYkbzFGPUis",
@@ -1276,7 +1296,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "1 Night 2 Days in Hagi, a Dream UNESCO Town | Sea of Japan Food and History | Shoka Sonjuku | Yamaguchi"
     },
     {
       "id": "mE1T11B_s_I",
@@ -1293,7 +1314,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Okayama Trip | Japan's Most Beautiful Village: Following the Izumo Road Post Towns | Shinjo | Tsuyama"
     },
     {
       "id": "C2TpXkXAjKk",
@@ -1310,7 +1332,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "History, Food and Sightseeing in Spring Fukuoka | 2 Nights 3 Days | Hakata | Dazaifu Tenmangu | Yanagawa"
     },
     {
       "id": "GPTN07dUzv4",
@@ -1326,7 +1349,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Osaka Sightseeing | 1 Night 2 Days of Classic Eats and Hidden Gems | Dotonbori | Osaka Castle | Tondabayashi"
     },
     {
       "id": "ugFitCsSEY0",
@@ -1343,7 +1367,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Iwate Trip | Morioka Food, Hot Springs and a World Heritage Site | Osawa Onsen | Hiraizumi | Morioka"
     },
     {
       "id": "gazFnegU6yY",
@@ -1360,7 +1385,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "1 Night 2 Days in Kyoto: Snowy Kinkaku-ji and the Elusive Tengani Crab | Kyotango | Amanohashidate"
     },
     {
       "id": "tPTFTmVdQJQ",
@@ -1376,7 +1402,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Into Old-Fashioned Japanese Winter: 2 Nights 3 Days in Gifu's Hida Takayama and Shirakawa-go"
     },
     {
       "id": "mAFECx4XWrk",
@@ -1393,7 +1420,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Winter in Nagano by Train | 1 Night 2 Days of Healing Hot Springs | Jigokudani | Yudanaka | Zenkoji"
     },
     {
       "id": "-asjRYxL4Ec",
@@ -1410,7 +1438,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "1 Night 2 Days in Ise-Shima, a Soul-Refreshing Mie Trip | Ise Grand Shrine | Okage Yokocho | Matsusaka Beef"
     },
     {
       "id": "J-Z2z5R6yTg",
@@ -1425,7 +1454,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Kyoto Sightseeing | Relaxing 1 Night 2 Days in Arashiyama and a Brand-New Hotel | Six Senses Kyoto"
     },
     {
       "id": "jKVWu91PbE8",
@@ -1442,7 +1472,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Nostalgic Summer on Sado Island | 1 Night 2 Days Reliving Childhood Summers | Shukunegi | Sado Gold Mine"
     },
     {
       "id": "3DrYWgzRJXg",
@@ -1458,7 +1489,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Shimane Trip | 1 Night 2 Days of Tradition and Hot Springs | Iwami Ginzan | Iwami Kagura | Yunotsu Onsen"
     },
     {
       "id": "N1kQYn3zBqg",
@@ -1474,7 +1506,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Nagoya Sightseeing | 8 Must-Visit Spots and Eats | Atsuta Shrine | Nagoya Castle | Inuyama Castle Town"
     },
     {
       "id": "mACoB6idQKo",
@@ -1489,7 +1522,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Yamanashi Trip | Just Outside Tokyo: A Weekend Living Like a Mountain Village Local | Kosuge Village"
     },
     {
       "id": "mScREnckwTc",
@@ -1505,7 +1539,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Summer in Yamagata | A Beautiful Alpine World I Never Knew | My First Climb of Mt. Gassan | Sagae"
     },
     {
       "id": "1FxydtMSorg",
@@ -1523,7 +1558,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Traveling Japan's Beautiful Summer | 1 Night 2 Days in Nagano by Local Train | Azumino | Matsumoto | Omi"
     },
     {
       "id": "AnBmbR7U3a8",
@@ -1539,7 +1575,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Traveling Back to That Summer | Nostalgic 1 Night 2 Days of Seto Inland Sea Views and Old Streets | Onomichi"
     },
     {
       "id": "ecqPS0iL0c8",
@@ -1556,7 +1593,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Sea of Kyoto | 2-Day Summer Trip Through Japan's Rural Landscapes | Amanohashidate | Ine | Yosano"
     },
     {
       "id": "S6g6KRTuSDI",
@@ -1571,7 +1609,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Tokyo Sightseeing | A Retro Day Off in Old-Town Nezu | Owl Cafe | Nezu Shrine"
     },
     {
       "id": "M7-DoXO2x80",
@@ -1587,7 +1626,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Aomori Trip | Japan's Most Beautiful Spring | Aomori in Full Cherry Bloom | Hirosaki Cherry Blossom Festival"
     },
     {
       "id": "ywJlybnCnOg",
@@ -1603,7 +1643,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Okayama Sightseeing | Into a Japanese Folktale World: 1 Night 2 Days Exploring Bitchu"
     },
     {
       "id": "yScAzoHWmw8",
@@ -1618,7 +1659,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Izu Trip | 1 Night 2 Days in Showa-Era Charm at Ito Onsen | Omuroyama | Izu Shaboten Park"
     },
     {
       "id": "2uk1Cv0jNzo",
@@ -1634,7 +1676,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Winter in Yamagata | 1 Night 2 Days Savoring Japan's Winter and Hot Springs | Ginzan Onsen | Yamadera"
     },
     {
       "id": "_jnjwt_wpQM",
@@ -1649,7 +1692,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Tokyo Sightseeing | A Retro Day in Yanaka, Popular With Foreign Visitors | Yanaka Ginza Shopping Street"
     },
     {
       "id": "G5e1LqoiZjc",
@@ -1664,7 +1708,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Autumn Nara | Nara Food and Sights in 1 Day | Todai-ji | Nara Park"
     },
     {
       "id": "N3AH0-6F5iA",
@@ -1679,7 +1724,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Let's Go to Kyoto in Its Best Season | 2 Nights 3 Days of Autumn in Kyoto"
     },
     {
       "id": "NTJB7reMSpw",
@@ -1694,7 +1740,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "A Bit of Luxury in Kanazawa: 1 Night 2 Days of Hokuriku Food and Popular Spots | Higashi Chaya | Kenrokuen"
     },
     {
       "id": "zTpXlhjKW5Q",
@@ -1711,7 +1758,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "1 Night 2 Days on the Aizu Railway | Stopping Off Along the Way, Autumn and Great Food | Ouchi-juku | Fukushima"
     },
     {
       "id": "gdcEUGs_A4s",
@@ -1726,7 +1774,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Kamakura on a Clear Autumn Day by Enoden Train | Food and Escape | Tsurugaoka Hachimangu | Great Buddha"
     },
     {
       "id": "Kpad7SvrMvA",
@@ -1743,7 +1792,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Japan's Summer Holiday Destination | Gifu Rail Trip Along the Nagara River | Gujo Hachiman | Cormorant Fishing | Mino"
     },
     {
       "id": "exEd5pT6sdY",
@@ -1758,7 +1808,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Into Old Japan | Staying in Narai-juku and Time Traveling to the Edo Period | Nakasendo | Nagano Trip"
     },
     {
       "id": "JexgGtA00H8",
@@ -1773,7 +1824,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Breathtakingly Beautiful | Enjoying Kamikochi in Its Best Season on a Day Trip | Nagano Trip"
     },
     {
       "id": "lmzde489Fsg",
@@ -1789,7 +1841,8 @@
       ],
       "regionId": null,
       "anchor": null,
-      "confidence": "medium"
+      "confidence": "medium",
+      "titleEn": "Nagano/Gifu Trip | Walking Edo-Era Post Towns | Magome-juku and Tsumago-juku | Nakasendo"
     }
   ]
 }

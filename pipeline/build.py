@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from catalog import CatalogError, build_records, make_catalog, validate_catalog
-from common import INSTALL_TARGET, LLM_FILE, OUT_DIR, OVERRIDES_FILE, load_json, save_json
+from common import INSTALL_TARGET, LLM_FILE, OUT_DIR, OVERRIDES_FILE, TRANSLATIONS_FILE, load_json, save_json
 from fetch import fetch_all
 from gazetteer import load_gazetteer
 from review import render
@@ -76,6 +76,9 @@ def main():
 
     try:
         records = build_records(raw_channels, gaz, entries(overrides), entries(llm))
+        translations = load_json(TRANSLATIONS_FILE, default={})
+        for r in records:
+            r["titleEn"] = translations.get(r["id"])
         catalog = make_catalog(records, raw_channels, gaz)
         validate_catalog(catalog)
     except CatalogError as e:
@@ -84,10 +87,13 @@ def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     save_json(OUT_DIR / "catalog.json", catalog)
     save_json(OUT_DIR / "llm_queue.json", llm_queue(records, overrides, llm))
+    translate_queue = [{"id": r["id"], "title": r["title"]} for r in records if not r["titleEn"]]
+    save_json(OUT_DIR / "translate_queue.json", translate_queue)
     render(records, gaz, OUT_DIR / "review.html")
     summarize(records, catalog, sum(r["shortsSkipped"] for r in raw_channels), gaz)
     print("\nwrote %s, %s, %s" % (OUT_DIR / "catalog.json", OUT_DIR / "review.html", OUT_DIR / "llm_queue.json"))
-    print("llm queue: %d videos" % len(load_json(OUT_DIR / "llm_queue.json")))
+    print("llm queue: %d videos, translate queue: %d videos" % (
+        len(load_json(OUT_DIR / "llm_queue.json")), len(translate_queue)))
     if args.install:
         INSTALL_TARGET.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(OUT_DIR / "catalog.json", INSTALL_TARGET)

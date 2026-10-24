@@ -24,7 +24,7 @@
     { "id": "sample:kochi-pref", "name": "Kochi Prefecture", "prefecture": "Kochi", "lat": 33.5597, "lon": 133.5311, "kind": "prefecture" }
   ],
   "videos": [
-    { "id": "SAMPLE00001", "channelId": "UC_SAMPLE", "title": "Onomichi: Japan's Slope Town", "publishedAt": "2025-03-01T00:00:00Z", "durationSec": 1200, "embeddable": true, "scope": "spot", "placeIds": ["sample:onomichi"], "regionId": null, "anchor": null, "confidence": "high" },
+    { "id": "SAMPLE00001", "channelId": "UC_SAMPLE", "title": "尾道：坂の町", "titleEn": "Onomichi: Japan's Slope Town", "publishedAt": "2025-03-01T00:00:00Z", "durationSec": 1200, "embeddable": true, "scope": "spot", "placeIds": ["sample:onomichi"], "regionId": null, "anchor": null, "confidence": "high" },
     { "id": "SAMPLE00002", "channelId": "UC_SAMPLE", "title": "Cycling the Shimanami Kaido: Onomichi to Imabari", "publishedAt": "2025-03-08T00:00:00Z", "durationSec": 1800, "embeddable": true, "scope": "route", "placeIds": ["sample:onomichi", "sample:omishima", "sample:imabari"], "regionId": null, "anchor": null, "confidence": "high" },
     { "id": "SAMPLE00003", "channelId": "UC_SAMPLE", "title": "Kurashiki Bikan Quarter", "publishedAt": "2025-04-01T00:00:00Z", "durationSec": 900, "embeddable": false, "scope": "spot", "placeIds": ["sample:kurashiki"], "regionId": null, "anchor": null, "confidence": "high" },
     { "id": "SAMPLE00004", "channelId": "UC_SAMPLE", "title": "Naoshima Art Island", "publishedAt": "2025-04-10T00:00:00Z", "durationSec": 1100, "embeddable": true, "scope": "spot", "placeIds": ["sample:naoshima"], "regionId": null, "anchor": null, "confidence": "high" },

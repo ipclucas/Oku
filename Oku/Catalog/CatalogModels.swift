@@ -48,7 +48,8 @@ nonisolated struct Video: Codable, Sendable, Identifiable, Hashable {
 
     var id: String          // YouTube video ID
     var channelId: String
-    var title: String
+    var title: String       // original (usually Japanese)
+    var titleEn: String?    // English translation from the pipeline, if any
     var publishedAt: String
     var durationSec: Int?
     var embeddable: Bool
@@ -57,6 +58,11 @@ nonisolated struct Video: Codable, Sendable, Identifiable, Hashable {
     var regionId: String?   // region scope only: the place that gets the pin
     var anchor: [Double]?   // [lat, lon] manual override for the region pin
     var confidence: Confidence
+
+    /// English when available — the headline in lists. Show `title` as the secondary line.
+    var displayTitle: String { titleEn ?? title }
+    /// The original title, only when it differs from `displayTitle`.
+    var originalTitleIfTranslated: String? { titleEn == nil ? nil : title }
 
     var watchURL: URL { URL(string: "https://www.youtube.com/watch?v=\(id)")! }
     var thumbnailURL: URL { URL(string: "https://i.ytimg.com/vi/\(id)/mqdefault.jpg")! }

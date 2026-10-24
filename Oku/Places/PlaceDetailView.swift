@@ -71,7 +71,10 @@ private struct VideoRow: View {
         HStack(alignment: .top, spacing: 12) {
             thumbnail
             VStack(alignment: .leading, spacing: 4) {
-                Text(video.title).font(.subheadline.weight(.semibold)).lineLimit(2)
+                Text(video.displayTitle).font(.subheadline.weight(.semibold)).lineLimit(2)
+                if let original = video.originalTitleIfTranslated {
+                    Text(original).font(.caption2).foregroundStyle(.secondary).lineLimit(1)
+                }
                 HStack(spacing: 6) {
                     if let duration = video.durationSec {
                         Text(Self.format(duration: duration))

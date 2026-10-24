@@ -126,3 +126,11 @@ def test_validation_catches_violations(gaz, mutate, needle):
     with pytest.raises(CatalogError) as e:
         validate_catalog(cat)
     assert needle in str(e.value)
+
+
+def test_title_translation_is_carried_into_the_catalog(fresh_gaz):
+    records, _ = build(fresh_gaz, [("Onomichi", ""), ("Kurashiki", "")])
+    records[0]["titleEn"] = "Onomichi, the slope town"
+    cat = make_catalog(records, [{"channel": {"id": "UC1", "title": "T"}}], fresh_gaz)
+    by = {v["id"]: v for v in cat["videos"]}
+    assert by["v0"]["titleEn"] == "Onomichi, the slope town" and by["v1"]["titleEn"] is None

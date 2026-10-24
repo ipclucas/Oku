@@ -20,7 +20,10 @@ struct VideoPlayerView: View {
                 .background(.black)
 
             VStack(alignment: .leading, spacing: 4) {
-                Text(video.title).font(.headline)
+                Text(video.displayTitle).font(.headline)
+                if let original = video.originalTitleIfTranslated {
+                    Text(original).font(.subheadline).foregroundStyle(.secondary)
+                }
                 if let channelTitle {
                     Text(channelTitle).font(.subheadline).foregroundStyle(.secondary)
                 }
