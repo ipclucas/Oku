@@ -90,3 +90,13 @@ matching titles. Add one when a sight keeps resolving to the wrong neighbouring 
 `fetch.py` YouTube channel -> raw cache · `gazetteer.py` GeoNames index · `extract.py` matching + scope rules ·
 `refs.py` place references · `catalog.py` overrides/LLM merge + invariants · `review.py` HTML page ·
 `build.py` CLI + summary · `tests/` pytest (tiny in-memory gazetteer).
+
+## Enrichment (photos, off-beat, access, Japan Guide)
+Run after a catalog change, then `build.py --install` merges the committed results into the catalog:
+```sh
+python3 pipeline/enrich_wiki.py      # enrichment/wiki.json   — article, pageviews (incl. same-name redirects), photos
+python3 pipeline/enrich_access.py    # enrichment/access.json — nearest Shinkansen station / airport (hubs.json)
+python3 pipeline/japan_guide.py      # private/japan_guide.json + out/oku-benchmark-japan-guide.json (gitignored)
+```
+Scores are computed in `enrich_merge.py` (fixed thresholds). Japan Guide scores never leave `private/`
+and `out/` (their terms forbid republishing); only page URLs are committed.

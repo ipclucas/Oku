@@ -31,45 +31,66 @@ GitHub Pages serving `docs/` from `main` (placeholder page showing catalog stats
   error, fall back to an "Open in YouTube" button.
 - **Checkpoint:** the deployed site works on a laptop and on an iPhone.
 
-## Phase 3 — Ratings (per person)
-- **Who's rating:** on first visit the page asks "Who's rating?" and stores the name in
-  localStorage. It can be switched from a menu.
-- **Rating form** in the place panel:
-  - Overall, 1–5 stars.
-  - Food, Scenery, Off-the-beaten-path and Ease of access, each 1–5 and optional.
-  - Status: new, watched, want to go or skip.
-  - Notes.
-  - Changes save automatically.
-  - Playing a video moves a "new" place to "watched".
-- **Pins reflect your own ratings only:** colour shows the overall score, a glyph shows the
-  status, and skipped places are faded.
-- **Storage:** the key is `oku.ratings.<rater>` in localStorage, and the page calls
-  `navigator.storage.persist()`.
+## Phase 3 — Enrichment (pipeline) ✅
+Standalone scripts, each writing a JSON keyed by place id; `build.py` merges the public ones.
+- `enrich_wiki.py` → `pipeline/enrichment/wiki.json` (committed):
+  - per place: its English Wikipedia article (title, URL, short description) and monthly pageviews
+  - 3–4 photos of the place and its most-viewed nearby landmarks, each with credit (author, license,
+    Commons link)
+- `enrich_access.py` → `pipeline/enrichment/access.json` (committed):
+  - Shinkansen stations (Wikidata) plus major airports
+  - per place: the nearest hub and its straight-line km
+- `japan_guide.py` → `pipeline/private/japan_guide.json` (gitignored):
+  - matches places to japan-guide.com destination and sight pages
+  - stores score, review count and URL
+  - fetches politely (cached, about 1 request a second)
+  - writes `out/oku-benchmark-japan-guide.json` for importing into the app
+- `build.py` adds these optional fields to each place in the public catalog (still schemaVersion 1):
+  `wiki`, `photos`, `offbeat` (1–5), `access` (1–5), `accessHub`, `japanGuideUrl`.
+  The bucket thresholds are constants.
+- Tests: the off-beat and access bucketing, and Japan Guide name matching.
+- Review page: shows photos, the computed scores and the Japan Guide match, so we can check them.
+
+## Phase 4 — Place panel redesign + ratings (per person)
+- MacBook-first. The panel (about 440px) is laid out like Google Maps, top to bottom:
+  - a photo strip with credits
+  - the name and prefecture
+  - info badges: `Japan Guide 4.2 (2.3k) ↗` (if the benchmark is imported), `Off the beaten path ●●●●○`,
+    `Access ●●○○○ · 18 km to Nagano Stn`
+  - **Your rating**: large Overall stars, status buttons, Food and Scenery, notes
+  - videos, with the player and the YouTube link
+- **Who's rating:** a first-visit prompt that stores the name in localStorage, switchable from a menu.
+- **Ratings:** stored under `oku.ratings.<rater>` in localStorage, with `navigator.storage.persist()`.
+  Changes save automatically. Playing a video moves a "new" place to "watched".
 - **Export and import:**
   - Export downloads `oku-ratings-<rater>-<date>.json`.
-  - Import merges a file, keeping whichever rating is newer for each place.
-  - A banner appears when the last export is more than 7 days old.
+  - Import merges a file, keeping the newer rating per place.
+  - A nag appears when the last export is more than 7 days old.
+  - The same import button loads the Japan Guide benchmark file (it's recognised by its `kind`).
 - **Export format:**
   ```jsonc
-  { "schemaVersion": 1, "rater": "lucas", "exportedAt": "ISO-8601",
-    "ratings": { "<placeId>": { "overall": 4, "food": 5, "scenery": null, "offbeat": 3, "access": 2,
+  { "schemaVersion": 1, "kind": "oku-ratings", "rater": "lucas", "exportedAt": "ISO-8601",
+    "ratings": { "<placeId>": { "overall": 4, "food": 5, "scenery": null,
                                 "status": "wantToGo", "notes": "…", "updatedAt": "ISO-8601" } } }
   ```
-  Ratings for places no longer in the catalog are kept and listed in a small "orphans" section.
-- **Installable:** a web manifest and icons, so "Add to Home Screen" works. That also exempts the
-  site from Safari's 7-day eviction of site data.
-- **Tests:** import/merge, the export format, and orphan handling.
+  Ratings for places no longer in the catalog are kept and listed as orphans.
+- **"Colour pins by" switch:** my rating (default), Japan Guide, off-beat or access. Unrated places are
+  hollow; a glyph shows status; skipped places are faded.
+- **Installable:** a web manifest and icons for Add to Home Screen / Add to Dock, so Safari keeps the
+  stored data.
+- **Tests:** rating import and merge, the export format, orphans, and pin colour scales.
 
-## Phase 4 — Rail and expressway overlay
-- `pipeline/overlays.py` turns government data from MLIT's National Land Numerical Information into
-  simplified GeoJSON in `docs/data/`, aiming for a few MB:
+## Phase 5 — Rail and expressway overlay
+- `pipeline/overlays.py` turns MLIT National Land Numerical Information data into simplified GeoJSON in
+  `docs/data/`, aiming for a few MB:
   - railways (N02): Shinkansen, JR and major private lines
   - expressways (N06)
-- Faint lines are drawn under the pins, with a toggle for each layer.
-- Attribution: 国土数値情報 (MLIT).
+- Faint lines are drawn under the pins, with a toggle for each layer. Attribution: 国土数値情報 (MLIT).
+- Optionally, access could later use rail lines instead of straight-line distance.
 
-## Phase 5 — Filters, trip zones, Compare
-- **Filters:** minimum overall rating, status, category minimums, scope, and channel (from phase 6).
+## Phase 6 — Filters, trip zones, Compare
+- **Filters:** minimum overall rating, status, Food and Scenery minimums, off-beat, access, Japan Guide
+  score, scope, and channel.
 - **Zones:**
   - Group high-rated places (overall ≥ 4, or "want to go") when they're within about 60 km of each
     other.
@@ -78,13 +99,13 @@ GitHub Pages serving `docs/` from `main` (placeholder page showing catalog stats
   - Show the total distance.
   - Thresholds can be adjusted on the page.
 - **Compare view:**
-  - Load two export files with a file picker; nothing is uploaded.
-  - For each place, show both scores side by side, plus a combined score.
+  - Load two exported rating files with a file picker; nothing is uploaded.
+  - Show both scores side by side, plus a combined score.
   - List places both of us rated highly or both marked "want to go", and the biggest disagreements.
   - Zones can use the combined score.
 - **Tests:** clustering, the outline shape, the suggested path, and combining ratings.
 
-## Phase 6 — More channels
+## Phase 7 — More channels
 - Add channels to `pipeline/channels.json`; each new channel gets its own extraction and translation
   pass.
 - In the app: a channel filter, plus a channel label on each video.

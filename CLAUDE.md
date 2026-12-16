@@ -41,7 +41,12 @@ The pipeline and app are linked only by this file. JS reader: `docs/lib/catalog.
     "id": "gn:1854345",          // "gn:<geonameid>" from GeoNames, or "custom:<slug>" from overrides. STABLE — ratings key on it.
     "name": "Onomichi", "prefecture": "Hiroshima",   // prefecture may be null
     "lat": 34.41, "lon": 133.20,
-    "kind": "city"               // spot|city|town|village|island|area|prefecture|region
+    "kind": "city",              // spot|city|town|village|island|area|prefecture|region
+    // optional enrichment (pipeline/enrich_merge.py; DECISIONS.md "Computed place info"):
+    "wiki": {"title", "url", "description", "extract"} | null,
+    "photos": [{"src", "caption", "credit", "sourceUrl", "articleUrl"}],   // Wikimedia, show the credit
+    "offbeat": 1-5, "access": 1-5, "accessHub": {"name", "kind": "shinkansen"|"airport", "km"},
+    "japanGuideUrl": "https://www.japan-guide.com/…"    // link only — scores are private
   }],
   "videos": [{
     "id": "<youtube id>", "channelId": "UC…", "title": "…", "publishedAt": "ISO-8601",
@@ -74,8 +79,12 @@ python3 pipeline/build.py --refresh    # re-fetch from YouTube (only step that u
 # merge into pipeline/llm_extractions.json; titles in out/translate_queue.json → Haiku translation pass
 # (same file) → merge into pipeline/translations.json; then:
 python3 pipeline/geocode.py            # fix LLM coordinates via OSM Nominatim (cached, 1 req/s)
+python3 pipeline/enrich_wiki.py [ids]  # Wikipedia article, pageviews, photos (cached; ids = only those places)
+python3 pipeline/enrich_access.py      # nearest Shinkansen station / airport
+python3 pipeline/japan_guide.py        # PRIVATE scores → pipeline/private/ + out/oku-benchmark-japan-guide.json
 python3 pipeline/build.py --install    # copy catalog into docs/data/
 pipeline/.venv/bin/pytest pipeline/tests
 ```
-Manual fixes go in `pipeline/overrides.json`. The JS tests use `docs/test/fixtures/sample_catalog.json`,
+Manual fixes go in `pipeline/overrides.json` (places), `pipeline/wiki_overrides.json` (place id → article),
+`pipeline/japan_guide_overrides.json` (place id → URL or null). The JS tests use `docs/test/fixtures/sample_catalog.json`,
 not the real catalog.

@@ -85,3 +85,6 @@ __pycache__/
 
 # ---- Oku: personal ratings exports never go in this public repo ----
 oku-ratings-*.json
+
+# ---- Oku: private Japan Guide data (their terms forbid republishing) ----
+pipeline/private/

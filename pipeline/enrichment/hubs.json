@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Aioi Station",
+    "kind": "shinkansen",
+    "lat": 34.81807,
+    "lon": 134.47394
+  },
+  {
+    "name": "Akayu Station",
+    "kind": "shinkansen",
+    "lat": 38.04722,
+    "lon": 140.14909
+  },
+  {
+    "name": "Akita Station",
+    "kind": "shinkansen",
+    "lat": 39.71684,
+    "lon": 140.12975
+  },
+  {
+    "name": "Annaka-Haruna Station",
+    "kind": "shinkansen",
+    "lat": 36.36242,
+    "lon": 138.84958
+  },
+  {
+    "name": "Asa Station",
+    "kind": "shinkansen",
+    "lat": 34.05328,
+    "lon": 131.15976
+  },
+  {
+    "name": "Atami Station",
+    "kind": "shinkansen",
+    "lat": 35.10333,
+    "lon": 139.07778
+  },
+  {
+    "name": "Awaraonsen Station",
+    "kind": "shinkansen",
+    "lat": 36.21453,
+    "lon": 136.23504
+  },
+  {
+    "name": "Chikugo-Funagoya Station",
+    "kind": "shinkansen",
+    "lat": 33.17792,
+    "lon": 130.49239
+  },
+  {
+    "name": "Echigo-Yuzawa Station",
+    "kind": "shinkansen",
+    "lat": 36.9361,
+    "lon": 138.8099
+  },
+  {
+    "name": "Echizen-Takefu Station",
+    "kind": "shinkansen",
+    "lat": 35.89619,
+    "lon": 136.19913
+  },
+  {
+    "name": "Fukushima Station",
+    "kind": "shinkansen",
+    "lat": 37.75444,
+    "lon": 140.45861
+  },
+  {
+    "name": "Fukuyama Station",
+    "kind": "shinkansen",
+    "lat": 34.489,
+    "lon": 133.361
+  },
+  {
+    "name": "Furukawa Station",
+    "kind": "shinkansen",
+    "lat": 38.57058,
+    "lon": 140.96772
+  },
+  {
+    "name": "Gifu-Hashima Station",
+    "kind": "shinkansen",
+    "lat": 35.31583,
+    "lon": 136.68556
+  },
+  {
+    "name": "Hachinohe Station",
+    "kind": "shinkansen",
+    "lat": 40.50939,
+    "lon": 141.43074
+  },
+  {
+    "name": "Hakata Station",
+    "kind": "shinkansen",
+    "lat": 33.5898,
+    "lon": 130.42068
+  },
+  {
+    "name": "Hamamatsu Station",
+    "kind": "shinkansen",
+    "lat": 34.70361,
+    "lon": 137.73444
+  },
+  {
+    "name": "Higashi-Hiroshima Station",
+    "kind": "shinkansen",
+    "lat": 34.38939,
+    "lon": 132.75979
+  },
+  {
+    "name": "Himeji Station",
+    "kind": "shinkansen",
+    "lat": 34.82764,
+    "lon": 134.69085
+  },
+  {
+    "name": "Hiroshima Station",
+    "kind": "shinkansen",
+    "lat": 34.39833,
+    "lon": 132.47583
+  },
+  {
+    "name": "Honjō-Waseda Station",
+    "kind": "shinkansen",
+    "lat": 36.21887,
+    "lon": 139.1797
+  },
+  {
+    "name": "Ichinoseki Station",
+    "kind": "shinkansen",
+    "lat": 38.92605,
+    "lon": 141.13923
+  },
+  {
+    "name": "Iiyama Station",
+    "kind": "shinkansen",
+    "lat": 36.84519,
+    "lon": 138.35889
+  },
+  {
+    "name": "Isahaya Station",
+    "kind": "shinkansen",
+    "lat": 32.85184,
+    "lon": 130.04147
+  },
+  {
+    "name": "Itoigawa Station",
+    "kind": "shinkansen",
+    "lat": 37.04389,
+    "lon": 137.8625
+  },
+  {
+    "name": "Iwate-Numakunai Station",
+    "kind": "shinkansen",
+    "lat": 39.96083,
+    "lon": 141.21765
+  },
+  {
+    "name": "Izumi Station",
+    "kind": "shinkansen",
+    "lat": 32.08942,
+    "lon": 130.35818
+  },
+  {
+    "name": "Jōetsumyōkō Station",
+    "kind": "shinkansen",
+    "lat": 37.0813,
+    "lon": 138.248
+  },
+  {
+    "name": "Jōmō-Kōgen Station",
+    "kind": "shinkansen",
+    "lat": 36.69333,
+    "lon": 138.9775
+  },
+  {
+    "name": "Kagaonsen Station",
+    "kind": "shinkansen",
+    "lat": 36.32025,
+    "lon": 136.35054
+  },
+  {
+    "name": "Kagoshima-Chūō Station",
+    "kind": "shinkansen",
+    "lat": 31.58367,
+    "lon": 130.54172
+  },
+  {
+    "name": "Kakegawa Station",
+    "kind": "shinkansen",
+    "lat": 34.76972,
+    "lon": 138.015
+  },
+  {
+    "name": "Kakunodate Station",
+    "kind": "shinkansen",
+    "lat": 39.59172,
+    "lon": 140.571
+  },
+  {
+    "name": "Kaminoyama-Onsen Station",
+    "kind": "shinkansen",
+    "lat": 38.15224,
+    "lon": 140.27865
+  },
+  {
+    "name": "Kanazawa Station",
+    "kind": "shinkansen",
+    "lat": 36.57827,
+    "lon": 136.64776
+  },
+  {
+    "name": "Karuizawa Station",
+    "kind": "shinkansen",
+    "lat": 36.34255,
+    "lon": 138.63506
+  },
+  {
+    "name": "Kikonai Station",
+    "kind": "shinkansen",
+    "lat": 41.67758,
+    "lon": 140.43395
+  },
+  {
+    "name": "Kitakami Station",
+    "kind": "shinkansen",
+    "lat": 39.2822,
+    "lon": 141.12235
+  },
+  {
+    "name": "Kokura Station",
+    "kind": "shinkansen",
+    "lat": 33.88692,
+    "lon": 130.88318
+  },
+  {
+    "name": "Komatsu Station",
+    "kind": "shinkansen",
+    "lat": 36.40227,
+    "lon": 136.45278
+  },
+  {
+    "name": "Kumagaya Station",
+    "kind": "shinkansen",
+    "lat": 36.13972,
+    "lon": 139.39
+  },
+  {
+    "name": "Kumamoto Station",
+    "kind": "shinkansen",
+    "lat": 32.78934,
+    "lon": 130.68869
+  },
+  {
+    "name": "Kurate Station",
+    "kind": "shinkansen",
+    "lat": 33.77444,
+    "lon": 130.69194
+  },
+  {
+    "name": "Kurikoma-Kōgen Station",
+    "kind": "shinkansen",
+    "lat": 38.74873,
+    "lon": 141.07158
+  },
+  {
+    "name": "Kurobe-Unazukionsen Station",
+    "kind": "shinkansen",
+    "lat": 36.87403,
+    "lon": 137.48114
+  },
+  {
+    "name": "Kurume Station",
+    "kind": "shinkansen",
+    "lat": 33.31991,
+    "lon": 130.50143
+  },
+  {
+    "name": "Kyōto Station",
+    "kind": "shinkansen",
+    "lat": 34.98461,
+    "lon": 135.75834
+  },
+  {
+    "name": "Kōriyama Station",
+    "kind": "shinkansen",
+    "lat": 37.39778,
+    "lon": 140.38833
+  },
+  {
+    "name": "Maibara Station",
+    "kind": "shinkansen",
+    "lat": 35.31418,
+    "lon": 136.29049
+  },
+  {
+    "name": "Mihara Station",
+    "kind": "shinkansen",
+    "lat": 34.40061,
+    "lon": 133.08262
+  },
+  {
+    "name": "Mikawa-Anjō Station",
+    "kind": "shinkansen",
+    "lat": 34.96897,
+    "lon": 137.06067
+  },
+  {
+    "name": "Mishima Station",
+    "kind": "shinkansen",
+    "lat": 35.12722,
+    "lon": 138.91056
+  },
+  {
+    "name": "Mizusawa-Esashi Station",
+    "kind": "shinkansen",
+    "lat": 39.14534,
+    "lon": 141.18869
+  },
+  {
+    "name": "Morioka Station",
+    "kind": "shinkansen",
+    "lat": 39.70144,
+    "lon": 141.13638
+  },
+  {
+    "name": "Murayama Station",
+    "kind": "shinkansen",
+    "lat": 38.47708,
+    "lon": 140.38631
+  },
+  {
+    "name": "Nagano Station",
+    "kind": "shinkansen",
+    "lat": 36.64311,
+    "lon": 138.18806
+  },
+  {
+    "name": "Nagaoka Station",
+    "kind": "shinkansen",
+    "lat": 37.44732,
+    "lon": 138.8542
+  },
+  {
+    "name": "Nagasaki Station",
+    "kind": "shinkansen",
+    "lat": 32.75275,
+    "lon": 129.86908
+  },
+  {
+    "name": "Nagoya Station",
+    "kind": "shinkansen",
+    "lat": 35.17042,
+    "lon": 136.88106
+  },
+  {
+    "name": "Nasushiobara Station",
+    "kind": "shinkansen",
+    "lat": 36.93168,
+    "lon": 140.02067
+  },
+  {
+    "name": "Niigata Station",
+    "kind": "shinkansen",
+    "lat": 37.91203,
+    "lon": 139.06189
+  },
+  {
+    "name": "Ninohe Station",
+    "kind": "shinkansen",
+    "lat": 40.25988,
+    "lon": 141.28573
+  },
+  {
+    "name": "Nishi-Akashi Station",
+    "kind": "shinkansen",
+    "lat": 34.66685,
+    "lon": 134.96054
+  },
+  {
+    "name": "Odawara Station",
+    "kind": "shinkansen",
+    "lat": 35.25639,
+    "lon": 139.155
+  },
+  {
+    "name": "Okayama Station",
+    "kind": "shinkansen",
+    "lat": 34.66637,
+    "lon": 133.91859
+  },
+  {
+    "name": "Okutsugaru-Imabetsu Station",
+    "kind": "shinkansen",
+    "lat": 41.14508,
+    "lon": 140.51545
+  },
+  {
+    "name": "Oyama Station",
+    "kind": "shinkansen",
+    "lat": 36.31361,
+    "lon": 139.80654
+  },
+  {
+    "name": "Rittō Station",
+    "kind": "shinkansen",
+    "lat": 35.02722,
+    "lon": 135.9875
+  },
+  {
+    "name": "Sakudaira Station",
+    "kind": "shinkansen",
+    "lat": 36.27796,
+    "lon": 138.46424
+  },
+  {
+    "name": "Sakurambo-Higashine Station",
+    "kind": "shinkansen",
+    "lat": 38.42856,
+    "lon": 140.38089
+  },
+  {
+    "name": "Sendai Station",
+    "kind": "shinkansen",
+    "lat": 31.81366,
+    "lon": 130.31225
+  },
+  {
+    "name": "Sendai Station",
+    "kind": "shinkansen",
+    "lat": 38.26009,
+    "lon": 140.88254
+  },
+  {
+    "name": "Shichinohe-Towada Station",
+    "kind": "shinkansen",
+    "lat": 40.71973,
+    "lon": 141.15456
+  },
+  {
+    "name": "Shin-Aomori Station",
+    "kind": "shinkansen",
+    "lat": 40.8275,
+    "lon": 140.69347
+  },
+  {
+    "name": "Shin-Fuji Station",
+    "kind": "shinkansen",
+    "lat": 35.14236,
+    "lon": 138.6632
+  },
+  {
+    "name": "Shin-Hakodate-Hokuto Station",
+    "kind": "shinkansen",
+    "lat": 41.90469,
+    "lon": 140.64836
+  },
+  {
+    "name": "Shin-Hanamaki Station",
+    "kind": "shinkansen",
+    "lat": 39.40733,
+    "lon": 141.17399
+  },
+  {
+    "name": "Shin-Iwakuni Station",
+    "kind": "shinkansen",
+    "lat": 34.16494,
+    "lon": 132.14976
+  },
+  {
+    "name": "Shin-Kobe Station",
+    "kind": "shinkansen",
+    "lat": 34.70732,
+    "lon": 135.19703
+  },
+  {
+    "name": "Shin-Kurashiki Station",
+    "kind": "shinkansen",
+    "lat": 34.56499,
+    "lon": 133.67867
+  },
+  {
+    "name": "Shin-Minamata Station",
+    "kind": "shinkansen",
+    "lat": 32.21099,
+    "lon": 130.42925
+  },
+  {
+    "name": "Shin-Onomichi Station",
+    "kind": "shinkansen",
+    "lat": 34.43012,
+    "lon": 133.19026
+  },
+  {
+    "name": "Shin-Osaka Station",
+    "kind": "shinkansen",
+    "lat": 34.73333,
+    "lon": 135.5
+  },
+  {
+    "name": "Shin-Shimonoseki Station",
+    "kind": "shinkansen",
+    "lat": 34.00568,
+    "lon": 130.94878
+  },
+  {
+    "name": "Shin-Shirakawa Station",
+    "kind": "shinkansen",
+    "lat": 37.1232,
+    "lon": 140.18877
+  },
+  {
+    "name": "Shin-Takaoka Station",
+    "kind": "shinkansen",
+    "lat": 36.7271,
+    "lon": 137.0106
+  },
+  {
+    "name": "Shin-Tamana Station",
+    "kind": "shinkansen",
+    "lat": 32.94306,
+    "lon": 130.57306
+  },
+  {
+    "name": "Shin-Tosu Station",
+    "kind": "shinkansen",
+    "lat": 33.37028,
+    "lon": 130.49111
+  },
+  {
+    "name": "Shin-Yamaguchi Station",
+    "kind": "shinkansen",
+    "lat": 34.09306,
+    "lon": 131.39716
+  },
+  {
+    "name": "Shin-Yatsushiro Station",
+    "kind": "shinkansen",
+    "lat": 32.51861,
+    "lon": 130.63472
+  },
+  {
+    "name": "Shin-Yokohama Station",
+    "kind": "shinkansen",
+    "lat": 35.50698,
+    "lon": 139.6172
+  },
+  {
+    "name": "Shin-Ōmura Station",
+    "kind": "shinkansen",
+    "lat": 32.93276,
+    "lon": 129.95706
+  },
+  {
+    "name": "Shin-Ōmuta Station",
+    "kind": "shinkansen",
+    "lat": 33.07111,
+    "lon": 130.48889
+  },
+  {
+    "name": "Shinagawa Station",
+    "kind": "shinkansen",
+    "lat": 35.62956,
+    "lon": 139.74007
+  },
+  {
+    "name": "Shinjō Station",
+    "kind": "shinkansen",
+    "lat": 38.76268,
+    "lon": 140.30606
+  },
+  {
+    "name": "Shiroishi-Zaō Station",
+    "kind": "shinkansen",
+    "lat": 37.99468,
+    "lon": 140.6326
+  },
+  {
+    "name": "Shizukuishi Station",
+    "kind": "shinkansen",
+    "lat": 39.68936,
+    "lon": 140.97486
+  },
+  {
+    "name": "Shizuoka Station",
+    "kind": "shinkansen",
+    "lat": 34.97167,
+    "lon": 138.38889
+  },
+  {
+    "name": "Takahata Station",
+    "kind": "shinkansen",
+    "lat": 37.99243,
+    "lon": 140.15272
+  },
+  {
+    "name": "Takasaki Station",
+    "kind": "shinkansen",
+    "lat": 36.32247,
+    "lon": 139.01278
+  },
+  {
+    "name": "Takeo-Onsen Station",
+    "kind": "shinkansen",
+    "lat": 33.19673,
+    "lon": 130.02351
+  },
+  {
+    "name": "Tazawako Station",
+    "kind": "shinkansen",
+    "lat": 39.70028,
+    "lon": 140.72242
+  },
+  {
+    "name": "Tendō Station",
+    "kind": "shinkansen",
+    "lat": 38.35997,
+    "lon": 140.3695
+  },
+  {
+    "name": "Tokuyama Station",
+    "kind": "shinkansen",
+    "lat": 34.0514,
+    "lon": 131.802
+  },
+  {
+    "name": "Tokyo Station",
+    "kind": "shinkansen",
+    "lat": 35.68096,
+    "lon": 139.76799
+  },
+  {
+    "name": "Toyama Station",
+    "kind": "shinkansen",
+    "lat": 36.7012,
+    "lon": 137.213
+  },
+  {
+    "name": "Toyohashi Station",
+    "kind": "shinkansen",
+    "lat": 34.76278,
+    "lon": 137.38167
+  },
+  {
+    "name": "Tsubame-Sanjō Station",
+    "kind": "shinkansen",
+    "lat": 37.6477,
+    "lon": 138.939
+  },
+  {
+    "name": "Tsuruga Station",
+    "kind": "shinkansen",
+    "lat": 35.6452,
+    "lon": 136.076
+  },
+  {
+    "name": "Ueda Station",
+    "kind": "shinkansen",
+    "lat": 36.3965,
+    "lon": 138.25
+  },
+  {
+    "name": "Ueno Station",
+    "kind": "shinkansen",
+    "lat": 35.71322,
+    "lon": 139.77586
+  },
+  {
+    "name": "Urasa Station",
+    "kind": "shinkansen",
+    "lat": 37.1672,
+    "lon": 138.923
+  },
+  {
+    "name": "Ureshino-Onsen Station",
+    "kind": "shinkansen",
+    "lat": 33.10656,
+    "lon": 129.99897
+  },
+  {
+    "name": "Utsunomiya Station",
+    "kind": "shinkansen",
+    "lat": 36.55861,
+    "lon": 139.89833
+  },
+  {
+    "name": "Yamagata Station",
+    "kind": "shinkansen",
+    "lat": 38.24871,
+    "lon": 140.32746
+  },
+  {
+    "name": "Yonezawa Station",
+    "kind": "shinkansen",
+    "lat": 37.90964,
+    "lon": 140.12821
+  },
+  {
+    "name": "Yoshioka-Kaitei Station",
+    "kind": "shinkansen",
+    "lat": 41.4422,
+    "lon": 140.239
+  },
+  {
+    "name": "Ōishida Station",
+    "kind": "shinkansen",
+    "lat": 38.59569,
+    "lon": 140.37529
+  },
+  {
+    "name": "Ōmagari Station",
+    "kind": "shinkansen",
+    "lat": 39.46542,
+    "lon": 140.47964
+  },
+  {
+    "name": "Ōmiya Station",
+    "kind": "shinkansen",
+    "lat": 35.90628,
+    "lon": 139.62383
+  },
+  {
+    "name": "Tokyo Haneda Airport",
+    "kind": "airport",
+    "lat": 35.5494,
+    "lon": 139.7798
+  },
+  {
+    "name": "Narita International Airport",
+    "kind": "airport",
+    "lat": 35.772,
+    "lon": 140.3929
+  },
+  {
+    "name": "Kansai International Airport",
+    "kind": "airport",
+    "lat": 34.4347,
+    "lon": 135.244
+  },
+  {
+    "name": "Osaka Itami Airport",
+    "kind": "airport",
+    "lat": 34.7855,
+    "lon": 135.4382
+  },
+  {
+    "name": "Chubu Centrair International Airport",
+    "kind": "airport",
+    "lat": 34.8584,
+    "lon": 136.8054
+  },
+  {
+    "name": "Fukuoka Airport",
+    "kind": "airport",
+    "lat": 33.5859,
+    "lon": 130.4507
+  },
+  {
+    "name": "New Chitose Airport",
+    "kind": "airport",
+    "lat": 42.7752,
+    "lon": 141.6923
+  },
+  {
+    "name": "Naha Airport",
+    "kind": "airport",
+    "lat": 26.1958,
+    "lon": 127.6459
+  },
+  {
+    "name": "Sendai Airport",
+    "kind": "airport",
+    "lat": 38.1397,
+    "lon": 140.917
+  },
+  {
+    "name": "Hiroshima Airport",
+    "kind": "airport",
+    "lat": 34.4361,
+    "lon": 132.9194
+  },
+  {
+    "name": "Kagoshima Airport",
+    "kind": "airport",
+    "lat": 31.8034,
+    "lon": 130.7195
+  },
+  {
+    "name": "Kumamoto Airport",
+    "kind": "airport",
+    "lat": 32.8373,
+    "lon": 130.8551
+  },
+  {
+    "name": "Nagasaki Airport",
+    "kind": "airport",
+    "lat": 32.9169,
+    "lon": 129.9136
+  },
+  {
+    "name": "Matsuyama Airport",
+    "kind": "airport",
+    "lat": 33.8272,
+    "lon": 132.6997
+  },
+  {
+    "name": "Takamatsu Airport",
+    "kind": "airport",
+    "lat": 34.2142,
+    "lon": 134.0156
+  },
+  {
+    "name": "Kochi Ryoma Airport",
+    "kind": "airport",
+    "lat": 33.5461,
+    "lon": 133.6694
+  },
+  {
+    "name": "Komatsu Airport",
+    "kind": "airport",
+    "lat": 36.3946,
+    "lon": 136.4065
+  },
+  {
+    "name": "Toyama Airport",
+    "kind": "airport",
+    "lat": 36.6483,
+    "lon": 137.1875
+  },
+  {
+    "name": "Okayama Airport",
+    "kind": "airport",
+    "lat": 34.7569,
+    "lon": 133.8553
+  },
+  {
+    "name": "Hakodate Airport",
+    "kind": "airport",
+    "lat": 41.77,
+    "lon": 140.8219
+  },
+  {
+    "name": "Aomori Airport",
+    "kind": "airport",
+    "lat": 40.7347,
+    "lon": 140.6908
+  },
+  {
+    "name": "Akita Airport",
+    "kind": "airport",
+    "lat": 39.6156,
+    "lon": 140.2186
+  },
+  {
+    "name": "Izumo Airport",
+    "kind": "airport",
+    "lat": 35.4136,
+    "lon": 132.89
+  },
+  {
+    "name": "Yonago Kitaro Airport",
+    "kind": "airport",
+    "lat": 35.4922,
+    "lon": 133.2358
+  },
+  {
+    "name": "Oita Airport",
+    "kind": "airport",
+    "lat": 33.4794,
+    "lon": 131.7372
+  },
+  {
+    "name": "Miyazaki Airport",
+    "kind": "airport",
+    "lat": 31.8772,
+    "lon": 131.4486
+  },
+  {
+    "name": "Asahikawa Airport",
+    "kind": "airport",
+    "lat": 43.6708,
+    "lon": 142.4475
+  },
+  {
+    "name": "Tokachi-Obihiro Airport",
+    "kind": "airport",
+    "lat": 42.7333,
+    "lon": 143.2172
+  },
+  {
+    "name": "Kushiro Airport",
+    "kind": "airport",
+    "lat": 43.0411,
+    "lon": 144.1928
+  },
+  {
+    "name": "Memanbetsu Airport",
+    "kind": "airport",
+    "lat": 43.8806,
+    "lon": 144.1642
+  },
+  {
+    "name": "Wakkanai Airport",
+    "kind": "airport",
+    "lat": 45.4042,
+    "lon": 141.8008
+  },
+  {
+    "name": "Misawa Airport",
+    "kind": "airport",
+    "lat": 40.7033,
+    "lon": 141.3683
+  },
+  {
+    "name": "Odate-Noshiro Airport",
+    "kind": "airport",
+    "lat": 40.1919,
+    "lon": 140.3714
+  },
+  {
+    "name": "Hanamaki Airport",
+    "kind": "airport",
+    "lat": 39.4286,
+    "lon": 141.135
+  },
+  {
+    "name": "Yamagata Airport",
+    "kind": "airport",
+    "lat": 38.4119,
+    "lon": 140.3714
+  },
+  {
+    "name": "Shonai Airport",
+    "kind": "airport",
+    "lat": 38.8122,
+    "lon": 139.7869
+  },
+  {
+    "name": "Niigata Airport",
+    "kind": "airport",
+    "lat": 37.9558,
+    "lon": 139.1206
+  },
+  {
+    "name": "Noto Airport",
+    "kind": "airport",
+    "lat": 37.2931,
+    "lon": 136.9619
+  },
+  {
+    "name": "Nanki-Shirahama Airport",
+    "kind": "airport",
+    "lat": 33.6622,
+    "lon": 135.3644
+  },
+  {
+    "name": "Tottori Sand Dunes Conan Airport",
+    "kind": "airport",
+    "lat": 35.53,
+    "lon": 134.1667
+  },
+  {
+    "name": "Iwami Airport",
+    "kind": "airport",
+    "lat": 34.6764,
+    "lon": 131.7903
+  },
+  {
+    "name": "Yamaguchi Ube Airport",
+    "kind": "airport",
+    "lat": 33.93,
+    "lon": 131.2786
+  },
+  {
+    "name": "Tokushima Airport",
+    "kind": "airport",
+    "lat": 34.1328,
+    "lon": 134.6067
+  },
+  {
+    "name": "Kitakyushu Airport",
+    "kind": "airport",
+    "lat": 33.8458,
+    "lon": 131.035
+  },
+  {
+    "name": "Saga Airport",
+    "kind": "airport",
+    "lat": 33.1497,
+    "lon": 130.3022
+  },
+  {
+    "name": "Ishigaki Airport",
+    "kind": "airport",
+    "lat": 24.3964,
+    "lon": 124.245
+  },
+  {
+    "name": "Miyako Airport",
+    "kind": "airport",
+    "lat": 24.7828,
+    "lon": 125.295
+  },
+  {
+    "name": "Amami Airport",
+    "kind": "airport",
+    "lat": 28.4306,
+    "lon": 129.7125
+  }
+]

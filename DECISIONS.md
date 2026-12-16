@@ -2,10 +2,30 @@
 
 Short log of judgment calls. Change by editing here, not by drifting in code.
 
-## Ratings are per place, not per video (user-approved)
-Pins are places; a place can have many videos (and later many channels). Rating = overall 1–5,
-categories Food / Scenery / Off-the-beaten-path / Ease of access (1–5 each, optional), status
-(new / watched / wantToGo / skip), notes. Pin color = overall rating, glyph = status.
+## Ratings are per place, not per video (user-approved, revised 2026-12)
+Pins are places; a place can have many videos (and later many channels). Each person rates:
+**Overall** 1–5 — a standalone gut rating, NOT an average of the others (an average punishes places
+that are great at one thing); **Food** and **Scenery** 1–5 (optional, informative, usable as filters);
+**status** (new / watched / wantToGo / skip); **notes**.
+"Off the beaten path" and "Ease of access" are not rated — they're computed (below), because a video
+can't tell you either.
+
+## Computed place info (public, in the catalog)
+- **Off the beaten path (1–5):** from English Wikipedia monthly pageviews (foreign-tourist interest);
+  no article counts as most off-beat. Fixed thresholds (not percentiles, so scores don't drift as the
+  catalog grows) in `pipeline/enrich_merge.py`. Japan Guide review counts are NOT used for this —
+  their data stays private (below).
+- **Ease of access (1–5):** straight-line km to the nearest fast-transport hub (Shinkansen station or
+  major airport), bucketed. Crude but explainable; thresholds are constants in the pipeline.
+- **Photos:** 3–4 Wikimedia Commons / Wikipedia images of the place and its most-viewed nearby
+  landmarks, shown with a credit line (author, license, link). Japan Guide photos need permission.
+
+## Japan Guide ratings: private benchmark file (user-approved)
+japan-guide.com shows a user-review score + count per destination and sight (e.g. Tokyo 4.6 (6,685)).
+Their terms allow personal non-commercial use but forbid redistribution "that includes publishing on
+a personal web site", so the scores never go into the public catalog, repo, or site. The pipeline
+fetches them politely (cached) into a gitignored benchmark file; each of us imports it into the app
+once (AirDrop). The public catalog may hold the Japan Guide *URL* for a place (a link is fine).
 
 ## Regional videos: `scope` field
 - **spot** — one place. Pin at that place.
@@ -66,3 +86,8 @@ server-side test gate; a local `.githooks/pre-push` hook runs the tests before e
 Leaflet is what the review page already uses; markercluster handles several hundred pins.
 GSI "pale" tiles are keyless and allowed from any origin (tile.openstreetmap.org blocks file://
 pages; CARTO now needs a key).
+
+## Pins: "Colour pins by" switch, not double encoding
+A pin is too small for two colour scales (e.g. fill + border). The pin colour shows one thing at a
+time — my rating (default), Japan Guide score, off-beat, or access — chosen by a switch. Unrated places
+are hollow dots.

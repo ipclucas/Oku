@@ -187,11 +187,11 @@
   "scope": "route",
   "places": [
    {
-    "name": "Shirakawa",
-    "nameJa": "白川",
+    "name": "Shirakawa-go",
+    "nameJa": "白川郷",
     "prefecture": "Gifu",
-    "lat": 35.6404,
-    "lon": 137.3173,
+    "lat": 36.2573,
+    "lon": 136.9068,
     "kind": "village",
     "lookup": true,
     "geocoded": "osm"
@@ -1458,11 +1458,11 @@
     "geocoded": "osm"
    },
    {
-    "name": "Shirakawa",
-    "nameJa": "白川",
+    "name": "Shirakawa-go",
+    "nameJa": "白川郷",
     "prefecture": "Gifu",
-    "lat": 35.6404,
-    "lon": 137.3173,
+    "lat": 36.2573,
+    "lon": 136.9068,
     "kind": "village",
     "lookup": true,
     "geocoded": "osm"

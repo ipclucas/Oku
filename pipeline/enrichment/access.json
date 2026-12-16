@@ -1,0 +1,612 @@
+{
+  "custom:ainokura": {
+    "hub": "Kanazawa Station",
+    "kind": "shinkansen",
+    "km": 28.9
+  },
+  "custom:amanohashidate": {
+    "hub": "Tsuruga Station",
+    "kind": "shinkansen",
+    "km": 80.5
+  },
+  "custom:arifuku-onsen": {
+    "hub": "Iwami Airport",
+    "kind": "airport",
+    "km": 47.7
+  },
+  "custom:ashinomaki-onsen": {
+    "hub": "Shin-Shirakawa Station",
+    "kind": "shinkansen",
+    "km": 37.8
+  },
+  "custom:bisei": {
+    "hub": "Shin-Kurashiki Station",
+    "kind": "shinkansen",
+    "km": 18.2
+  },
+  "custom:chiwata-station": {
+    "hub": "Shin-Ōmura Station",
+    "kind": "shinkansen",
+    "km": 9.0
+  },
+  "custom:gujo-hachiman": {
+    "hub": "Gifu-Hashima Station",
+    "kind": "shinkansen",
+    "km": 53.0
+  },
+  "custom:hida-furukawa": {
+    "hub": "Toyama Airport",
+    "kind": "airport",
+    "km": 45.8
+  },
+  "custom:hida-osaka": {
+    "hub": "Toyama Airport",
+    "kind": "airport",
+    "km": 77.8
+  },
+  "custom:imaicho": {
+    "hub": "Kansai International Airport",
+    "kind": "airport",
+    "km": 43.2
+  },
+  "custom:kyotango": {
+    "hub": "Tsuruga Station",
+    "kind": "shinkansen",
+    "km": 75.8
+  },
+  "custom:nyutou": {
+    "hub": "Tazawako Station",
+    "kind": "shinkansen",
+    "km": 11.7
+  },
+  "custom:obasute": {
+    "hub": "Nagano Station",
+    "kind": "shinkansen",
+    "km": 17.8
+  },
+  "custom:oshino-hakkai": {
+    "hub": "Odawara Station",
+    "kind": "shinkansen",
+    "km": 37.0
+  },
+  "custom:ouchijuku": {
+    "hub": "Shin-Shirakawa Station",
+    "kind": "shinkansen",
+    "km": 37.3
+  },
+  "custom:sado-gold-mine": {
+    "hub": "Niigata Station",
+    "kind": "shinkansen",
+    "km": 71.9
+  },
+  "custom:shimonada-station": {
+    "hub": "Matsuyama Airport",
+    "kind": "airport",
+    "km": 21.7
+  },
+  "custom:tomonoura": {
+    "hub": "Fukuyama Station",
+    "kind": "shinkansen",
+    "km": 12.1
+  },
+  "custom:tottori-sand-dunes": {
+    "hub": "Tottori Sand Dunes Conan Airport",
+    "kind": "airport",
+    "km": 5.7
+  },
+  "custom:unzen-onsen": {
+    "hub": "Isahaya Station",
+    "kind": "shinkansen",
+    "km": 23.9
+  },
+  "custom:uradome-coast": {
+    "hub": "Tottori Sand Dunes Conan Airport",
+    "kind": "airport",
+    "km": 12.8
+  },
+  "custom:yamanobe-no-michi": {
+    "hub": "Shin-Osaka Station",
+    "kind": "shinkansen",
+    "km": 32.9
+  },
+  "custom:yunotsu-onsen": {
+    "hub": "Izumo Airport",
+    "kind": "airport",
+    "km": 60.4
+  },
+  "gn:10341434": {
+    "hub": "Chubu Centrair International Airport",
+    "kind": "airport",
+    "km": 61.2
+  },
+  "gn:11468431": {
+    "hub": "Chubu Centrair International Airport",
+    "kind": "airport",
+    "km": 39.6
+  },
+  "gn:11611221": {
+    "hub": "Shin-Takaoka Station",
+    "kind": "shinkansen",
+    "km": 13.5
+  },
+  "gn:11611631": {
+    "hub": "Odawara Station",
+    "kind": "shinkansen",
+    "km": 40.2
+  },
+  "gn:11612477": {
+    "hub": "Himeji Station",
+    "kind": "shinkansen",
+    "km": 49.3
+  },
+  "gn:11776759": {
+    "hub": "Ichinoseki Station",
+    "kind": "shinkansen",
+    "km": 7.5
+  },
+  "gn:11777417": {
+    "hub": "Matsuyama Airport",
+    "kind": "airport",
+    "km": 31.2
+  },
+  "gn:11790365": {
+    "hub": "Ueno Station",
+    "kind": "shinkansen",
+    "km": 1.2
+  },
+  "gn:13156737": {
+    "hub": "Honjō-Waseda Station",
+    "kind": "shinkansen",
+    "km": 55.4
+  },
+  "gn:1848126": {
+    "hub": "Iiyama Station",
+    "kind": "shinkansen",
+    "km": 12.5
+  },
+  "gn:1848277": {
+    "hub": "Yonago Kitaro Airport",
+    "kind": "airport",
+    "km": 11.0
+  },
+  "gn:1848354": {
+    "hub": "Shin-Yokohama Station",
+    "kind": "shinkansen",
+    "km": 8.7
+  },
+  "gn:1848543": {
+    "hub": "Ueno Station",
+    "kind": "shinkansen",
+    "km": 1.8
+  },
+  "gn:1848573": {
+    "hub": "Chikugo-Funagoya Station",
+    "kind": "shinkansen",
+    "km": 8.7
+  },
+  "gn:1849519": {
+    "hub": "Okayama Airport",
+    "kind": "airport",
+    "km": 35.3
+  },
+  "gn:1849523": {
+    "hub": "Iwami Airport",
+    "kind": "airport",
+    "km": 23.4
+  },
+  "gn:1850034": {
+    "hub": "Shin-Osaka Station",
+    "kind": "shinkansen",
+    "km": 27.5
+  },
+  "gn:1850355": {
+    "hub": "Okayama Station",
+    "kind": "shinkansen",
+    "km": 25.2
+  },
+  "gn:1850892": {
+    "hub": "Toyama Airport",
+    "kind": "airport",
+    "km": 57.5
+  },
+  "gn:1851032": {
+    "hub": "Shin-Takaoka Station",
+    "kind": "shinkansen",
+    "km": 2.6
+  },
+  "gn:1851137": {
+    "hub": "Okayama Airport",
+    "kind": "airport",
+    "km": 22.0
+  },
+  "gn:1851641": {
+    "hub": "Naha Airport",
+    "kind": "airport",
+    "km": 7.7
+  },
+  "gn:1852092": {
+    "hub": "Yonago Kitaro Airport",
+    "kind": "airport",
+    "km": 47.0
+  },
+  "gn:1852479": {
+    "hub": "Shin-Tamana Station",
+    "kind": "shinkansen",
+    "km": 26.2
+  },
+  "gn:1853174": {
+    "hub": "Yonago Kitaro Airport",
+    "kind": "airport",
+    "km": 5.1
+  },
+  "gn:1853314": {
+    "hub": "Niigata Station",
+    "kind": "shinkansen",
+    "km": 59.8
+  },
+  "gn:1853909": {
+    "hub": "Shin-Osaka Station",
+    "kind": "shinkansen",
+    "km": 4.4
+  },
+  "gn:1853992": {
+    "hub": "Shin-Onomichi Station",
+    "kind": "shinkansen",
+    "km": 1.7
+  },
+  "gn:1854107": {
+    "hub": "Izumo Airport",
+    "kind": "airport",
+    "km": 51.8
+  },
+  "gn:1854157": {
+    "hub": "Ueda Station",
+    "kind": "shinkansen",
+    "km": 18.9
+  },
+  "gn:1854383": {
+    "hub": "Okayama Station",
+    "kind": "shinkansen",
+    "km": 2.3
+  },
+  "gn:1854638": {
+    "hub": "Takamatsu Airport",
+    "kind": "airport",
+    "km": 24.0
+  },
+  "gn:1854798": {
+    "hub": "Nagano Station",
+    "kind": "shinkansen",
+    "km": 12.7
+  },
+  "gn:1855395": {
+    "hub": "Utsunomiya Station",
+    "kind": "shinkansen",
+    "km": 32.9
+  },
+  "gn:1855612": {
+    "hub": "Shin-Osaka Station",
+    "kind": "shinkansen",
+    "km": 28.4
+  },
+  "gn:1855713": {
+    "hub": "Naha Airport",
+    "kind": "airport",
+    "km": 62.5
+  },
+  "gn:1856057": {
+    "hub": "Nagoya Station",
+    "kind": "shinkansen",
+    "km": 2.6
+  },
+  "gn:1856215": {
+    "hub": "Nagano Station",
+    "kind": "shinkansen",
+    "km": 0.9
+  },
+  "gn:1856243": {
+    "hub": "Maibara Station",
+    "kind": "shinkansen",
+    "km": 8.0
+  },
+  "gn:1857062": {
+    "hub": "Gifu-Hashima Station",
+    "kind": "shinkansen",
+    "km": 32.0
+  },
+  "gn:1857320": {
+    "hub": "Yonago Kitaro Airport",
+    "kind": "airport",
+    "km": 11.1
+  },
+  "gn:1857519": {
+    "hub": "Ueda Station",
+    "kind": "shinkansen",
+    "km": 31.2
+  },
+  "gn:1857550": {
+    "hub": "Izumo Airport",
+    "kind": "airport",
+    "km": 16.4
+  },
+  "gn:1857910": {
+    "hub": "Kyōto Station",
+    "kind": "shinkansen",
+    "km": 4.1
+  },
+  "gn:1858301": {
+    "hub": "Tottori Sand Dunes Conan Airport",
+    "kind": "airport",
+    "km": 33.5
+  },
+  "gn:1858311": {
+    "hub": "Shin-Kurashiki Station",
+    "kind": "shinkansen",
+    "km": 8.3
+  },
+  "gn:1858639": {
+    "hub": "Naha Airport",
+    "kind": "airport",
+    "km": 67.7
+  },
+  "gn:1859439": {
+    "hub": "Tottori Sand Dunes Conan Airport",
+    "kind": "airport",
+    "km": 59.6
+  },
+  "gn:1859727": {
+    "hub": "Shin-Fuji Station",
+    "kind": "shinkansen",
+    "km": 42.4
+  },
+  "gn:1859767": {
+    "hub": "Okayama Airport",
+    "kind": "airport",
+    "km": 39.5
+  },
+  "gn:1860243": {
+    "hub": "Kanazawa Station",
+    "kind": "shinkansen",
+    "km": 3.7
+  },
+  "gn:1860526": {
+    "hub": "Ueda Station",
+    "kind": "shinkansen",
+    "km": 57.1
+  },
+  "gn:1860672": {
+    "hub": "Shin-Yokohama Station",
+    "kind": "shinkansen",
+    "km": 22.7
+  },
+  "gn:1860974": {
+    "hub": "Kanazawa Station",
+    "kind": "shinkansen",
+    "km": 24.1
+  },
+  "gn:1861290": {
+    "hub": "Atami Station",
+    "kind": "shinkansen",
+    "km": 15.2
+  },
+  "gn:1861450": {
+    "hub": "Chubu Centrair International Airport",
+    "kind": "airport",
+    "km": 42.8
+  },
+  "gn:1861528": {
+    "hub": "Nagoya Station",
+    "kind": "shinkansen",
+    "km": 24.0
+  },
+  "gn:1861597": {
+    "hub": "Tsuruga Station",
+    "kind": "shinkansen",
+    "km": 75.2
+  },
+  "gn:1862627": {
+    "hub": "Himeji Station",
+    "kind": "shinkansen",
+    "km": 1.5
+  },
+  "gn:1862636": {
+    "hub": "Maibara Station",
+    "kind": "shinkansen",
+    "km": 8.0
+  },
+  "gn:1863357": {
+    "hub": "Atami Station",
+    "kind": "shinkansen",
+    "km": 10.7
+  },
+  "gn:1863418": {
+    "hub": "Shin-Yamaguchi Station",
+    "kind": "shinkansen",
+    "km": 34.2
+  },
+  "gn:1863451": {
+    "hub": "Rittō Station",
+    "kind": "shinkansen",
+    "km": 15.1
+  },
+  "gn:1863641": {
+    "hub": "Gifu-Hashima Station",
+    "kind": "shinkansen",
+    "km": 13.7
+  },
+  "gn:1863967": {
+    "hub": "Hakata Station",
+    "kind": "shinkansen",
+    "km": 1.2
+  },
+  "gn:1864593": {
+    "hub": "Maibara Station",
+    "kind": "shinkansen",
+    "km": 17.9
+  },
+  "gn:1864750": {
+    "hub": "Oita Airport",
+    "kind": "airport",
+    "km": 31.5
+  },
+  "gn:1864967": {
+    "hub": "Shin-Osaka Station",
+    "kind": "shinkansen",
+    "km": 40.6
+  },
+  "gn:1926055": {
+    "hub": "Matsuyama Airport",
+    "kind": "airport",
+    "km": 38.9
+  },
+  "gn:2110498": {
+    "hub": "Yonezawa Station",
+    "kind": "shinkansen",
+    "km": 1.0
+  },
+  "gn:2110506": {
+    "hub": "Ōmagari Station",
+    "kind": "shinkansen",
+    "km": 17.6
+  },
+  "gn:2110558": {
+    "hub": "Tendō Station",
+    "kind": "shinkansen",
+    "km": 8.2
+  },
+  "gn:2111016": {
+    "hub": "Shiroishi-Zaō Station",
+    "kind": "shinkansen",
+    "km": 1.6
+  },
+  "gn:2111021": {
+    "hub": "Kaminoyama-Onsen Station",
+    "kind": "shinkansen",
+    "km": 18.0
+  },
+  "gn:2111149": {
+    "hub": "Sendai Station",
+    "kind": "shinkansen",
+    "km": 1.6
+  },
+  "gn:2111248": {
+    "hub": "Tendō Station",
+    "kind": "shinkansen",
+    "km": 8.6
+  },
+  "gn:2111834": {
+    "hub": "Morioka Station",
+    "kind": "shinkansen",
+    "km": 1.2
+  },
+  "gn:2111964": {
+    "hub": "Sendai Station",
+    "kind": "shinkansen",
+    "km": 20.0
+  },
+  "gn:2112454": {
+    "hub": "Kakunodate Station",
+    "kind": "shinkansen",
+    "km": 0.4
+  },
+  "gn:2112823": {
+    "hub": "Hanamaki Airport",
+    "kind": "airport",
+    "km": 5.3
+  },
+  "gn:2112868": {
+    "hub": "Ōishida Station",
+    "kind": "shinkansen",
+    "km": 30.8
+  },
+  "gn:2114088": {
+    "hub": "Ōishida Station",
+    "kind": "shinkansen",
+    "km": 13.4
+  },
+  "gn:2130057": {
+    "hub": "Aomori Airport",
+    "kind": "airport",
+    "km": 24.2
+  },
+  "gn:2130306": {
+    "hub": "Asahikawa Airport",
+    "kind": "airport",
+    "km": 36.0
+  },
+  "gn:2130531": {
+    "hub": "Asahikawa Airport",
+    "kind": "airport",
+    "km": 9.7
+  },
+  "gn:2130629": {
+    "hub": "Asahikawa Airport",
+    "kind": "airport",
+    "km": 12.9
+  },
+  "gn:2130658": {
+    "hub": "Shin-Aomori Station",
+    "kind": "shinkansen",
+    "km": 3.6
+  },
+  "gn:6621343": {
+    "hub": "Kanazawa Station",
+    "kind": "shinkansen",
+    "km": 42.6
+  },
+  "gn:6698017": {
+    "hub": "Ueda Station",
+    "kind": "shinkansen",
+    "km": 61.9
+  },
+  "gn:6698069": {
+    "hub": "Nagoya Station",
+    "kind": "shinkansen",
+    "km": 79.0
+  },
+  "gn:6698070": {
+    "hub": "Nagoya Station",
+    "kind": "shinkansen",
+    "km": 73.8
+  },
+  "gn:6822111": {
+    "hub": "Ueda Station",
+    "kind": "shinkansen",
+    "km": 34.7
+  },
+  "gn:6822148": {
+    "hub": "Kōriyama Station",
+    "kind": "shinkansen",
+    "km": 40.5
+  },
+  "gn:6822223": {
+    "hub": "Naha Airport",
+    "kind": "airport",
+    "km": 13.4
+  },
+  "gn:7392259": {
+    "hub": "Tottori Sand Dunes Conan Airport",
+    "kind": "airport",
+    "km": 24.3
+  },
+  "gn:7412208": {
+    "hub": "Kyōto Station",
+    "kind": "shinkansen",
+    "km": 83.5
+  },
+  "gn:7418813": {
+    "hub": "Ureshino-Onsen Station",
+    "kind": "shinkansen",
+    "km": 9.7
+  },
+  "gn:7422816": {
+    "hub": "Fukuoka Airport",
+    "kind": "airport",
+    "km": 10.6
+  },
+  "gn:8728216": {
+    "hub": "Tsubame-Sanjō Station",
+    "kind": "shinkansen",
+    "km": 63.8
+  }
+}

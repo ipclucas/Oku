@@ -17,6 +17,7 @@ from catalog import CatalogError, build_records, make_catalog, validate_catalog
 from common import INSTALL_TARGET, LLM_FILE, OUT_DIR, OVERRIDES_FILE, TRANSLATIONS_FILE, load_json, save_json
 from fetch import fetch_all
 from gazetteer import load_gazetteer
+from enrich_merge import apply_enrichment
 from review import render
 
 LLM_QUEUE_DESCRIPTION_CHARS = 800
@@ -80,6 +81,7 @@ def main():
         for r in records:
             r["titleEn"] = translations.get(r["id"])
         catalog = make_catalog(records, raw_channels, gaz)
+        apply_enrichment(catalog)       # photos, off-beat, access, Japan Guide URL (no-ops until generated)
         validate_catalog(catalog)
     except CatalogError as e:
         raise SystemExit("ERROR: %s" % e)
@@ -89,7 +91,7 @@ def main():
     save_json(OUT_DIR / "llm_queue.json", llm_queue(records, overrides, llm))
     translate_queue = [{"id": r["id"], "title": r["title"]} for r in records if not r["titleEn"]]
     save_json(OUT_DIR / "translate_queue.json", translate_queue)
-    render(records, gaz, OUT_DIR / "review.html")
+    render(records, gaz, OUT_DIR / "review.html", {p["id"]: p for p in catalog["places"]})
     summarize(records, catalog, sum(r["shortsSkipped"] for r in raw_channels), gaz)
     print("\nwrote %s, %s, %s" % (OUT_DIR / "catalog.json", OUT_DIR / "review.html", OUT_DIR / "llm_queue.json"))
     print("llm queue: %d videos, translate queue: %d videos" % (

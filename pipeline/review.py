@@ -46,7 +46,7 @@ def _snippet(rec, gaz):
     return json.dumps({rec["id"]: entry}, ensure_ascii=False, indent=2)
 
 
-def render(records, gaz, path):
+def render(records, gaz, path, enriched=None):
     rows, places, foreign = [], {}, []
     for r in records:
         if r["status"] == "foreign":
@@ -55,6 +55,8 @@ def render(records, gaz, path):
         ids = list(r["placeIds"]) + ([r["regionId"]] if r["regionId"] else [])
         for pid in ids:
             places[pid] = _place_json(gaz.places[pid])
+            e = (enriched or {}).get(pid, {})
+            places[pid].update({k: e[k] for k in ("photos", "offbeat", "access", "accessHub", "wiki", "japanGuideUrl") if k in e})
         state = r["confidence"] if r["status"] == "ok" else r["status"]
         why = ["%s: %s → %s%s" % (m["src"], m["text"], gaz.places[m["place"]].name,
                                    "" if m["quality"] == "clear" else " (%s)" % m["quality"]) for m in r["matches"]]
@@ -140,7 +142,10 @@ for (const [id,b] of Object.entries(byPlace)) {
   const m = b.region
     ? L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="regionpin" style="--c:${c}"></div>`,iconSize:[16,16]})})
     : L.circleMarker([p.lat,p.lon],{radius:6,color:'#fff',weight:1,fillColor:c,fillOpacity:.9});
-  m.bindPopup(`<b>${esc(p.name)}</b> <span class="pref">${esc(p.pref||'')} · ${p.kind}</span><br>`+
+  const ph = (p.photos||[]).map(x=>`<img src="${esc(x.src)}" title="${esc(x.caption)} — ${esc(x.credit)}" style="width:72px;height:48px;object-fit:cover;margin:2px 2px 0 0;border-radius:3px">`).join('');
+  const info = [p.offbeat!=null && `off-beat ${p.offbeat}/5`, p.access!=null && `access ${p.access}/5 (${esc(p.accessHub.name)}, ${p.accessHub.km} km)`,
+    p.wiki && `<a href="${esc(p.wiki.url)}" target="_blank">Wikipedia</a>`, p.japanGuideUrl && `<a href="${esc(p.japanGuideUrl)}" target="_blank">Japan Guide</a>`].filter(Boolean).join(' · ');
+  m.bindPopup(`<b>${esc(p.name)}</b> <span class="pref">${esc(p.pref||'')} · ${p.kind}</span><br>`+(ph?`<div>${ph}</div>`:'')+(info?`<div class="pref">${info}</div>`:'')+
     b.videos.map(v=>`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank">${esc(v.titleEn||v.title)}</a> (${v.scope})`).join('<br>'));
   m.addTo(pins);
 }
