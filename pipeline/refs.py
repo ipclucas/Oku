@@ -52,6 +52,8 @@ def resolve_ref(ref, gaz):
         if ref.get("lookup"):
             near = _lookup_near(ref, gaz)
             if near is not None:
+                # GeoNames romanizations are clunky ("Hasami Cho"); first LLM name wins, the id stays the same.
+                near.display = near.display or ref["name"]
                 return near
         try:
             return gaz.add_custom("custom:" + slugify(ref["name"]), ref["name"], ref["lat"], ref["lon"],

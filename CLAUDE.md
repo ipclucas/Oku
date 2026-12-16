@@ -1,38 +1,34 @@
-# Oku — personal Japan trip planner (iOS)
+# Oku — personal Japan trip planner (web)
 
-Personal hobby app, never shipped. Map of Japan with a pin per place covered by travel
-YouTubers' videos; tap to watch, rate places, filter, and visualize trip zones.
-Local-only: no backend, no accounts, no analytics. Prefer the boring solution.
+Personal hobby tool for two people (me and my wife), never a product. Map of Japan with a pin per
+place covered by travel YouTubers' videos; tap to watch, rate places, filter, and visualize trip
+zones. Static site on GitHub Pages; no backend, no accounts, no analytics. Prefer the boring solution.
 
-See `DECISIONS.md` for judgment calls (regional videos, rating model). Don't relitigate them.
+See `DECISIONS.md` for judgment calls and `PLAN.md` for the phase plan. Don't relitigate decisions.
 
 ## Layout
 ```
-Oku/                     SwiftUI app (Xcode file-synced groups: new files are picked up automatically)
-  Catalog/               Codable catalog structs + CatalogStore (read-only, in memory)
-  Ratings/               SwiftData models — the ONLY persisted data
-  Map/                   MKMapView wrapper (UIViewRepresentable): clustering, overlays, extents
-  Places/                Place sheet, rating form, video player (WKWebView)
-  Trip/                  Zone/path logic (pure, unit-tested)
-  Resources/             catalog.json (+ later rail/expressway GeoJSON)
-OkuTests/                Swift Testing
-pipeline/                Python 3.10 offline data pipeline → writes Oku/Resources/catalog.json
+web/                     The app: static files, deployed as-is to GitHub Pages (no build step)
+  index.html, app.js     Entry page + UI wiring (ES modules)
+  lib/                   Pure logic (catalog indexing, region anchor rule, ratings merge, zones) — unit-tested
+  data/catalog.json      Written by the pipeline (`build.py --install`); later rail/expressway GeoJSON
+  test/                  node --test tests (+ fixtures/sample_catalog.json)
+pipeline/                Python 3.10 offline data pipeline → writes web/data/catalog.json
+.github/workflows/pages.yml   Deploys web/ to GitHub Pages on push to main
 ```
 
 ## Conventions
-- iOS 26.0, SwiftUI, Swift 5 mode with `SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor`.
-  Value types used off the main actor (Codable models, pure logic) are marked `nonisolated`.
-- Signing: Personal Team `QU8L7274P7` only. No capabilities that need a paid account.
-- State: `@Observable` stores, injected via `.environment(...)`. SwiftData `@Query` for ratings.
-- Map is UIKit `MKMapView` (SwiftUI `Map` can't cluster). Clustering via `clusteringIdentifier`.
-- Tests: Swift Testing (`import Testing`, `@Test`, `#expect`) in OkuTests; pytest in pipeline/tests.
-- Build: `xcodebuild -project Oku.xcodeproj -scheme Oku -destination 'platform=iOS Simulator,name=iPhone 17 Pro' build`
-  (use `xcrun simctl list devices available` if that device doesn't exist).
+- Plain HTML/CSS/JS, ES modules, no bundler, no npm dependencies. Libraries from unpkg with pinned
+  versions (Leaflet 1.9.4, Leaflet.markercluster). Map tiles: GSI "pale" (keyless; attribution 地理院タイル).
+- Pure logic lives in `web/lib/*.js` with no DOM access, so `node --test web/test` can run it.
+- Run locally: `python3 -m http.server -d web 8000` (ES modules and fetch() don't work from file://).
+- Tests: `node --test web/test` (Node 21 is installed) and `pipeline/.venv/bin/pytest pipeline/tests`.
+- The repo is PUBLIC. Never commit ratings exports, `.env`, or anything personal.
 - Secrets: `YOUTUBE_API_KEY` lives in `.env` (gitignored). Load it from there; never print, log,
   hardcode, or commit it. Send it as the `X-Goog-Api-Key` header, never in a URL.
 
-## Catalog contract (`Oku/Resources/catalog.json`, schemaVersion 1)
-The pipeline and app are linked only by this file. Swift mirror: `Oku/Catalog/CatalogModels.swift`.
+## Catalog contract (`web/data/catalog.json`, schemaVersion 1)
+The pipeline and app are linked only by this file. JS reader: `web/lib/catalog.js`.
 ```jsonc
 {
   "schemaVersion": 1,
@@ -61,9 +57,11 @@ Invariants: every `placeIds`/`regionId` references an existing place; region-sco
 `regionId`; non-region videos have `regionId: null` and ≥1 placeId. Every place is referenced.
 Videos with no location are left out of the catalog (excluded in overrides or unresolved).
 
-## Ratings (SwiftData)
-Keyed by `placeId` string, never by a relationship to catalog objects, so regenerating the
-catalog never loses ratings. Ratings for places missing from the catalog are kept (orphans).
+## Ratings (per person, in the browser)
+Each person rates independently in their own browser (localStorage), keyed by `placeId` — never by
+catalog position — so regenerating the catalog never loses ratings; ratings for places missing from the
+catalog are kept (orphans). Export/import JSON files are the backup and the way to combine ratings
+(AirDrop → Compare view). Format in `PLAN.md` (phase 3).
 
 ## Pipeline workflow (details: `pipeline/README.md`)
 ```
@@ -73,8 +71,8 @@ python3 pipeline/build.py --refresh    # re-fetch from YouTube (only step that u
 # merge into pipeline/llm_extractions.json; titles in out/translate_queue.json → Haiku translation pass
 # (same file) → merge into pipeline/translations.json; then:
 python3 pipeline/geocode.py            # fix LLM coordinates via OSM Nominatim (cached, 1 req/s)
-python3 pipeline/build.py --install    # copy catalog into Oku/Resources/
+python3 pipeline/build.py --install    # copy catalog into web/data/
 pipeline/.venv/bin/pytest pipeline/tests
 ```
-Manual fixes go in `pipeline/overrides.json`. The Swift tests use `OkuTests/Fixtures/sample_catalog.json`,
+Manual fixes go in `pipeline/overrides.json`. The JS tests use `web/test/fixtures/sample_catalog.json`,
 not the real catalog.

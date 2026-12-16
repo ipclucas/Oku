@@ -30,7 +30,7 @@ def _flags(rec, gaz):
 
 
 def _place_json(p):
-    return {"id": p.id, "name": p.name, "pref": p.prefecture, "lat": round(p.lat, 5), "lon": round(p.lon, 5), "kind": p.kind}
+    return {"id": p.id, "name": p.display_name, "pref": p.prefecture, "lat": round(p.lat, 5), "lon": round(p.lon, 5), "kind": p.kind}
 
 
 def _snippet(rec, gaz):

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-24T00:03:48Z",
+  "generatedAt": "2026-12-16T03:33:23Z",
   "channels": [
     {
       "id": "UCRzaLTMGrECyGkjjuT9OFwQ",
@@ -113,6 +113,14 @@
       "kind": "town"
     },
     {
+      "id": "custom:oshino-hakkai",
+      "name": "Oshino Hakkai",
+      "prefecture": "Yamanashi",
+      "lat": 35.4602,
+      "lon": 138.8327,
+      "kind": "spot"
+    },
+    {
       "id": "custom:ouchijuku",
       "name": "Ouchijuku",
       "prefecture": "Fukushima",
@@ -186,7 +194,7 @@
     },
     {
       "id": "gn:10341434",
-      "name": "Kashiko Island",
+      "name": "Kashikojima",
       "prefecture": "Mie",
       "lat": 34.3083,
       "lon": 136.81773,
@@ -206,6 +214,14 @@
       "prefecture": "Toyama",
       "lat": 36.84666,
       "lon": 136.98355,
+      "kind": "city"
+    },
+    {
+      "id": "gn:11611631",
+      "name": "Fujiyoshida",
+      "prefecture": "Yamanashi",
+      "lat": 35.48486,
+      "lon": 138.81123,
       "kind": "city"
     },
     {
@@ -257,6 +273,14 @@
       "kind": "area"
     },
     {
+      "id": "gn:1848277",
+      "name": "Yonago",
+      "prefecture": "Tottori",
+      "lat": 35.43333,
+      "lon": 133.33333,
+      "kind": "city"
+    },
+    {
       "id": "gn:1848354",
       "name": "Yokohama",
       "prefecture": "Kanagawa",
@@ -298,7 +322,7 @@
     },
     {
       "id": "gn:1850034",
-      "name": "Tondabayashicho",
+      "name": "Tondabayashi",
       "prefecture": "Osaka",
       "lat": 34.50065,
       "lon": 135.60211,
@@ -306,7 +330,7 @@
     },
     {
       "id": "gn:1850355",
-      "name": "Te Shima",
+      "name": "Teshima",
       "prefecture": "Kagawa",
       "lat": 34.47959,
       "lon": 134.07416,
@@ -338,7 +362,7 @@
     },
     {
       "id": "gn:1851641",
-      "name": "Shuri-ikehatacho",
+      "name": "Shuri",
       "prefecture": "Okinawa",
       "lat": 26.22083,
       "lon": 127.7175,
@@ -346,7 +370,7 @@
     },
     {
       "id": "gn:1851903",
-      "name": "Shirakawa Cho",
+      "name": "Shirakawa",
       "prefecture": "Gifu",
       "lat": 35.60853,
       "lon": 137.23547,
@@ -369,8 +393,16 @@
       "kind": "city"
     },
     {
+      "id": "gn:1853174",
+      "name": "Sakaiminato",
+      "prefecture": "Tottori",
+      "lat": 35.53774,
+      "lon": 133.23094,
+      "kind": "city"
+    },
+    {
       "id": "gn:1853314",
-      "name": "Sadoga Shima",
+      "name": "Sado Island",
       "prefecture": "Niigata",
       "lat": 38.02447,
       "lon": 138.39464,
@@ -394,7 +426,7 @@
     },
     {
       "id": "gn:1854107",
-      "name": "Omoricho",
+      "name": "Omori (Iwami Ginzan)",
       "prefecture": "Shimane",
       "lat": 35.11667,
       "lon": 132.45,
@@ -418,7 +450,7 @@
     },
     {
       "id": "gn:1854638",
-      "name": "Ogi Shima",
+      "name": "Ogi Island",
       "prefecture": "Kagawa",
       "lat": 34.42651,
       "lon": 134.06037,
@@ -442,7 +474,7 @@
     },
     {
       "id": "gn:1855612",
-      "name": "Nara-shi",
+      "name": "Nara",
       "prefecture": "Nara",
       "lat": 34.68505,
       "lon": 135.80485,
@@ -450,7 +482,7 @@
     },
     {
       "id": "gn:1855713",
-      "name": "Nakijin",
+      "name": "Motobu",
       "prefecture": "Okinawa",
       "lat": 26.67583,
       "lon": 127.97167,
@@ -489,11 +521,27 @@
       "kind": "city"
     },
     {
+      "id": "gn:1857320",
+      "name": "Mihonoseki",
+      "prefecture": "Shimane",
+      "lat": 35.56667,
+      "lon": 133.31667,
+      "kind": "village"
+    },
+    {
       "id": "gn:1857519",
       "name": "Matsumoto",
       "prefecture": "Nagano",
       "lat": 36.23333,
       "lon": 137.96667,
+      "kind": "city"
+    },
+    {
+      "id": "gn:1857550",
+      "name": "Matsue",
+      "prefecture": "Shimane",
+      "lat": 35.48333,
+      "lon": 133.05,
       "kind": "city"
     },
     {
@@ -522,7 +570,7 @@
     },
     {
       "id": "gn:1858639",
-      "name": "Kouri Shima",
+      "name": "Kouri Island",
       "prefecture": "Okinawa",
       "lat": 26.70528,
       "lon": 128.01861,
@@ -535,6 +583,14 @@
       "lat": 35.61667,
       "lon": 134.81667,
       "kind": "village"
+    },
+    {
+      "id": "gn:1859727",
+      "name": "Kawaguchiko",
+      "prefecture": null,
+      "lat": 35.51667,
+      "lon": 138.75,
+      "kind": "spot"
     },
     {
       "id": "gn:1859767",
@@ -602,7 +658,7 @@
     },
     {
       "id": "gn:1861597",
-      "name": "Ine Cho",
+      "name": "Ine",
       "prefecture": "Kyoto",
       "lat": 35.71415,
       "lon": 135.24768,
@@ -642,7 +698,7 @@
     },
     {
       "id": "gn:1863451",
-      "name": "Omihachiman",
+      "name": "Ōmi-Hachiman",
       "prefecture": "Shiga",
       "lat": 35.12861,
       "lon": 136.0976,
@@ -666,7 +722,7 @@
     },
     {
       "id": "gn:1864593",
-      "name": "Chikubu-shima",
+      "name": "Chikubushima",
       "prefecture": null,
       "lat": 35.42165,
       "lon": 136.14378,
@@ -690,7 +746,7 @@
     },
     {
       "id": "gn:1926055",
-      "name": "Ozu",
+      "name": "Ōzu",
       "prefecture": "Ehime",
       "lat": 33.5,
       "lon": 132.55,
@@ -722,7 +778,7 @@
     },
     {
       "id": "gn:2111016",
-      "name": "Shiroishi",
+      "name": "Shiraishi",
       "prefecture": "Miyagi",
       "lat": 38.00333,
       "lon": 140.61833,
@@ -730,7 +786,7 @@
     },
     {
       "id": "gn:2111021",
-      "name": "Shirataka Machi",
+      "name": "Shirataka",
       "prefecture": "Yamagata",
       "lat": 38.20055,
       "lon": 140.08261,
@@ -770,7 +826,7 @@
     },
     {
       "id": "gn:2112454",
-      "name": "Kakunodatemachi",
+      "name": "Kakunodate",
       "prefecture": "Akita",
       "lat": 39.58926,
       "lon": 140.56724,
@@ -786,7 +842,7 @@
     },
     {
       "id": "gn:2112868",
-      "name": "Ga Ssan",
+      "name": "Mount Gassan",
       "prefecture": "Yamagata",
       "lat": 38.54556,
       "lon": 140.02694,
@@ -794,7 +850,7 @@
     },
     {
       "id": "gn:2114088",
-      "name": "Ginzan-onsen",
+      "name": "Ginzan Onsen",
       "prefecture": "Yamagata",
       "lat": 38.56722,
       "lon": 140.52556,
@@ -874,7 +930,7 @@
     },
     {
       "id": "gn:6822148",
-      "name": "Aizu-Wakamatsu",
+      "name": "Aizuwakamatsu",
       "prefecture": "Fukushima",
       "lat": 37.49142,
       "lon": 139.94546,
@@ -890,7 +946,7 @@
     },
     {
       "id": "gn:7392259",
-      "name": "Yurihama Cho",
+      "name": "Yurihama",
       "prefecture": "Tottori",
       "lat": 35.47347,
       "lon": 133.90776,
@@ -898,7 +954,7 @@
     },
     {
       "id": "gn:7412208",
-      "name": "Yosano Cho",
+      "name": "Yosano",
       "prefecture": "Kyoto",
       "lat": 35.51002,
       "lon": 135.10215,
@@ -906,7 +962,7 @@
     },
     {
       "id": "gn:7418813",
-      "name": "Hasami Cho",
+      "name": "Hasami",
       "prefecture": "Nagasaki",
       "lat": 33.1324,
       "lon": 129.8991,
@@ -930,6 +986,43 @@
     }
   ],
   "videos": [
+    {
+      "id": "lN35mzBw-5c",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "紅葉の富士山の麓を旅する｜河口湖・茅葺きの里・忍野八海",
+      "publishedAt": "2026-12-11T09:00:30Z",
+      "durationSec": 1288,
+      "embeddable": true,
+      "scope": "multi",
+      "placeIds": [
+        "gn:1859727",
+        "gn:11611631",
+        "custom:oshino-hakkai"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium",
+      "titleEn": "Traveling the Foot of Mt. Fuji in Autumn | Lake Kawaguchi, a Thatched-Roof Village and Oshino Hakkai"
+    },
+    {
+      "id": "tmFYb5O0a-k",
+      "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
+      "title": "どこか懐かしい日本へ｜港町・美保関から水の都・松江への旅｜島根",
+      "publishedAt": "2026-11-15T02:10:34Z",
+      "durationSec": 1566,
+      "embeddable": true,
+      "scope": "route",
+      "placeIds": [
+        "gn:1848277",
+        "gn:1853174",
+        "gn:1857320",
+        "gn:1857550"
+      ],
+      "regionId": null,
+      "anchor": null,
+      "confidence": "medium",
+      "titleEn": "A Nostalgic Japan | From the Port Town of Mihonoseki to Matsue, City of Water | Shimane"
+    },
     {
       "id": "HODdwJid6l0",
       "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
@@ -1149,7 +1242,7 @@
     {
       "id": "Q136JTVBJnc",
       "channelId": "UCRzaLTMGrECyGkjjuT9OFwQ",
-      "title": "時が止まる600年の宿と紅葉の松島・仙台、2泊3日の大人旅｜鎌先温泉｜宮城旅行",
+      "title": "時が止まる宿と紅葉の松島・仙台、2泊3日の大人旅｜鎌先温泉｜宮城旅行",
       "publishedAt": "2025-11-29T09:01:37Z",
       "durationSec": 1833,
       "embeddable": true,

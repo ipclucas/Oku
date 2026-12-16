@@ -1164,6 +1164,43 @@
   "region": null,
   "note": "Sado Island summer trip with tarai-bune boat rides"
  },
+ "lN35mzBw-5c": {
+  "scope": "multi",
+  "places": [
+   {
+    "name": "Kawaguchiko",
+    "nameJa": "河口湖",
+    "prefecture": "Yamanashi",
+    "lat": 35.5131,
+    "lon": 138.7448,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Fujiyoshida",
+    "nameJa": "富士吉田市",
+    "prefecture": "Yamanashi",
+    "lat": 35.4875,
+    "lon": 138.8078,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Oshino Hakkai",
+    "nameJa": "忍野八海",
+    "prefecture": "Yamanashi",
+    "lat": 35.4602,
+    "lon": 138.8327,
+    "kind": "spot",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Autumn Fuji foothills: Lake Kawaguchi cruise, Nenba thatched village, Fujiyoshida, Oshino Hakkai"
+ },
  "lmzde489Fsg": {
   "scope": "route",
   "places": [
@@ -1433,6 +1470,53 @@
   ],
   "region": null,
   "note": "Gifu winter: historic mountain town and traditional villages"
+ },
+ "tmFYb5O0a-k": {
+  "scope": "route",
+  "places": [
+   {
+    "name": "Yonago",
+    "nameJa": "米子市",
+    "prefecture": "Tottori",
+    "lat": 35.4276,
+    "lon": 133.3315,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Sakaiminato",
+    "nameJa": "境港市",
+    "prefecture": "Tottori",
+    "lat": 35.5392,
+    "lon": 133.2319,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Mihonoseki",
+    "nameJa": "美保関",
+    "prefecture": "Shimane",
+    "lat": 35.5636,
+    "lon": 133.3102,
+    "kind": "area",
+    "lookup": true,
+    "geocoded": "osm"
+   },
+   {
+    "name": "Matsue",
+    "nameJa": "松江市",
+    "prefecture": "Shimane",
+    "lat": 35.4681,
+    "lon": 133.0488,
+    "kind": "city",
+    "lookup": true,
+    "geocoded": "osm"
+   }
+  ],
+  "region": null,
+  "note": "Yonago by Kitaro train to Sakaiminato, port town Mihonoseki, then Matsue"
  },
  "ugFitCsSEY0": {
   "scope": "route",

@@ -82,3 +82,6 @@ pipeline/data/
 pipeline/out/
 __pycache__/
 .pytest_cache/
+
+# ---- Oku: personal ratings exports never go in this public repo ----
+oku-ratings-*.json

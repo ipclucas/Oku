@@ -138,10 +138,15 @@ class Place:
     fcode: str
     importance: float
     pop: int = 0
+    display: str = None        # nicer name from an LLM/override ref ("Mihonoseki" for "Mihonosekicho-mihonoseki")
+
+    @property
+    def display_name(self):
+        return self.display or self.name
 
     def to_catalog(self):
         return {
-            "id": self.id, "name": self.name, "prefecture": self.prefecture,
+            "id": self.id, "name": self.display_name, "prefecture": self.prefecture,
             "lat": round(self.lat, 5), "lon": round(self.lon, 5), "kind": self.kind,
         }
 

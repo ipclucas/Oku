@@ -48,3 +48,10 @@ def test_lookup_ref_snaps_to_nearby_geonames_place_else_custom(fresh_gaz):
     assert far.id == "custom:onomichi"
     plain = resolve_ref({"name": "Onomichi Port", "lat": 34.42, "lon": 133.21}, fresh_gaz)
     assert plain.id.startswith("custom:")
+
+
+def test_lookup_ref_gives_geonames_place_a_nicer_display_name(fresh_gaz):
+    place = resolve_ref({"name": "Onomichi City", "lat": 34.41, "lon": 133.2, "lookup": True}, fresh_gaz)
+    assert place.id.startswith("gn:") and place.to_catalog()["name"] == "Onomichi City"
+    again = resolve_ref({"name": "Onomichi Town", "lat": 34.41, "lon": 133.2, "lookup": True}, fresh_gaz)
+    assert again.to_catalog()["name"] == "Onomichi City"      # first name wins, deterministic

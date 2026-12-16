@@ -23,7 +23,7 @@ of some repetition. Region videos stay one pin rather than scattering pins. Revi
 is on the map (user plans to experiment).
 
 ## Region pin position: `RegionAnchorRule` (app side)
-The rule lives in the app so it can be changed without re-running the pipeline. Precedence:
+The rule lives in the app (`web/lib`) so it can be changed without re-running the pipeline. Precedence:
 1. video `anchor` override (from pipeline overrides) wins;
 2. default rule `medoid` of member places (the member minimizing summed distance to the others —
    always a real place, never the sea, unlike a centroid) when there are ≥2 members;
@@ -44,5 +44,21 @@ Maibaru Travel titles are Japanese and only ~56 of ~300 videos are about Japan, 
    OpenStreetMap Nominatim hits for the Japanese name inside the stated prefecture before the build.
 4. `pipeline/overrides.json` (manual) always wins.
 
-## Map is MKMapView, not SwiftUI Map
-SwiftUI `Map` has no clustering; several hundred pins need it.
+## Web app instead of iOS (2026-12, user-approved)
+Started as SwiftUI/MapKit; switched to a static web app on GitHub Pages. Reasons: free Personal Team
+iOS builds expire after 7 days; watching 20–30 min videos and comparing regions is a big-screen
+activity; two people need access without a laptop running; YouTube embeds and map overlays are
+simpler on the web. The Swift code is in git history (commit f72f327) if ever wanted.
+
+## Two raters, independent, combined by file (user-approved)
+Me and my wife rate separately, each in our own browser (localStorage, keyed by rater name).
+Nobody sees the other's ratings while rating. To combine: each exports a JSON file, AirDrops it, and
+the Compare view loads both files. Nothing is uploaded or committed (the repo is public).
+Risk: Safari evicts site data after 7 days without a visit unless the site is added to the Home
+Screen — so the app is installable (web manifest), asks for persistent storage, and nags when the
+last export is older than 7 days.
+
+## Map: Leaflet + markercluster, GSI tiles
+Leaflet is what the review page already uses; markercluster handles several hundred pins.
+GSI "pale" tiles are keyless and allowed from any origin (tile.openstreetmap.org blocks file://
+pages; CARTO now needs a key).
