@@ -8,27 +8,30 @@ See `DECISIONS.md` for judgment calls and `PLAN.md` for the phase plan. Don't re
 
 ## Layout
 ```
-web/                     The app: static files, deployed as-is to GitHub Pages (no build step)
+docs/                    The app: static files, served as-is by GitHub Pages (no build step; the folder
+                         is named docs/ because Pages' "deploy from branch" mode serves main:/docs)
   index.html, app.js     Entry page + UI wiring (ES modules)
   lib/                   Pure logic (catalog indexing, region anchor rule, ratings merge, zones) — unit-tested
   data/catalog.json      Written by the pipeline (`build.py --install`); later rail/expressway GeoJSON
   test/                  node --test tests (+ fixtures/sample_catalog.json)
-pipeline/                Python 3.10 offline data pipeline → writes web/data/catalog.json
-.github/workflows/pages.yml   Deploys web/ to GitHub Pages on push to main
+pipeline/                Python 3.10 offline data pipeline → writes docs/data/catalog.json
+.githooks/pre-push       Runs both test suites before every push (enable once: git config core.hooksPath .githooks)
 ```
 
 ## Conventions
 - Plain HTML/CSS/JS, ES modules, no bundler, no npm dependencies. Libraries from unpkg with pinned
   versions (Leaflet 1.9.4, Leaflet.markercluster). Map tiles: GSI "pale" (keyless; attribution 地理院タイル).
-- Pure logic lives in `web/lib/*.js` with no DOM access, so `node --test web/test` can run it.
-- Run locally: `python3 -m http.server -d web 8000` (ES modules and fetch() don't work from file://).
-- Tests: `node --test web/test` (Node 21 is installed) and `pipeline/.venv/bin/pytest pipeline/tests`.
+- Pure logic lives in `docs/lib/*.js` with no DOM access, so `node --test docs/test/*.test.js` can run it.
+- Run locally: `python3 -m http.server -d docs 8000` (ES modules and fetch() don't work from file://).
+- Deploy = push to `main`; Pages serves `main:/docs` at https://ipclucas.github.io/Oku/ (~1 min).
+  `docs/.nojekyll` stops Jekyll processing. No GitHub Actions workflow on purpose (DECISIONS.md).
+- Tests: `node --test docs/test/*.test.js` (Node 21 is installed) and `pipeline/.venv/bin/pytest pipeline/tests`.
 - The repo is PUBLIC. Never commit ratings exports, `.env`, or anything personal.
 - Secrets: `YOUTUBE_API_KEY` lives in `.env` (gitignored). Load it from there; never print, log,
   hardcode, or commit it. Send it as the `X-Goog-Api-Key` header, never in a URL.
 
-## Catalog contract (`web/data/catalog.json`, schemaVersion 1)
-The pipeline and app are linked only by this file. JS reader: `web/lib/catalog.js`.
+## Catalog contract (`docs/data/catalog.json`, schemaVersion 1)
+The pipeline and app are linked only by this file. JS reader: `docs/lib/catalog.js`.
 ```jsonc
 {
   "schemaVersion": 1,
@@ -71,8 +74,8 @@ python3 pipeline/build.py --refresh    # re-fetch from YouTube (only step that u
 # merge into pipeline/llm_extractions.json; titles in out/translate_queue.json → Haiku translation pass
 # (same file) → merge into pipeline/translations.json; then:
 python3 pipeline/geocode.py            # fix LLM coordinates via OSM Nominatim (cached, 1 req/s)
-python3 pipeline/build.py --install    # copy catalog into web/data/
+python3 pipeline/build.py --install    # copy catalog into docs/data/
 pipeline/.venv/bin/pytest pipeline/tests
 ```
-Manual fixes go in `pipeline/overrides.json`. The JS tests use `web/test/fixtures/sample_catalog.json`,
+Manual fixes go in `pipeline/overrides.json`. The JS tests use `docs/test/fixtures/sample_catalog.json`,
 not the real catalog.

@@ -17,7 +17,7 @@ LLM_FILE = PIPELINE_DIR / "llm_extractions.json"
 TRANSLATIONS_FILE = PIPELINE_DIR / "translations.json"   # {video id: English title}, from a Haiku pass
 ALIASES_FILE = PIPELINE_DIR / "aliases.json"
 ENV_FILE = REPO_ROOT / ".env"
-INSTALL_TARGET = REPO_ROOT / "web" / "data" / "catalog.json"
+INSTALL_TARGET = REPO_ROOT / "docs" / "data" / "catalog.json"
 
 
 def load_json(path, default=None):

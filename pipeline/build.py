@@ -3,7 +3,7 @@
 
   python3 pipeline/build.py              # writes pipeline/out/{catalog.json,review.html,llm_queue.json}
   python3 pipeline/build.py --refresh    # re-fetch from YouTube first
-  python3 pipeline/build.py --install    # also copy catalog.json to web/data/catalog.json
+  python3 pipeline/build.py --install    # also copy catalog.json to docs/data/catalog.json
 """
 import argparse
 import shutil
@@ -57,7 +57,7 @@ def summarize(records, catalog, shorts, gaz):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refresh", action="store_true", help="re-fetch channels from the YouTube API")
-    ap.add_argument("--install", action="store_true", help="copy catalog.json into web/data/")
+    ap.add_argument("--install", action="store_true", help="copy catalog.json into docs/data/")
     args = ap.parse_args()
 
     raw_channels = fetch_all(args.refresh)

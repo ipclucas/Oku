@@ -4,12 +4,12 @@ Each phase ends with something usable on the deployed site, then a short check-i
 Decisions behind this live in `DECISIONS.md`.
 
 ## Phase 1 — Data pipeline ✅
-YouTube fetch → place extraction (GeoNames + Haiku + Nominatim) → English titles → `web/data/catalog.json`.
+YouTube fetch → place extraction (GeoNames + Haiku + Nominatim) → English titles → `docs/data/catalog.json`.
 Review page (`pipeline/out/review.html`) for checking and correcting extractions.
-GitHub Pages deploy of `web/` (placeholder page showing catalog stats).
+GitHub Pages serving `docs/` from `main` (placeholder page showing catalog stats); pre-push test hook.
 
 ## Phase 2 — Map, pins, video player
-- **Logic:** `web/lib/catalog.js` loads the catalog and builds its indexes. It ports the rules
+- **Logic:** `docs/lib/catalog.js` loads the catalog and builds its indexes. It ports the rules
   from the Swift `CatalogStore`:
   - `pinnedPlaces`: spot/multi/route places plus region places; region members get no pin.
   - `videosForPlace`: newest first.
@@ -62,7 +62,7 @@ GitHub Pages deploy of `web/` (placeholder page showing catalog stats).
 
 ## Phase 4 — Rail and expressway overlay
 - `pipeline/overlays.py` turns government data from MLIT's National Land Numerical Information into
-  simplified GeoJSON in `web/data/`, aiming for a few MB:
+  simplified GeoJSON in `docs/data/`, aiming for a few MB:
   - railways (N02): Shinkansen, JR and major private lines
   - expressways (N06)
 - Faint lines are drawn under the pins, with a toggle for each layer.

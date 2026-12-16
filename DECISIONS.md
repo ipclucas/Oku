@@ -23,7 +23,7 @@ of some repetition. Region videos stay one pin rather than scattering pins. Revi
 is on the map (user plans to experiment).
 
 ## Region pin position: `RegionAnchorRule` (app side)
-The rule lives in the app (`web/lib`) so it can be changed without re-running the pipeline. Precedence:
+The rule lives in the app (`docs/lib`) so it can be changed without re-running the pipeline. Precedence:
 1. video `anchor` override (from pipeline overrides) wins;
 2. default rule `medoid` of member places (the member minimizing summed distance to the others —
    always a real place, never the sea, unlike a centroid) when there are ≥2 members;
@@ -57,6 +57,10 @@ the Compare view loads both files. Nothing is uploaded or committed (the repo is
 Risk: Safari evicts site data after 7 days without a visit unless the site is added to the Home
 Screen — so the app is installable (web manifest), asks for persistent storage, and nags when the
 last export is older than 7 days.
+
+## Deploy: Pages "from branch" (main:/docs), no Actions workflow (user-approved)
+Simplest setup with nothing to maintain. The tradeoff is the app folder being called `docs/` and no
+server-side test gate; a local `.githooks/pre-push` hook runs the tests before every push instead.
 
 ## Map: Leaflet + markercluster, GSI tiles
 Leaflet is what the review page already uses; markercluster handles several hundred pins.

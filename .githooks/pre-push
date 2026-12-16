@@ -1,0 +1,18 @@
+#!/bin/sh
+# Runs both test suites before a push; a failure blocks the push (Pages deploys whatever reaches main).
+# Enable once per clone:  git config core.hooksPath .githooks      Skip in an emergency: git push --no-verify
+set -e
+cd "$(git rev-parse --show-toplevel)"
+
+js_tests=$(find docs/test -name '*.test.js' 2>/dev/null)
+if [ -n "$js_tests" ]; then
+  echo "pre-push: node tests"
+  node --test $js_tests
+fi
+
+if [ -x pipeline/.venv/bin/pytest ]; then
+  echo "pre-push: pipeline tests"
+  pipeline/.venv/bin/pytest -q pipeline/tests
+else
+  echo "pre-push: pipeline/.venv missing, skipping pytest (python3 -m venv pipeline/.venv && pipeline/.venv/bin/pip install pytest)"
+fi

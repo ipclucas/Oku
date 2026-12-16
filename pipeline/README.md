@@ -1,7 +1,7 @@
 # Oku data pipeline
 
 Offline Python 3.10 (stdlib only; pytest in a venv for tests). Turns YouTube channels into
-`web/data/catalog.json` (contract: `CLAUDE.md`, scope rules: `DECISIONS.md`).
+`docs/data/catalog.json` (contract: `CLAUDE.md`, scope rules: `DECISIONS.md`).
 
 ```
 channels.json ─► fetch.py ─► cache/raw_<channelId>.json
@@ -17,7 +17,7 @@ GeoNames (data/) ─► gazetteer.py ─►│ extract.py (title first, descript
 ```sh
 python3 pipeline/build.py            # fetch (cached) -> extract -> catalog + review page
 python3 pipeline/build.py --refresh  # re-fetch from YouTube first (the only thing that uses the API)
-python3 pipeline/build.py --install  # also copy catalog.json to web/data/catalog.json
+python3 pipeline/build.py --install  # also copy catalog.json to docs/data/catalog.json
 
 python3 -m venv pipeline/.venv && pipeline/.venv/bin/pip install pytest   # once
 pipeline/.venv/bin/pytest pipeline/tests
