@@ -1,0 +1,5 @@
+{
+  "//": "Only tells Node (tests) that docs/*.js are ES modules. No dependencies, no build.",
+  "private": true,
+  "type": "module"
+}
