@@ -8,7 +8,7 @@ YouTube fetch → place extraction (GeoNames + Haiku + Nominatim) → English ti
 Review page (`pipeline/out/review.html`) for checking and correcting extractions.
 GitHub Pages serving `docs/` from `main` (placeholder page showing catalog stats); pre-push test hook.
 
-## Phase 2 — Map, pins, video player
+## Phase 2 — Map, pins, video player ✅
 - **Logic:** `docs/lib/catalog.js` loads the catalog and builds its indexes. It ports the rules
   from the Swift `CatalogStore`:
   - `pinnedPlaces`: spot/multi/route places plus region places; region members get no pin.

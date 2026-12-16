@@ -2,42 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Oku</title>
-<style>
-  :root { --bg: #fafaf7; --fg: #1d1d1f; --muted: #6e6e73; --line: #e3e3e0; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #161618; --fg: #ececee; --muted: #9a9aa0; --line: #2c2c30; } }
-  body { margin: 0; padding: 24px 16px; background: var(--bg); color: var(--fg);
-         font: 15px/1.45 -apple-system, system-ui, sans-serif; }
-  main { max-width: 640px; margin: 0 auto; }
-  h1 { margin: 0 0 4px; font-size: 28px; }
-  .muted { color: var(--muted); }
-  ul { padding: 0; list-style: none; }
-  li { padding: 10px 0; border-bottom: 1px solid var(--line); }
-  li small { display: block; color: var(--muted); }
-</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>Oku</h1>
-  <p class="muted">Japan trip planner. The map arrives in phase 2; this page checks the deploy and the catalog.</p>
-  <p id="stats" class="muted">Loading catalog…</p>
-  <h2>Latest videos</h2>
-  <ul id="latest"></ul>
-</main>
-<script type="module">
-  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  try {
-    const cat = await (await fetch('data/catalog.json')).json();
-    const places = Object.fromEntries(cat.places.map(p => [p.id, p]));
-    document.getElementById('stats').textContent =
-      `${cat.videos.length} videos · ${cat.places.length} places · ${cat.channels.map(c => c.title).join(', ')} · catalog built ${cat.generatedAt.slice(0, 10)}`;
-    document.getElementById('latest').innerHTML = cat.videos.slice(0, 8).map(v => `
-      <li>${esc(v.titleEn || v.title)}
-        <small>${esc(v.publishedAt.slice(0, 10))} · ${v.placeIds.map(id => esc(places[id]?.name)).join(' → ')}</small></li>`).join('');
-  } catch (e) {
-    document.getElementById('stats').textContent = 'Could not load data/catalog.json: ' + e.message;
-  }
-</script>
+<div id="map"></div>
+<div id="message" hidden></div>
+<aside id="panel" aria-label="Place details" hidden>
+  <button id="handle" type="button" aria-label="Expand or collapse panel"><span></span></button>
+  <button id="close" type="button" aria-label="Close">&times;</button>
+  <div id="panel-body"></div>
+</aside>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script type="module" src="app.js"></script>
 </body>
 </html>
