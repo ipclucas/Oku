@@ -51,7 +51,7 @@ Standalone scripts, each writing a JSON keyed by place id; `build.py` merges the
 - Tests: the off-beat and access bucketing, and Japan Guide name matching.
 - Review page: shows photos, the computed scores and the Japan Guide match, so we can check them.
 
-## Phase 4 — Place panel redesign + ratings (per person)
+## Phase 4 — Place panel redesign + ratings (per person) ✅
 - MacBook-first. The panel (about 440px) is laid out like Google Maps, top to bottom:
   - a photo strip with credits
   - the name and prefecture
@@ -67,6 +67,8 @@ Standalone scripts, each writing a JSON keyed by place id; `build.py` merges the
   - Import merges a file, keeping the newer rating per place.
   - A nag appears when the last export is more than 7 days old.
   - The same import button loads the Japan Guide benchmark file (it's recognised by its `kind`).
+    Once loaded, off-beat is recomputed in the browser with Japan Guide review counts weighted 3×
+    (`docs/lib/scores.js`).
 - **Export format:**
   ```jsonc
   { "schemaVersion": 1, "kind": "oku-ratings", "rater": "lucas", "exportedAt": "ISO-8601",

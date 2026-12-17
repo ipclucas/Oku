@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Oku</title>
+<meta name="theme-color" content="#4338ca">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Oku">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
@@ -12,6 +19,18 @@
 <body>
 <div id="map"></div>
 <div id="message" hidden></div>
+<div id="toolbar">
+  <button id="who" type="button" aria-haspopup="menu" aria-expanded="false"></button>
+  <div id="warn" class="banner warn" hidden>Can’t save ratings in this browser (storage is blocked or full). Export what you have.</div>
+  <div id="nag" class="banner" hidden>
+    <span>Ratings not backed up in 7+ days —</span>
+    <button id="nag-export" type="button" class="linkbtn">Export</button>
+    <button id="nag-dismiss" type="button" class="linkbtn" aria-label="Dismiss">&times;</button>
+  </div>
+  <input id="import-file" type="file" accept=".json,application/json" hidden>
+</div>
+<div id="legend" aria-label="Pin legend"></div>
+<div id="toast" role="status" hidden></div>
 <aside id="panel" aria-label="Place details" hidden>
   <button id="handle" type="button" aria-label="Expand or collapse panel"><span></span></button>
   <button id="close" type="button" aria-label="Close">&times;</button>

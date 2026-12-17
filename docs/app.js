@@ -1,7 +1,12 @@
 import { CatalogStore, isRegionalKind, displayTitle, originalTitle } from './lib/catalog.js';
 import { mountPlayer, destroyPlayer } from './player.js';
+import { $, el } from './dom.js';
+import { state, loadState, onChange, flush, watched } from './state.js';
+import { pinStyle } from './lib/scores.js';
+import { initToolbar, closeTopOverlay } from './toolbar.js';
+import { photoStrip, badges, about, ratingSection } from './place-info.js';
 
-const $ = id => document.getElementById(id);
+loadState();
 const panel = $('panel'), body = $('panel-body'), map = L.map('map', {
   minZoom: 5, maxZoom: 18, zoomControl: true,
   maxBounds: [[20, 118], [50, 156]], maxBoundsViscosity: 0.8,
@@ -15,18 +20,9 @@ map.setView([36.5, 138], 5);
 let store, group, markers = new Map(), extentLayer = L.layerGroup().addTo(map);
 let selectedId = null, selectedVideoId = null;
 
+let ratingSec = null;   // the open "Your rating" section (disposed when the panel re-renders)
+
 // ---- DOM helpers ----
-function el(tag, props = {}, ...kids) {
-  const e = document.createElement(tag);
-  for (const [k, v] of Object.entries(props)) {
-    if (k === 'class') e.className = v;
-    else if (k === 'text') e.textContent = v;
-    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
-    else e.setAttribute(k, v);
-  }
-  e.append(...kids.filter(Boolean));
-  return e;
-}
 function showMessage(text) { const m = $('message'); m.textContent = text; m.hidden = false; }
 
 const fmtDuration = s => {
@@ -38,11 +34,28 @@ const watchUrl = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)
 const thumbUrl = id => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg`;
 
 // ---- pins ----
-function pinIcon(place, selected) {
-  const kind = isRegionalKind(place.kind) ? 'pin-ring' : 'pin-dot';
-  const size = isRegionalKind(place.kind) ? 36 : 32;
-  return L.divIcon({ className: `pin ${kind}${selected ? ' selected' : ''}`, html: '<i></i>', iconSize: [size, size] });
+function styleFor(place) {
+  return pinStyle(state.pinMode, place, state.ratings[place.id], state.benchmark?.places[place.id]);
 }
+
+function pinIcon(place, selected) {
+  const regional = isRegionalKind(place.kind), st = styleFor(place);
+  const size = regional ? 36 : 32;
+  const dot = el('i');
+  if (st.color) { if (regional) dot.style.borderColor = st.color; else dot.style.background = st.color; }
+  const cls = ['pin', regional ? 'pin-ring' : 'pin-dot', st.hollow && 'hollow', st.faded && 'faded', selected && 'selected'].filter(Boolean).join(' ');
+  return L.divIcon({ className: cls, html: el('span', {}, dot, st.glyph && el('b', { class: 'glyph', text: st.glyph })), iconSize: [size, size] });
+}
+
+const LEVEL_TEXT = { mine: l => `★${l}`, jg: l => `JG ${l}/5`, offbeat: l => `off-beat ${l}/5`, access: l => `access ${l}/5` };
+function refreshPin(id) {
+  const place = store.place(id), m = markers.get(id);
+  if (!place || !m) return;
+  m.setIcon(pinIcon(place, id === selectedId));
+  const level = styleFor(place).level;
+  m.setTooltipContent(level ? `${place.name} · ${LEVEL_TEXT[state.pinMode](level)}` : place.name);
+}
+const refreshAllPins = () => { for (const id of markers.keys()) refreshPin(id); };
 
 function buildMap() {
   group = L.markerClusterGroup({
@@ -77,16 +90,15 @@ function drawExtents(id) {
   }
 }
 
-function setHighlight(id, on) {
-  const place = store.place(id), m = markers.get(id);
-  if (place && m) m.setIcon(pinIcon(place, on));
-}
+function setHighlight(id) { refreshPin(id); }
 
 function clearSelection() {
   destroyPlayer();
-  if (selectedId) setHighlight(selectedId, false);
-  extentLayer.clearLayers();
+  disposeRating();
+  const old = selectedId;
   selectedId = selectedVideoId = null;
+  if (old) refreshPin(old);
+  extentLayer.clearLayers();
 }
 
 /** Pan just enough that the point sits in the part of the map the panel doesn't cover. */
@@ -106,13 +118,15 @@ function revealPlace(place) {
   else revealBesidePanel(ll);
 }
 
+function disposeRating() { flush(); ratingSec?.dispose?.(); ratingSec = null; }
+
 function selectPlace(id, { videoId = null } = {}) {
   const place = store.place(id);
   if (!place) return closePanel();
   if (selectedId !== id) {
     clearSelection();
     selectedId = id;
-    setHighlight(id, true);
+    setHighlight(id);
     drawExtents(id);
   } else destroyPlayer();
   selectedVideoId = null;
@@ -139,17 +153,20 @@ function syncHash() {
 // ---- panel views ----
 function renderPlace(place) {
   destroyPlayer();
+  disposeRating();
   selectedVideoId = null;
   syncHash();
-  const sub = place.prefecture ?? '';
+  const strip = photoStrip(place);
   const head = el('div', { class: 'head' },
     el('h2', { text: place.name }),
-    el('div', { class: 'sub' }, sub, el('span', { class: 'badge', text: place.kind })));
+    el('div', { class: 'sub', text: [place.prefecture, place.kind].filter(Boolean).join(' · ') }));
+  ratingSec = ratingSection(place);
   const list = el('div');
   const videos = store.videosForPlace(place.id);
   if (!videos.length) list.append(el('p', { class: 'empty', text: 'No videos.' }));
   for (const v of videos) list.append(videoRow(v, place));
-  body.replaceChildren(head, el('section', { id: 'rating-slot' }), el('h3', { text: 'Videos' }), list);
+  body.classList.toggle('has-photos', !!strip);
+  body.replaceChildren(strip, head, badges(place), about(place), ratingSec, el('h3', { text: 'Videos' }), list);
   body.scrollTop = 0;
 }
 
@@ -170,6 +187,9 @@ function videoRow(v, place) {
 }
 
 function showVideo(v) {
+  disposeRating();
+  body.classList.remove('has-photos');
+  if (watched(selectedId)) refreshPin(selectedId);
   selectedVideoId = v.id;
   syncHash();
   const place = store.place(selectedId);
@@ -200,7 +220,19 @@ function showVideo(v) {
 // ---- wiring ----
 $('close').addEventListener('click', closePanel);
 $('handle').addEventListener('click', () => panel.classList.toggle('tall'));
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) closePanel(); });
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (closeTopOverlay()) return;
+  if (document.activeElement?.tagName === 'TEXTAREA') { document.activeElement.blur(); return; }
+  if (!panel.hidden) closePanel();
+});
+
+onChange(type => {
+  if (!store) return;
+  refreshAllPins();
+  // Rater/benchmark/import change what the panel shows; edits made in the panel itself do not re-render it.
+  if (['rater', 'benchmark', 'import'].includes(type) && selectedId && !selectedVideoId) renderPlace(store.place(selectedId));
+});
 
 function applyHash() {
   const params = new URLSearchParams(location.hash.slice(1));
@@ -217,6 +249,7 @@ try {
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   store = new CatalogStore(await res.json());
   buildMap();
+  initToolbar({ hasPlace: id => !!store.place(id) });
   applyHash();
 } catch (e) {
   showMessage(`Could not load the catalog: ${e.message}`);

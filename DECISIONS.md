@@ -13,8 +13,11 @@ can't tell you either.
 ## Computed place info (public, in the catalog)
 - **Off the beaten path (1–5):** from English Wikipedia monthly pageviews (foreign-tourist interest);
   no article counts as most off-beat. Fixed thresholds (not percentiles, so scores don't drift as the
-  catalog grows) in `pipeline/enrich_merge.py`. Japan Guide review counts are NOT used for this —
-  their data stays private (below).
+  catalog grows) in `pipeline/enrich_merge.py`. That's the public score in the catalog. Once the
+  private Japan Guide benchmark is imported (below), the app recomputes it in the browser with the
+  Japan Guide **review count** weighted 3× the Wikipedia score (user-approved 2026-12-16: reviews are a
+  better popularity signal than English Wikipedia reading). Constants in `docs/lib/scores.js`
+  (≥1000 reviews → 1, ≥400 → 2, ≥150 → 3, ≥50 → 4, else 5); the private numbers never leave the browser.
 - **Ease of access (1–5):** straight-line km to the nearest fast-transport hub (Shinkansen station or
   major airport), bucketed. Crude but explainable; thresholds are constants in the pipeline.
 - **Photos:** 3–4 Wikimedia Commons / Wikipedia images of the place and its most-viewed nearby
