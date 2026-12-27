@@ -111,6 +111,6 @@ maps swallow a white one. Rating while pins are coloured by something else shows
 MLIT 国土数値情報 N02 (railways) and N06 (expressways), 2025 editions, CC BY 4.0 — credited in the map
 corner. Merged and simplified to within 60–100 m by `pipeline/overlays.py`. MapLibre draws them beneath
 the place names (`withTransport` in `docs/lib/basemap.js`), so they stay subtle. Three switches, all on by
-default; local trains only from zoom 7, as a thin solid line
-(dashes looked like prefecture borders). The backup GSI map can't draw them, but shows its own railways.
+default; local trains only from zoom 7, as a solid line
+as thick as the expressways (dashes looked like prefecture borders). The backup GSI map can't draw them, but shows its own railways.
 Access scores still use straight-line distance.

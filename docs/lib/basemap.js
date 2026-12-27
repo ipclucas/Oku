@@ -15,7 +15,7 @@ export function englishStyle(style) {
 
 /** Transport lines drawn over the map, in drawing order (data/transport.geojson, pipeline/overlays.py). */
 export const TRANSPORT = {
-  rail: { label: 'Other trains', color: '#c0439b', minzoom: 7, width: [7, 0.7, 10, 1.3, 14, 2.2] },
+  rail: { label: 'Other trains', color: '#c0439b', minzoom: 7, width: [5, 0.7, 8, 1.6, 14, 4] },
   expressway: { label: 'Expressways', color: '#0284c7', minzoom: 5, width: [5, 0.7, 8, 1.6, 14, 4] },
   shinkansen: { label: 'Shinkansen', color: '#4338ca', minzoom: 5, width: [5, 1.3, 8, 2.4, 14, 4.5] },
 };
