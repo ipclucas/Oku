@@ -168,7 +168,7 @@ h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: v
 .lg-row .sw { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--pin-line); }
 .lg-row .sw.hollow { background: #fff; border: 2px solid #8a8a8a; margin-left: 8px; }
 .line-sw { display: inline-block; flex: none; width: 16px; height: 3px; border-radius: 2px; }
-.menu .line-sw { background-color: #f3f3ef; outline: 4px solid #f3f3ef; margin: 0 4px; }   /* map-coloured chip, so dark lines show in dark mode */
+.menu .line-sw { outline: 4px solid #f3f3ef; margin: 0 4px; }   /* map-coloured chip, so dark lines show in dark mode */
 .lg-lines { margin-top: 3px; gap: 4px; color: #555; }
 .lg-lines span { margin-right: 4px; }
 .lg-glyphs { margin-top: 2px; color: #555; }

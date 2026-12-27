@@ -60,8 +60,7 @@ function toggleMenu() {
   renderMenu();
 }
 
-const lineSwatch = t => el('i', { class: 'line-sw',
-  style: t.dash ? `background-image:repeating-linear-gradient(90deg, ${t.color} 0 5px, transparent 5px 8px)` : `background-color:${t.color}` });
+const lineSwatch = t => el('i', { class: 'line-sw', style: `background:${t.color}` });
 
 function renderMenu() {
   if (!menuEl) return;

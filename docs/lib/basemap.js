@@ -15,7 +15,7 @@ export function englishStyle(style) {
 
 /** Transport lines drawn over the map, in drawing order (data/transport.geojson, pipeline/overlays.py). */
 export const TRANSPORT = {
-  rail: { label: 'Other trains', color: '#3f3f46', minzoom: 7, width: [7, 0.9, 10, 1.6, 14, 2.4], dash: [3, 2] },
+  rail: { label: 'Other trains', color: '#c0439b', minzoom: 7, width: [7, 0.7, 10, 1.3, 14, 2.2] },
   expressway: { label: 'Expressways', color: '#0284c7', minzoom: 5, width: [5, 0.7, 8, 1.6, 14, 4] },
   shinkansen: { label: 'Shinkansen', color: '#4338ca', minzoom: 5, width: [5, 1.3, 8, 2.4, 14, 4.5] },
 };
@@ -26,9 +26,8 @@ const visibility = on => (on ? 'visible' : 'none');
 export function withTransport(style, dataUrl, shown) {
   const lines = Object.entries(TRANSPORT).map(([kind, t]) => ({
     id: `oku-${kind}`, type: 'line', source: 'oku-transport', minzoom: t.minzoom, filter: ['==', ['get', 'kind'], kind],
-    layout: { visibility: visibility(shown[kind]), 'line-join': 'round', 'line-cap': t.dash ? 'butt' : 'round' },
-    paint: { 'line-color': t.color, 'line-opacity': 0.85, 'line-width': ['interpolate', ['linear'], ['zoom'], ...t.width],
-      ...(t.dash && { 'line-dasharray': t.dash }) },
+    layout: { visibility: visibility(shown[kind]), 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': t.color, 'line-opacity': 0.85, 'line-width': ['interpolate', ['linear'], ['zoom'], ...t.width] },
   }));
   const names = {
     id: 'oku-shinkansen-name', type: 'symbol', source: 'oku-transport', minzoom: 7, filter: ['==', ['get', 'kind'], 'shinkansen'],
