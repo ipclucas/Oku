@@ -1,9 +1,9 @@
 import { CatalogStore, displayTitle, originalTitle } from './lib/catalog.js';
 import { mountPlayer, destroyPlayer } from './player.js';
 import { $, el } from './dom.js';
-import { state, loadState, onChange, flush, watched } from './state.js';
+import { state, loadState, onChange, flush, watched, transportUnavailable } from './state.js';
 import { pinStyle, clusterMix } from './lib/scores.js';
-import { englishStyle } from './lib/basemap.js';
+import { englishStyle, withTransport, transportLayerIds } from './lib/basemap.js';
 import { initToolbar, closeTopOverlay } from './toolbar.js';
 import { photoStrip, badges, about, ratingSection } from './place-info.js';
 
@@ -15,20 +15,34 @@ const panel = $('panel'), body = $('panel-body'), map = L.map('map', {
 addBasemap();
 map.setView([36.5, 138], 5);
 
+let gl = null, glLoaded = false;   // the MapLibre map inside Leaflet (null on the backup map)
 let store, group, markers = new Map(), extentLayer = L.layerGroup().addTo(map);
 let selectedId = null, selectedVideoId = null;
+
+/** Shows or hides the train and expressway lines to match the menu. */
+function syncTransport() {
+  if (!glLoaded) return;   // the style was built with the right visibility; changes since then apply on load
+  for (const [kind, on] of Object.entries(state.transport)) {
+    for (const id of transportLayerIds(kind)) gl.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+  }
+}
 
 /** English-labelled OpenFreeMap; if it can't load (service down, no WebGL), the Japanese GSI map. */
 async function addBasemap() {
   try {
     const res = await fetch('https://tiles.openfreemap.org/styles/bright');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    L.maplibreGL({ style: englishStyle(await res.json()) }).addTo(map);
+    const data = new URL('data/transport.geojson', document.baseURI).href;
+    const layer = L.maplibreGL({ style: withTransport(englishStyle(await res.json()), data, state.transport) }).addTo(map);
+    gl = layer.getMaplibreMap();
+    gl.once('load', () => { glLoaded = true; syncTransport(); });
     map.attributionControl.addAttribution('<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> '
       + '<a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> '
-      + 'Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>');
+      + 'Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> | Rail, expressways: '
+      + '<a href="https://nlftp.mlit.go.jp/ksj/" target="_blank" rel="noopener">MLIT 国土数値情報</a> (simplified)');
   } catch (e) {
     console.warn('English map unavailable, using GSI tiles:', e);
+    transportUnavailable();   // GSI tiles already show railways and expressways
     L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
       minZoom: 5, maxZoom: 18,
       attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
@@ -273,6 +287,7 @@ document.addEventListener('keydown', e => {
 });
 
 onChange(type => {
+  if (type === 'transport') return syncTransport();
   if (!store) return;
   refreshAllPins();
   // Rater/benchmark/import change what the panel shows; edits made in the panel itself do not re-render it.

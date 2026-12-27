@@ -1,8 +1,9 @@
 // Map toolbar (person menu, pin mode, export/import), "Who's rating?" modal, backup nag, legend.
 
 import { el, $, toast } from './dom.js';
-import { state, onChange, setRater, saveRatings, saveBenchmark, setPinMode, recordExport, flush } from './state.js';
+import { state, onChange, setRater, saveRatings, saveBenchmark, setPinMode, setTransport, recordExport, flush } from './state.js';
 import { buildExport, exportFilename, parseImport, mergeRatings, orphanIds, exportIsStale, RatingsFileError } from './lib/ratings.js';
+import { TRANSPORT } from './lib/basemap.js';
 import { PIN_MODES, PIN_MODE_LABELS, LEVEL_COLORS, STATUS_GLYPHS } from './lib/scores.js';
 
 let hasPlace = () => true;
@@ -59,6 +60,9 @@ function toggleMenu() {
   renderMenu();
 }
 
+const lineSwatch = t => el('i', { class: 'line-sw',
+  style: t.dash ? `background-image:repeating-linear-gradient(90deg, ${t.color} 0 5px, transparent 5px 8px)` : `background-color:${t.color}` });
+
 function renderMenu() {
   if (!menuEl) return;
   const n = Object.keys(state.ratings).length;
@@ -70,9 +74,14 @@ function renderMenu() {
     return el('label', { class: 'radio' + (disabled ? ' off' : '') }, input,
       el('span', {}, PIN_MODE_LABELS[m], disabled && el('small', { text: ' — import the benchmark file' })));
   });
+  const lines = Object.entries(TRANSPORT).reverse().map(([kind, t]) => el('label', { class: 'radio' + (state.transportAvailable ? '' : ' off') },
+    el('input', { type: 'checkbox', name: `line-${kind}`, checked: state.transport[kind], disabled: !state.transportAvailable,
+      onchange: e => setTransport(kind, e.target.checked) }),
+    lineSwatch(t), el('span', { text: t.label })));
   menuEl.replaceChildren(
     el('button', { type: 'button', class: 'mitem', text: 'Switch person…', onclick: openRaterModal }),
     el('div', { class: 'mgroup' }, el('div', { class: 'mlabel', text: 'Colour pins by' }), ...modes),
+    el('div', { class: 'mgroup' }, el('div', { class: 'mlabel', text: 'Show lines' }), ...lines),
     el('button', { type: 'button', class: 'mitem', text: 'Export my ratings', disabled: !state.rater, onclick: exportRatings }),
     el('button', { type: 'button', class: 'mitem', text: 'Import file…', onclick: () => $('import-file').click() }),
     el('div', { class: 'mcount' },
@@ -131,12 +140,14 @@ const LEGEND_ENDS = {
 };
 function renderLegend() {
   const [lo, hi] = LEGEND_ENDS[state.pinMode];
+  const shown = state.transportAvailable ? Object.entries(TRANSPORT).reverse().filter(([kind]) => state.transport[kind]) : [];
   $('legend').replaceChildren(
     el('div', { class: 'lg-title', text: `Colour: ${PIN_MODE_LABELS[state.pinMode]}` }),
     el('div', { class: 'lg-row' }, el('span', { text: lo }),
       ...LEVEL_COLORS.map(c => el('i', { class: 'sw', style: `background:${c}` })), el('span', { text: hi }),
       el('i', { class: 'sw hollow' }), el('span', { text: 'no score' })),
-    el('div', { class: 'lg-glyphs', text: `${STATUS_GLYPHS.watched} watched  ${STATUS_GLYPHS.wantToGo} want to go  ${STATUS_GLYPHS.skip} skip` }));
+    el('div', { class: 'lg-glyphs', text: `${STATUS_GLYPHS.watched} watched  ${STATUS_GLYPHS.wantToGo} want to go  ${STATUS_GLYPHS.skip} skip` }),
+    ...(shown.length ? [el('div', { class: 'lg-row lg-lines' }, ...shown.flatMap(([, t]) => [lineSwatch(t), el('span', { text: t.label })]))] : []));
 }
 
 export function initToolbar({ hasPlace: hp }) {

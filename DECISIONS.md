@@ -106,3 +106,10 @@ Clusters that remain are a ring showing the mix of scores inside (`clusterMix`),
 Scored pins draw above unscored ones.
 Every pin is a dot, regions included; the score is always the fill. The outline is dark because light
 maps swallow a white one. Rating while pins are coloured by something else shows a toast saying so.
+
+## Train and expressway lines (phase 5, 2026-12-26)
+MLIT 国土数値情報 N02 (railways) and N06 (expressways), 2025 editions, CC BY 4.0 — credited in the map
+corner. Merged and simplified to within 60–100 m by `pipeline/overlays.py`. MapLibre draws them beneath
+the place names (`withTransport` in `docs/lib/basemap.js`), so they stay subtle. Three switches, all on by
+default; local trains only from zoom 7. The backup GSI map can't draw them, but shows its own railways.
+Access scores still use straight-line distance.

@@ -3,20 +3,23 @@
 
 import { setRating, markWatched, normalizeRating, isEmptyRating } from './lib/ratings.js';
 import { PIN_MODES } from './lib/scores.js';
+import { TRANSPORT } from './lib/basemap.js';
 
 const K = {
-  rater: 'oku.rater', raters: 'oku.raters', benchmark: 'oku.benchmark', pinMode: 'oku.pinMode',
+  rater: 'oku.rater', raters: 'oku.raters', benchmark: 'oku.benchmark', pinMode: 'oku.pinMode', transport: 'oku.transport',
   ratings: r => `oku.ratings.${r}`, lastExport: r => `oku.lastExport.${r}`,
 };
 
 export const state = {
   rater: null, raters: [], ratings: {}, benchmark: null, pinMode: 'mine', lastExport: null,
+  transport: Object.fromEntries(Object.keys(TRANSPORT).map(k => [k, true])),   // which line kinds are drawn
+  transportAvailable: true,   // false on the backup map, which can't draw them
   storageOk: true, laterChosen: false,
 };
 
 const listeners = new Set();
 const flushers = new Set();
-/** fn(type) with type: ratings | rater | benchmark | mode | import | export | storage */
+/** fn(type) with type: ratings | rater | benchmark | mode | transport | import | export | storage */
 export const onChange = fn => listeners.add(fn);
 const emit = type => listeners.forEach(fn => fn(type));
 /** Pending debounced edits (notes) register here so they are saved before a view/rater change. */
@@ -51,6 +54,8 @@ export function loadState() {
   const mode = read(K.pinMode);
   state.pinMode = PIN_MODES.includes(mode) ? mode : 'mine';
   if (state.pinMode === 'jg' && !state.benchmark) state.pinMode = 'mine';
+  const shown = readJson(K.transport, {});
+  for (const k of Object.keys(TRANSPORT)) if (typeof shown[k] === 'boolean') state.transport[k] = shown[k];
   loadRater();
 }
 
@@ -104,6 +109,17 @@ export function setPinMode(mode) {
   state.pinMode = mode;
   write(K.pinMode, mode);
   emit('mode');
+}
+
+export function setTransport(kind, on) {
+  state.transport[kind] = on;
+  write(K.transport, JSON.stringify(state.transport));
+  emit('transport');
+}
+
+export function transportUnavailable() {
+  state.transportAvailable = false;
+  emit('transport');
 }
 
 export function recordExport() {

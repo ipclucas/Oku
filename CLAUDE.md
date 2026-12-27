@@ -12,7 +12,7 @@ docs/                    The app: static files, served as-is by GitHub Pages (no
                          is named docs/ because Pages' "deploy from branch" mode serves main:/docs)
   index.html, app.js     Entry page + UI wiring (ES modules)
   lib/                   Pure logic (catalog indexing, region anchor rule, ratings merge, zones) — unit-tested
-  data/catalog.json      Written by the pipeline (`build.py --install`); later rail/expressway GeoJSON
+  data/catalog.json      Written by the pipeline (`build.py --install`); transport.geojson: rail/expressway lines (`overlays.py`)
   test/                  node --test tests (+ fixtures/sample_catalog.json)
 pipeline/                Python 3.10 offline data pipeline → writes docs/data/catalog.json
 .githooks/pre-push       Runs both test suites before every push (enable once: git config core.hooksPath .githooks)
@@ -84,6 +84,7 @@ python3 pipeline/enrich_wiki.py [ids]  # Wikipedia article, pageviews, photos (c
 python3 pipeline/enrich_access.py      # nearest Shinkansen station / airport
 python3 pipeline/japan_guide.py        # PRIVATE scores → pipeline/private/ + out/oku-benchmark-japan-guide.json
 python3 pipeline/build.py --install    # copy catalog into docs/data/
+python3 pipeline/overlays.py           # rail/expressway lines → docs/data/ (only for a new yearly MLIT edition)
 pipeline/.venv/bin/pytest pipeline/tests
 ```
 Manual fixes go in `pipeline/overrides.json` (places), `pipeline/wiki_overrides.json` (place id → article),

@@ -82,12 +82,12 @@ Standalone scripts, each writing a JSON keyed by place id; `build.py` merges the
   stored data.
 - **Tests:** rating import and merge, the export format, orphans, and pin colour scales.
 
-## Phase 5 — Rail and expressway overlay
-- `pipeline/overlays.py` turns MLIT National Land Numerical Information data into simplified GeoJSON in
-  `docs/data/`, aiming for a few MB:
+## Phase 5 — Rail and expressway overlay ✅
+- `pipeline/overlays.py` turns MLIT National Land Numerical Information data into simplified GeoJSON,
+  `docs/data/transport.geojson` (0.6 MB):
   - railways (N02): Shinkansen, JR and major private lines
   - expressways (N06)
-- Faint lines are drawn under the pins, with a toggle for each layer. Attribution: 国土数値情報 (MLIT).
+- Lines are drawn under the place names and pins, with a menu switch for each kind. Attribution: 国土数値情報 (MLIT).
 - Optionally, access could later use rail lines instead of straight-line distance.
 
 ## Phase 6 — Filters, trip zones, Compare
