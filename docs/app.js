@@ -3,6 +3,7 @@ import { mountPlayer, destroyPlayer } from './player.js';
 import { $, el } from './dom.js';
 import { state, loadState, onChange, flush, watched } from './state.js';
 import { pinStyle, clusterMix } from './lib/scores.js';
+import { englishStyle } from './lib/basemap.js';
 import { initToolbar, closeTopOverlay } from './toolbar.js';
 import { photoStrip, badges, about, ratingSection } from './place-info.js';
 
@@ -11,14 +12,29 @@ const panel = $('panel'), body = $('panel-body'), map = L.map('map', {
   minZoom: 5, maxZoom: 18, zoomControl: true,
   maxBounds: [[20, 118], [50, 156]], maxBoundsViscosity: 0.8,
 });
-L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
-  minZoom: 5, maxZoom: 18,
-  attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
-}).addTo(map);
+addBasemap();
 map.setView([36.5, 138], 5);
 
 let store, group, markers = new Map(), extentLayer = L.layerGroup().addTo(map);
 let selectedId = null, selectedVideoId = null;
+
+/** English-labelled OpenFreeMap; if it can't load (service down, no WebGL), the Japanese GSI map. */
+async function addBasemap() {
+  try {
+    const res = await fetch('https://tiles.openfreemap.org/styles/bright');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    L.maplibreGL({ style: englishStyle(await res.json()) }).addTo(map);
+    map.attributionControl.addAttribution('<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> '
+      + '<a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> '
+      + 'Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>');
+  } catch (e) {
+    console.warn('English map unavailable, using GSI tiles:', e);
+    L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
+      minZoom: 5, maxZoom: 18,
+      attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+    }).addTo(map);
+  }
+}
 
 let ratingSec = null;   // the open "Your rating" section (disposed when the panel re-renders)
 
@@ -240,6 +256,14 @@ function showVideo(v) {
 
 // ---- wiring ----
 $('close').addEventListener('click', closePanel);
+// Clicking empty map deselects. Wait a moment so a double-click (zoom in) keeps the selection.
+let deselectTimer;
+map.on('click', () => {
+  clearTimeout(deselectTimer);
+  const id = selectedId;
+  deselectTimer = setTimeout(() => { if (id && id === selectedId) closePanel(); }, 250);
+});
+map.on('dblclick', () => clearTimeout(deselectTimer));
 $('handle').addEventListener('click', () => panel.classList.toggle('tall'));
 document.addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;

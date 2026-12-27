@@ -20,7 +20,8 @@ pipeline/                Python 3.10 offline data pipeline → writes docs/data/
 
 ## Conventions
 - Plain HTML/CSS/JS, ES modules, no bundler, no npm dependencies. Libraries from unpkg with pinned
-  versions (Leaflet 1.9.4, Leaflet.markercluster). Map tiles: GSI "pale" (keyless; attribution 地理院タイル).
+  versions (Leaflet 1.9.4, Leaflet.markercluster). Map: OpenFreeMap "bright"
+  vector style with English labels (MapLibre GL inside Leaflet, keyless); GSI "pale" tiles are the fallback.
 - Pure logic lives in `docs/lib/*.js` with no DOM access, so `node --test docs/test/*.test.js` can run it.
 - Run locally: `python3 -m http.server -d docs 8000` (or the `oku-web` entry in .claude/launch.json) (ES modules and fetch() don't work from file://).
 - Deploy = push to `main`; Pages serves `main:/docs` at https://ipclucas.github.io/Oku/ (~1 min).

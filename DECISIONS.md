@@ -85,10 +85,14 @@ last export is older than 7 days.
 Simplest setup with nothing to maintain. The tradeoff is the app folder being called `docs/` and no
 server-side test gate; a local `.githooks/pre-push` hook runs the tests before every push instead.
 
-## Map: Leaflet + markercluster, GSI tiles
+## Map: Leaflet + markercluster, English OpenFreeMap (user request, 2026-12-26)
 Leaflet is what the review page already uses; markercluster handles several hundred pins.
-GSI "pale" tiles are keyless and allowed from any origin (tile.openstreetmap.org blocks file://
-pages; CARTO now needs a key).
+Basemap: OpenFreeMap "bright", a keyless vector style whose labels we rewrite to English
+(`docs/lib/basemap.js`), drawn by MapLibre GL inside Leaflet. If it can't load, the app falls back to
+GSI "pale" tiles (Japanese labels, whose white city circles look like our "no score" pins).
+Rejected: GSI English (stops at zoom 11, strong terrain colours), Esri Street (busy, half Japanese up
+close), CARTO (needs a key), tile.openstreetmap.org (Japanese labels, blocks file:// pages).
+Clicking empty map deselects, after 250 ms so a double-click zoom keeps the selection.
 
 ## Pins: "Colour pins by" switch, not double encoding
 A pin is too small for two colour scales (e.g. fill + border). The pin colour shows one thing at a
@@ -100,5 +104,5 @@ The point of the map is seeing liked vs. disliked areas at a glance, so pins sta
 possible: `maxClusterRadius` is 5px (was 45), and pins shrink and lose their status glyph at zoom ≤ 6.
 Clusters that remain are a ring showing the mix of scores inside (`clusterMix`), never a plain colour.
 Scored pins draw above unscored ones.
-Every pin is a dot, regions included; the score is always the fill. The outline is dark because the GSI
-map is mostly white. Rating while pins are coloured by something else shows a toast saying so.
+Every pin is a dot, regions included; the score is always the fill. The outline is dark because light
+maps swallow a white one. Rating while pins are coloured by something else shows a toast saying so.
