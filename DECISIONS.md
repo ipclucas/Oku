@@ -100,3 +100,5 @@ The point of the map is seeing liked vs. disliked areas at a glance, so pins sta
 possible: `maxClusterRadius` is 5px (was 45), and pins shrink and lose their status glyph at zoom ≤ 6.
 Clusters that remain are a ring showing the mix of scores inside (`clusterMix`), never a plain colour.
 Scored pins draw above unscored ones.
+Every pin is a dot, regions included; the score is always the fill. The outline is dark because the GSI
+map is mostly white. Rating while pins are coloured by something else shows a toast saying so.

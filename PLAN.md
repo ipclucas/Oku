@@ -19,7 +19,7 @@ GitHub Pages serving `docs/` from `main` (placeholder page showing catalog stats
   - Tests cover these with the sample fixture.
 - **Map:**
   - Full-screen Leaflet map with GSI tiles and markercluster.
-  - Pins are small dots; regional places get a hollow ring.
+  - Pins are small dots; regional places are dots too (user, 2026-12-26).
   - Clicking a cluster zooms in with padding.
 - **Place panel:** a side panel on desktop and a bottom sheet on a phone. It shows:
   - the name, prefecture and kind

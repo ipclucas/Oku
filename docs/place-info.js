@@ -1,9 +1,9 @@
 // Panel sections for a place: photo strip, info badges, About, and "Your rating".
 
-import { el } from './dom.js';
+import { el, toast } from './dom.js';
 import { state, rate, addFlusher } from './state.js';
 import { STATUSES } from './lib/ratings.js';
-import { offbeatScore, fmtCount } from './lib/scores.js';
+import { offbeatScore, fmtCount, PIN_MODE_LABELS } from './lib/scores.js';
 import { openRaterModal } from './toolbar.js';
 
 const ext = (href, text, cls = '') => el('a', { class: cls, href, target: '_blank', rel: 'noopener', text });
@@ -90,6 +90,9 @@ export function ratingSection(place) {
   const commit = patch => {
     rate(place.id, patch);
     syncAll();
+    if (patch.overall && state.pinMode !== 'mine') {
+      toast(`Rating saved. Pins are coloured by “${PIN_MODE_LABELS[state.pinMode]}” — pick “My rating” in the menu to see your scores.`);
+    }
     saved.classList.add('show');
     clearTimeout(savedTimer);
     savedTimer = setTimeout(() => saved.classList.remove('show'), 1500);

@@ -132,7 +132,7 @@ const LEGEND_ENDS = {
 function renderLegend() {
   const [lo, hi] = LEGEND_ENDS[state.pinMode];
   $('legend').replaceChildren(
-    el('div', { class: 'lg-title', text: PIN_MODE_LABELS[state.pinMode] }),
+    el('div', { class: 'lg-title', text: `Colour: ${PIN_MODE_LABELS[state.pinMode]}` }),
     el('div', { class: 'lg-row' }, el('span', { text: lo }),
       ...LEVEL_COLORS.map(c => el('i', { class: 'sw', style: `background:${c}` })), el('span', { text: hi }),
       el('i', { class: 'sw hollow' }), el('span', { text: 'no score' })),

@@ -1,6 +1,6 @@
 :root {
   --bg: #fafaf7; --fg: #1d1d1f; --muted: #6e6e73; --line: #e3e3e0; --chip: #efefeb;
-  --accent: #4338ca; --sheet-h: 55vh;
+  --accent: #4338ca; --sheet-h: 55vh; --pin-line: #2b2f36;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1b1b1e; --fg: #ececee; --muted: #a0a0a8; --line: #333338; --chip: #2a2a2e; --accent: #a5a0ff; }
@@ -17,31 +17,29 @@ body { font: 15px/1.4 -apple-system, system-ui, "Hiragino Sans", sans-serif; col
 .pin { background: none; border: 0; }
 .pin > span { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
 .pin i { display: block; border-radius: 50%; transition: transform .12s; }
-.pin-dot i { width: 14px; height: 14px; background: #888; border: 2px solid #fff; box-shadow: 0 0 2px rgba(0,0,0,.5); }
-.pin-ring i { width: 22px; height: 22px; border: 3px solid #7e3ff2; background: rgba(255,255,255,.35); }
-.pin-dot.hollow i { background: rgba(255,255,255,.75); border-color: #8a8a8a; }
-.pin-ring.hollow i { border-color: #8a8a8a; }
+/* dark outline: the map is mostly white, so a white one disappears */
+.pin i { width: 15px; height: 15px; border: 2px solid var(--pin-line); }
+.pin.hollow i { background: #fff; border-color: #8a8a8a; }
 .pin .glyph { position: absolute; left: calc(50% + 1px); top: calc(50% - 17px); min-width: 14px; height: 14px; padding: 0 1px;
   border-radius: 7px; background: #fff; color: #222; font-size: 10px; line-height: 14px; text-align: center;
   font-weight: 700; box-shadow: 0 0 2px rgba(0,0,0,.5); }
 .pin.faded { opacity: .35; }
 .pin.selected { z-index: 9000 !important; opacity: 1; }
-.pin.selected i { transform: scale(1.7); outline: 3px solid #1d1d1f; outline-offset: 1px; }
+.pin.selected i { transform: scale(1.7); border-color: #fff; outline: 3px solid #1d1d1f; }
 /* Pins can sit close together, so only the dot (plus a margin) takes clicks, not the whole icon box. */
 .pin.leaflet-marker-icon.leaflet-interactive { pointer-events: none; }
 .pin i { position: relative; pointer-events: auto; cursor: pointer; }
 .pin i::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; }
 @media (pointer: coarse) { .pin i::after { inset: -9px; } }
 /* zoomed far out: smaller pins, no status glyphs, so the colours read at a glance */
-.far .pin-dot:not(.selected) i { width: 11px; height: 11px; border-width: 1.5px; }
-.far .pin-ring:not(.selected) i { width: 15px; height: 15px; }
+.far .pin:not(.selected) i { width: 11px; height: 11px; border-width: 1.5px; }
 .far .pin:not(.selected) .glyph { display: none; }
 .far .pin i::after { inset: 0; }
 @media (pointer: coarse) { .far .pin i::after { inset: -4px; } }
 /* cluster: a ring of the scores inside (background set in app.js) around the count */
 .cluster { background: none; }
 .cluster div { display: flex; align-items: center; justify-content: center; border-radius: 50%; width: 100%; height: 100%;
-  border: 1.5px solid #fff; box-shadow: 0 0 3px rgba(0,0,0,.5); }
+  border: 1.5px solid var(--pin-line); }
 .cluster span { display: flex; align-items: center; justify-content: center; border-radius: 50%; width: 62%; height: 62%;
   background: #fff; color: #222; font-size: 10px; line-height: 1; font-weight: 700; }
 .far .cluster div { transform: scale(.8); }
@@ -167,7 +165,7 @@ h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: v
   color: #1d1d1f; font-size: 11px; box-shadow: 0 1px 5px rgba(0,0,0,.3); max-width: calc(100vw - 20px); pointer-events: none; }
 .lg-title { font-weight: 700; margin-bottom: 2px; }
 .lg-row { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
-.lg-row .sw { width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); }
+.lg-row .sw { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--pin-line); }
 .lg-row .sw.hollow { background: #fff; border: 2px solid #8a8a8a; margin-left: 8px; }
 .lg-glyphs { margin-top: 2px; color: #555; }
 #toast { position: fixed; z-index: 3000; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: 90vw; padding: 10px 16px;

@@ -49,8 +49,6 @@ export function checkCatalog(json) {
   return json;
 }
 
-export const isRegionalKind = kind => kind === 'prefecture' || kind === 'region';
-
 /** English title when available (the headline), otherwise the original. */
 export const displayTitle = video => video.titleEn || video.title;
 /** The original title, only when it differs from displayTitle. */

@@ -1,4 +1,4 @@
-import { CatalogStore, isRegionalKind, displayTitle, originalTitle } from './lib/catalog.js';
+import { CatalogStore, displayTitle, originalTitle } from './lib/catalog.js';
 import { mountPlayer, destroyPlayer } from './player.js';
 import { $, el } from './dom.js';
 import { state, loadState, onChange, flush, watched } from './state.js';
@@ -39,11 +39,10 @@ function styleFor(place) {
 }
 
 function pinIcon(place, selected) {
-  const regional = isRegionalKind(place.kind), st = styleFor(place);
-  const size = regional ? 36 : 32;
+  const st = styleFor(place), size = 32;
   const dot = el('i');
-  if (st.color) { if (regional) dot.style.borderColor = st.color; else dot.style.background = st.color; }
-  const cls = ['pin', regional ? 'pin-ring' : 'pin-dot', st.hollow && 'hollow', st.faded && 'faded', selected && 'selected'].filter(Boolean).join(' ');
+  if (st.color) dot.style.background = st.color;
+  const cls = ['pin', st.hollow && 'hollow', st.faded && 'faded', selected && 'selected'].filter(Boolean).join(' ');
   return L.divIcon({ className: cls, html: el('span', {}, dot, st.glyph && el('b', { class: 'glyph', text: st.glyph })), iconSize: [size, size] });
 }
 
