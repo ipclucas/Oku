@@ -2,7 +2,7 @@ import { CatalogStore, isRegionalKind, displayTitle, originalTitle } from './lib
 import { mountPlayer, destroyPlayer } from './player.js';
 import { $, el } from './dom.js';
 import { state, loadState, onChange, flush, watched } from './state.js';
-import { pinStyle } from './lib/scores.js';
+import { pinStyle, clusterMix } from './lib/scores.js';
 import { initToolbar, closeTopOverlay } from './toolbar.js';
 import { photoStrip, badges, about, ratingSection } from './place-info.js';
 
@@ -48,28 +48,49 @@ function pinIcon(place, selected) {
 }
 
 const LEVEL_TEXT = { mine: l => `★${l}`, jg: l => `JG ${l}/5`, offbeat: l => `off-beat ${l}/5`, access: l => `access ${l}/5` };
-function refreshPin(id) {
+/** Scored pins sit above unscored ones where they overlap. */
+const zOffset = level => (level ? 1000 : 0);
+function refreshPin(id, { clusters = true } = {}) {
   const place = store.place(id), m = markers.get(id);
   if (!place || !m) return;
   m.setIcon(pinIcon(place, id === selectedId));
   const level = styleFor(place).level;
+  m.setZIndexOffset(zOffset(level));
   m.setTooltipContent(level ? `${place.name} · ${LEVEL_TEXT[state.pinMode](level)}` : place.name);
+  if (clusters) group.refreshClusters(m);
 }
-const refreshAllPins = () => { for (const id of markers.keys()) refreshPin(id); };
+function refreshAllPins() {
+  for (const id of markers.keys()) refreshPin(id, { clusters: false });
+  group.refreshClusters();
+}
+
+/** A ring showing the mix of scores inside, so a cluster still says "liked" or "didn't". */
+function clusterIcon(cluster) {
+  const levels = cluster.getAllChildMarkers().map(m => styleFor(m.place).level), n = levels.length;
+  const stops = clusterMix(levels).map(s => `${s.color} ${s.from * 100}% ${s.to * 100}%`).join(', ');
+  const size = n < 5 ? 24 : n < 15 ? 30 : 36;
+  const ring = el('div', {}, el('span', { text: String(n) }));
+  ring.style.background = `conic-gradient(${stops})`;
+  return L.divIcon({ className: 'cluster', html: ring, iconSize: [size, size] });
+}
+
+// Zoomed far out, pins are drawn smaller (style.css .far) so more of them fit side by side.
+const FAR_ZOOM = 6;
+const syncFar = () => map.getContainer().classList.toggle('far', map.getZoom() <= FAR_ZOOM);
 
 function buildMap() {
   group = L.markerClusterGroup({
-    spiderfyOnMaxZoom: true, zoomToBoundsOnClick: true, showCoverageOnHover: false, maxClusterRadius: 45,
-    iconCreateFunction: c => {
-      const n = c.getChildCount(), size = n < 10 ? 34 : n < 30 ? 42 : 50;
-      return L.divIcon({ className: 'cluster', html: `<div>${n}</div>`, iconSize: [size, size] });
-    },
+    spiderfyOnMaxZoom: true, zoomToBoundsOnClick: true, showCoverageOnHover: false,
+    maxClusterRadius: 5,   // px: merge only pins that would mostly cover each other
+    iconCreateFunction: clusterIcon,
   });
+  map.on('zoomend', syncFar);
   const latlngs = [];
   for (const place of store.pinnedPlaces) {
     const { lat, lon } = store.pinCoordinate(place);
     latlngs.push([lat, lon]);
-    const m = L.marker([lat, lon], { icon: pinIcon(place, false), keyboard: true, title: place.name });
+    const m = L.marker([lat, lon], { icon: pinIcon(place, false), keyboard: true, title: place.name, zIndexOffset: zOffset(styleFor(place).level) });
+    m.place = place;
     m.bindTooltip(place.name, { direction: 'top', offset: [0, -12] });
     m.on('click', () => selectPlace(place.id));
     markers.set(place.id, m);
@@ -77,6 +98,7 @@ function buildMap() {
   }
   map.addLayer(group);
   if (latlngs.length) map.fitBounds(latlngs, { padding: [40, 40] });
+  syncFar();
 }
 
 // ---- selection ----

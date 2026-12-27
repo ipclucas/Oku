@@ -57,6 +57,24 @@ export function pinStyle(mode, place, rating, bench) {
   };
 }
 
+export const NO_SCORE_COLOR = '#c4c4c4';
+
+/**
+ * Colour mix of a cluster: how many of its places are at each level, best first, unscored last.
+ * `levels` holds 1-5 or null per place. Returns [{color, from, to}] with from/to as fractions of 1.
+ */
+export function clusterMix(levels) {
+  const out = [];
+  let done = 0;
+  for (const level of [5, 4, 3, 2, 1, null]) {
+    const n = levels.filter(l => (l ?? null) === level).length;
+    if (!n) continue;
+    out.push({ color: level ? LEVEL_COLORS[level - 1] : NO_SCORE_COLOR, from: done / levels.length, to: (done + n) / levels.length });
+    done += n;
+  }
+  return out;
+}
+
 /** "2.3k" style review counts. */
 export function fmtCount(n) {
   if (n == null) return '';

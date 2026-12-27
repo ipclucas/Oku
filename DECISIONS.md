@@ -94,3 +94,9 @@ pages; CARTO now needs a key).
 A pin is too small for two colour scales (e.g. fill + border). The pin colour shows one thing at a
 time — my rating (default), Japan Guide score, off-beat, or access — chosen by a switch. Unrated places
 are hollow dots.
+
+## Clustering: only when pins would cover each other (user feedback, 2026-12-26)
+The point of the map is seeing liked vs. disliked areas at a glance, so pins stay separate as long as
+possible: `maxClusterRadius` is 5px (was 45), and pins shrink and lose their status glyph at zoom ≤ 6.
+Clusters that remain are a ring showing the mix of scores inside (`clusterMix`), never a plain colour.
+Scored pins draw above unscored ones.

@@ -5,7 +5,7 @@ import {
   normalizeRating, setRating, markWatched, buildExport, exportFilename, parseImport, mergeRatings,
   orphanIds, exportIsStale, RatingsFileError,
 } from '../lib/ratings.js';
-import { offbeatScore, offbeatFromReviews, pinStyle, jgLevel, fmtCount, LEVEL_COLORS } from '../lib/scores.js';
+import { offbeatScore, offbeatFromReviews, pinStyle, jgLevel, fmtCount, clusterMix, LEVEL_COLORS, NO_SCORE_COLOR } from '../lib/scores.js';
 
 const T1 = '2026-12-01T00:00:00Z', T2 = '2026-12-02T00:00:00Z', T3 = '2026-12-10T00:00:00Z';
 
@@ -99,6 +99,15 @@ test('pin style per mode', () => {
   assert.equal(pinStyle('jg', place, undefined, { score: 4.6 }).level, 5);
   assert.equal(pinStyle('jg', place).hollow, true);
   assert.equal(jgLevel(3.1), 1);
+});
+
+test('cluster mix runs best to worst, unscored last, and fills the ring', () => {
+  assert.deepEqual(clusterMix([1, null, 5, 5]), [
+    { color: LEVEL_COLORS[4], from: 0, to: 0.5 },
+    { color: LEVEL_COLORS[0], from: 0.5, to: 0.75 },
+    { color: NO_SCORE_COLOR, from: 0.75, to: 1 },
+  ]);
+  assert.deepEqual(clusterMix([undefined, null]), [{ color: NO_SCORE_COLOR, from: 0, to: 1 }]);
 });
 
 test('review counts format compactly', () => {
